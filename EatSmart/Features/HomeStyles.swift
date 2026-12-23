@@ -198,7 +198,7 @@ private struct SaverHero: View {
                     }
                     ProgressView(value: min(cost, budget), total: max(budget, 1)).tint(left >= 0 ? .brandDark : .danger)
                     HStack {
-                        Text(store.cart.isEmpty ? "Choose what you'll cook to see the cost" : "Your list costs about \(cost.money) of \(budget.money)").font(.subheadline)
+                        Text(store.listIsEmpty ? "Choose what you'll cook to see the cost" : "Your list costs about \(cost.money) of \(budget.money)").font(.subheadline)
                         Spacer()
                         Image(systemName: "chevron.right").font(.subheadline.weight(.bold))
                     }

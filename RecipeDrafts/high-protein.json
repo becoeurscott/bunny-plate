@@ -1,0 +1,740 @@
+[
+ {
+  "id": "beef-broccoli-bowl",
+  "title": "Beef & Broccoli Rice Bowl",
+  "blurb": "Savory beef, bright broccoli and fluffy rice in one bowl.",
+  "emoji": "🥩",
+  "meal": "dinner",
+  "servings": 2,
+  "prep": 10,
+  "cook": 20,
+  "difficulty": "beginner",
+  "kcal": 660,
+  "protein": 45,
+  "carbs": 69,
+  "fat": 22,
+  "fiber": 4,
+  "ingredients": [
+   {
+    "name": "Lean ground beef",
+    "qty": 350,
+    "unit": "g",
+    "aisle": "protein",
+    "unitPrice": 0.015
+   },
+   {
+    "name": "Broccoli",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "produce",
+    "unitPrice": 0.005
+   },
+   {
+    "name": "Rice",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "carbs",
+    "unitPrice": 0.003
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.1
+   },
+   {
+    "name": "Olive oil",
+    "qty": 0.5,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.15
+   }
+  ],
+  "steps": [
+   {
+    "text": "Simmer the rice in twice its volume of water with the lid on.",
+    "action": "simmer",
+    "seconds": 720
+   },
+   {
+    "text": "Cut the broccoli into small florets.",
+    "action": "chop-vegetables"
+   },
+   {
+    "text": "Heat the oil and fry the beef, breaking it up, until no pink is left.",
+    "action": "fry-mince",
+    "seconds": 420
+   },
+   {
+    "text": "Add the broccoli and a splash of water. Cover until just tender.",
+    "action": "steam",
+    "seconds": 240
+   },
+   {
+    "text": "Stir in the soy sauce.",
+    "action": "stir-in"
+   },
+   {
+    "text": "Serve the beef and broccoli over the rice.",
+    "action": "serve-rice"
+   }
+  ],
+  "storage": "Cool within 2 hours. Fridge: up to 3 days in a sealed container.",
+  "reheat": "Reheat until steaming hot all the way through. Reheat only once.",
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "diets": [
+   "omnivore"
+  ],
+  "needs": [
+   "stove"
+  ],
+  "published": false,
+  "sort_order": 190
+ },
+ {
+  "id": "tomato-shrimp-pasta",
+  "title": "Tomato Shrimp Pasta",
+  "blurb": "Juicy shrimp in a quick tomato and spinach sauce.",
+  "emoji": "🍤",
+  "meal": "dinner",
+  "servings": 2,
+  "prep": 5,
+  "cook": 20,
+  "difficulty": "beginner",
+  "kcal": 590,
+  "protein": 46,
+  "carbs": 83,
+  "fat": 10,
+  "fiber": 8,
+  "ingredients": [
+   {
+    "name": "Shrimp",
+    "qty": 300,
+    "unit": "g",
+    "aisle": "protein",
+    "unitPrice": 0.022
+   },
+   {
+    "name": "Pasta",
+    "qty": 180,
+    "unit": "g",
+    "aisle": "carbs",
+    "unitPrice": 0.003
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 1,
+    "unit": "cans",
+    "aisle": "pantry",
+    "unitPrice": 0.9
+   },
+   {
+    "name": "Spinach",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "produce",
+    "unitPrice": 0.012
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.15
+   }
+  ],
+  "steps": [
+   {
+    "text": "Boil the pasta in salted water until just tender, then drain.",
+    "action": "boil",
+    "seconds": 600
+   },
+   {
+    "text": "Pat the shrimp dry.",
+    "action": "pat-dry"
+   },
+   {
+    "text": "Cook the shrimp in the oil until pink and firm, then set aside.",
+    "action": "pan-fry",
+    "seconds": 240
+   },
+   {
+    "text": "Pour the tomatoes into the pan and simmer.",
+    "action": "simmer-sauce",
+    "seconds": 360
+   },
+   {
+    "text": "Stir in the spinach until it wilts.",
+    "action": "stir-in",
+    "seconds": 60
+   },
+   {
+    "text": "Toss the pasta and shrimp through the sauce.",
+    "action": "toss-pasta"
+   }
+  ],
+  "storage": "Cool within 2 hours. Fridge: up to 2 days in a sealed container.",
+  "reheat": "Reheat until steaming hot all the way through. Reheat only once.",
+  "allergens": [
+   "fish",
+   "gluten"
+  ],
+  "diets": [
+   "omnivore",
+   "pescatarian"
+  ],
+  "needs": [
+   "stove"
+  ],
+  "published": false,
+  "sort_order": 200
+ },
+ {
+  "id": "tempeh-quinoa-bowl",
+  "title": "Crispy Tempeh Quinoa Bowl",
+  "blurb": "Nutty tempeh and quinoa. Plenty of protein, all from plants.",
+  "emoji": "🌱",
+  "meal": "lunch",
+  "servings": 2,
+  "prep": 10,
+  "cook": 20,
+  "difficulty": "beginner",
+  "kcal": 560,
+  "protein": 35,
+  "carbs": 58,
+  "fat": 23,
+  "fiber": 7,
+  "ingredients": [
+   {
+    "name": "Tempeh",
+    "qty": 225,
+    "unit": "g",
+    "aisle": "protein",
+    "unitPrice": 0.014
+   },
+   {
+    "name": "Quinoa",
+    "qty": 130,
+    "unit": "g",
+    "aisle": "carbs",
+    "unitPrice": 0.01
+   },
+   {
+    "name": "Carrots",
+    "qty": 2,
+    "unit": "",
+    "aisle": "produce",
+    "unitPrice": 0.2
+   },
+   {
+    "name": "Spinach",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "produce",
+    "unitPrice": 0.012
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.1
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.15
+   }
+  ],
+  "steps": [
+   {
+    "text": "Rinse the quinoa, then simmer it in twice its volume of water with the lid on.",
+    "action": "cook-quinoa",
+    "seconds": 900
+   },
+   {
+    "text": "Grate the carrots.",
+    "action": "grate"
+   },
+   {
+    "text": "Cut the tempeh into cubes.",
+    "action": "chop-tofu"
+   },
+   {
+    "text": "Fry the tempeh in the oil until golden on all sides.",
+    "action": "fry-tofu",
+    "seconds": 420
+   },
+   {
+    "text": "Add the soy sauce and spinach and stir until the spinach wilts.",
+    "action": "stir-in",
+    "seconds": 60
+   },
+   {
+    "text": "Serve over the quinoa with the carrots on top.",
+    "action": "plate-food"
+   }
+  ],
+  "storage": "Cool within 2 hours. Fridge: up to 3 days in a sealed container.",
+  "reheat": "Reheat until steaming hot all the way through. Reheat only once.",
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "diets": [
+   "omnivore",
+   "pescatarian",
+   "vegetarian",
+   "vegan"
+  ],
+  "needs": [
+   "stove"
+  ],
+  "published": false,
+  "sort_order": 210
+ },
+ {
+  "id": "cottage-egg-scramble",
+  "title": "Cottage Cheese Egg Scramble",
+  "blurb": "Extra creamy eggs with a big protein boost.",
+  "emoji": "🍳",
+  "meal": "breakfast",
+  "servings": 1,
+  "prep": 3,
+  "cook": 5,
+  "difficulty": "beginner",
+  "kcal": 510,
+  "protein": 36,
+  "carbs": 42,
+  "fat": 22,
+  "fiber": 6,
+  "ingredients": [
+   {
+    "name": "Eggs",
+    "qty": 2,
+    "unit": "",
+    "aisle": "protein",
+    "unitPrice": 0.3
+   },
+   {
+    "name": "Cottage cheese",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "dairy",
+    "unitPrice": 0.007
+   },
+   {
+    "name": "Spinach",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "produce",
+    "unitPrice": 0.012
+   },
+   {
+    "name": "Wholegrain bread",
+    "qty": 2,
+    "unit": "slices",
+    "aisle": "carbs",
+    "unitPrice": 0.2
+   },
+   {
+    "name": "Olive oil",
+    "qty": 0.5,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.15
+   }
+  ],
+  "steps": [
+   {
+    "text": "Crack the eggs into a bowl and beat with a fork.",
+    "action": "whisk"
+   },
+   {
+    "text": "Warm the oil in a pan on low heat.",
+    "action": "heat"
+   },
+   {
+    "text": "Pour in the eggs and stir slowly until just set.",
+    "action": "scramble",
+    "seconds": 120
+   },
+   {
+    "text": "Stir in the cottage cheese and spinach until the spinach wilts.",
+    "action": "stir-in",
+    "seconds": 60
+   },
+   {
+    "text": "Toast the bread and serve the eggs on top.",
+    "action": "toast"
+   }
+  ],
+  "storage": "Best eaten fresh.",
+  "reheat": "Not recommended.",
+  "allergens": [
+   "eggs",
+   "dairy",
+   "gluten"
+  ],
+  "diets": [
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "needs": [
+   "stove"
+  ],
+  "published": false,
+  "sort_order": 220
+ },
+ {
+  "id": "edamame-rice-salad",
+  "title": "Edamame Rice Salad",
+  "blurb": "A fresh, colorful lunch that travels well.",
+  "emoji": "🫛",
+  "meal": "lunch",
+  "servings": 2,
+  "prep": 10,
+  "cook": 15,
+  "difficulty": "beginner",
+  "kcal": 490,
+  "protein": 23,
+  "carbs": 70,
+  "fat": 15,
+  "fiber": 11,
+  "ingredients": [
+   {
+    "name": "Edamame",
+    "qty": 280,
+    "unit": "g",
+    "aisle": "protein",
+    "unitPrice": 0.008
+   },
+   {
+    "name": "Rice",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "carbs",
+    "unitPrice": 0.003
+   },
+   {
+    "name": "Carrots",
+    "qty": 2,
+    "unit": "",
+    "aisle": "produce",
+    "unitPrice": 0.2
+   },
+   {
+    "name": "Bell peppers",
+    "qty": 1,
+    "unit": "",
+    "aisle": "produce",
+    "unitPrice": 1.0
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 1.5,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.1
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.15
+   }
+  ],
+  "steps": [
+   {
+    "text": "Simmer the rice in twice its volume of water with the lid on.",
+    "action": "simmer",
+    "seconds": 720
+   },
+   {
+    "text": "Boil the edamame until hot and tender, then drain.",
+    "action": "boil-ingredients",
+    "seconds": 300
+   },
+   {
+    "text": "Dice the pepper and grate the carrots.",
+    "action": "chop-vegetables"
+   },
+   {
+    "text": "Mix the rice, edamame and vegetables with the soy sauce and oil.",
+    "action": "toss-salad"
+   }
+  ],
+  "storage": "Cool the rice within 1 hour. Fridge: 1 day in a sealed container.",
+  "reheat": "Eat cold, straight from the fridge.",
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "diets": [
+   "omnivore",
+   "pescatarian",
+   "vegetarian",
+   "vegan"
+  ],
+  "needs": [
+   "stove"
+  ],
+  "published": false,
+  "sort_order": 230
+ },
+ {
+  "id": "cod-sweet-potato-tray",
+  "title": "Cod & Sweet Potato Tray Bake",
+  "blurb": "One tray, flaky fish and sweet roasted veg.",
+  "emoji": "🐟",
+  "meal": "dinner",
+  "servings": 2,
+  "prep": 10,
+  "cook": 35,
+  "difficulty": "beginner",
+  "kcal": 490,
+  "protein": 38,
+  "carbs": 59,
+  "fat": 12,
+  "fiber": 11,
+  "ingredients": [
+   {
+    "name": "Cod fillets",
+    "qty": 340,
+    "unit": "g",
+    "aisle": "protein",
+    "unitPrice": 0.018
+   },
+   {
+    "name": "Sweet potatoes",
+    "qty": 500,
+    "unit": "g",
+    "aisle": "carbs",
+    "unitPrice": 0.003
+   },
+   {
+    "name": "Broccoli",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "produce",
+    "unitPrice": 0.005
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1.5,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.15
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 200°C (400°F).",
+    "action": "preheat"
+   },
+   {
+    "text": "Cut the sweet potatoes into small cubes and toss with the oil.",
+    "action": "chop-vegetables"
+   },
+   {
+    "text": "Roast the sweet potatoes.",
+    "action": "roast-vegetables",
+    "seconds": 1200
+   },
+   {
+    "text": "Add the broccoli and cod to the tray.",
+    "action": "tray-in"
+   },
+   {
+    "text": "Bake until the cod flakes easily with a fork.",
+    "action": "roast-salmon",
+    "seconds": 780
+   },
+   {
+    "text": "Serve straight from the tray.",
+    "action": "serve-tray"
+   }
+  ],
+  "storage": "Cool within 2 hours. Fridge: up to 2 days in a sealed container.",
+  "reheat": "Reheat until steaming hot all the way through. Reheat only once.",
+  "allergens": [
+   "fish"
+  ],
+  "diets": [
+   "omnivore",
+   "pescatarian"
+  ],
+  "needs": [
+   "oven"
+  ],
+  "published": false,
+  "sort_order": 240
+ },
+ {
+  "id": "pork-pepper-rice",
+  "title": "Pork & Pepper Rice",
+  "blurb": "Tender pork strips with sweet peppers.",
+  "emoji": "🫑",
+  "meal": "dinner",
+  "servings": 2,
+  "prep": 10,
+  "cook": 20,
+  "difficulty": "beginner",
+  "kcal": 640,
+  "protein": 46,
+  "carbs": 68,
+  "fat": 20,
+  "fiber": 4,
+  "ingredients": [
+   {
+    "name": "Pork loin chops",
+    "qty": 350,
+    "unit": "g",
+    "aisle": "protein",
+    "unitPrice": 0.01
+   },
+   {
+    "name": "Bell peppers",
+    "qty": 2,
+    "unit": "",
+    "aisle": "produce",
+    "unitPrice": 1.0
+   },
+   {
+    "name": "Rice",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "carbs",
+    "unitPrice": 0.003
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.1
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "pantry",
+    "unitPrice": 0.15
+   }
+  ],
+  "steps": [
+   {
+    "text": "Simmer the rice in twice its volume of water with the lid on.",
+    "action": "simmer",
+    "seconds": 720
+   },
+   {
+    "text": "Slice the pork and peppers into thin strips.",
+    "action": "cut-strips"
+   },
+   {
+    "text": "Fry the pork in the oil until browned and cooked through, with no pink juices.",
+    "action": "fry-meat",
+    "seconds": 360
+   },
+   {
+    "text": "Add the peppers and cook until just soft.",
+    "action": "stir-fry",
+    "seconds": 240
+   },
+   {
+    "text": "Stir in the soy sauce and serve over the rice.",
+    "action": "serve-rice"
+   }
+  ],
+  "storage": "Cool within 2 hours. Fridge: up to 3 days in a sealed container.",
+  "reheat": "Reheat until steaming hot all the way through. Reheat only once.",
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "diets": [
+   "omnivore"
+  ],
+  "needs": [
+   "stove"
+  ],
+  "published": false,
+  "sort_order": 250
+ },
+ {
+  "id": "yogurt-apple-almonds",
+  "title": "Apple Almond Yogurt",
+  "blurb": "Creamy, crunchy and ready in two minutes.",
+  "emoji": "🍎",
+  "meal": "snack",
+  "servings": 1,
+  "prep": 2,
+  "cook": 0,
+  "difficulty": "beginner",
+  "kcal": 260,
+  "protein": 26,
+  "carbs": 24,
+  "fat": 8,
+  "fiber": 4,
+  "ingredients": [
+   {
+    "name": "Greek yogurt",
+    "qty": 220,
+    "unit": "g",
+    "aisle": "dairy",
+    "unitPrice": 0.006
+   },
+   {
+    "name": "Apples",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "produce",
+    "unitPrice": 0.6
+   },
+   {
+    "name": "Almonds",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "pantry",
+    "unitPrice": 0.018
+   }
+  ],
+  "steps": [
+   {
+    "text": "Spoon the yogurt into a bowl.",
+    "action": "spoon"
+   },
+   {
+    "text": "Cut the apple into small pieces.",
+    "action": "rough-chop"
+   },
+   {
+    "text": "Top with the apple and almonds.",
+    "action": "top"
+   }
+  ],
+  "storage": "Best eaten fresh.",
+  "reheat": "Eat cold.",
+  "allergens": [
+   "dairy",
+   "nuts"
+  ],
+  "diets": [
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "needs": [],
+  "published": false,
+  "sort_order": 260
+ }
+]

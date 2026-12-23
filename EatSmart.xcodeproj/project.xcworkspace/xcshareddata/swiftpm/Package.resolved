@@ -1,6 +1,15 @@
 {
-  "originHash" : "bb6f7b617b3600b0ab052fd08c260c5b7179a8fc13acf9fccc084b10fdeaeab8",
+  "originHash" : "2ff34d3cb9e9a2827f0d46ab318700e3098754a9a47dfebd3cae7afd83848e86",
   "pins" : [
+    {
+      "identity" : "lottie-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/airbnb/lottie-spm",
+      "state" : {
+        "revision" : "0aff16288f8dc1e3dab35cbf5cf45979673fd3df",
+        "version" : "4.6.1"
+      }
+    },
     {
       "identity" : "masko-player",
       "kind" : "remoteSourceControl",

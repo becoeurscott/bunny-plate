@@ -22,27 +22,28 @@ enum BuddyMove: String, CaseIterable, Identifiable {
     }
     var hint: String {
         switch self {
-        case .feed: "Tap anywhere to feed me"
+        case .feed: "Tap once and I'll eat the whole bowl"
         case .lift: "Tap fast to lift the weight!"
         case .pushup: "Tap fast to push me up!"
         case .run: "Tap faster, I run faster!"
         }
     }
-    static let repsNeeded = 10
-    /// Eating is one tap a bite. The others need fast tapping for each single one.
+    /// A whole bowl takes a while to eat, so three are plenty.
+    var repsNeeded: Int { self == .feed ? 3 : 10 }
+    /// Eating is one tap a bowl. The others need fast tapping for each single one.
     var needsSpeed: Bool { self != .feed }
     /// The bar stays full until the animation shows him all the way up.
     var goesUp: Bool { self == .lift || self == .pushup }
     /// What one full bar is called.
     var rep: String {
         switch self {
-        case .feed: "bite"
+        case .feed: "bowl"
         case .lift: "lift"
         case .pushup: "push-up"
         case .run: "sprint"
         }
     }
-    func count(_ n: Int) -> String { "\(n) of \(Self.repsNeeded) \(rep)s" }
+    func count(_ n: Int) -> String { "\(n) of \(repsNeeded) \(rep)s" }
 }
 
 /// The power behind one lift. Fast taps build it up; it drains all the time, so slow taps never get there.
@@ -58,14 +59,24 @@ struct BuddyEffort: Equatable {
     static let liftSeconds = 0.8
     /// The longest wait for the animation, in case it never reports back.
     static let longestLift = 3.0
+    /// One bowl without the animation, and the longest wait for it when it plays.
+    static let bowlSeconds = 2.0
+    static let longestBowl = 14.0
 
-    var done: Bool { reps >= BuddyMove.repsNeeded }
+    let move: BuddyMove
+    init(_ move: BuddyMove = .feed) { self.move = move }
+
+    var done: Bool { reps >= move.repsNeeded }
+    /// Busy with the bowl you gave him.
+    var eating: Bool { move == .feed && hold > 0 }
+    /// What to show as counted: a bowl counts once it is empty.
+    var counted: Int { eating ? reps - 1 : reps }
     /// The last lift is over too, so he can say thank you.
     var finished: Bool { done && hold == 0 }
     var bar: Double { hold > 0 ? 1 : min(power, 1) }
 
     /// True when this tap finishes a lift.
-    mutating func tap(_ move: BuddyMove) -> Bool {
+    mutating func tap() -> Bool {
         guard !done else { return false }
         pace = min(1, pace + 0.23)
         guard hold == 0 else { return false }
@@ -74,6 +85,7 @@ struct BuddyEffort: Equatable {
         power = 0
         reps += 1
         if move.goesUp { hold = Self.liftSeconds }
+        if move == .feed { hold = Self.bowlSeconds }
         return true
     }
     mutating func drain(_ seconds: Double) {
@@ -83,8 +95,8 @@ struct BuddyEffort: Equatable {
         if power > 0 { power = max(0, power - Self.drainPerSecond * seconds) }
     }
     /// The animation is playing: wait for `overhead` rather than a fixed time.
-    mutating func followLift() { if hold > 0 { hold = Self.longestLift } }
-    /// The bar is up. A short beat to enjoy it, then taps count again.
+    mutating func followLift() { if hold > 0 { hold = move == .feed ? Self.longestBowl : Self.longestLift } }
+    /// The bar is up, or the next bowl is there. A short beat to enjoy it, then taps count again.
     mutating func overhead() { hold = min(hold, 0.25) }
     mutating func drop() { power = 0; hold = 0; pace = 0 }
 }

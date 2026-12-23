@@ -26,10 +26,11 @@ enum ProgramEngine {
         let t = NutritionEngine.targets(for: p)
         if let weeks = t.weeksToGoal {
             let days = min(max(weeks * 7, 28), maxDays)
+            let pace = "about \(p.unit.pace(abs(p.targetWeightKg - p.weightKg) / Double(weeks))) a week"
             if weeks * 7 > maxDays {
-                return ProgramEstimate(days: days, reason: "Going from \(p.unit.weight(p.weightKg)) to \(p.unit.weight(p.targetWeightKg)) at a gentle pace takes over a year, so this is your first stage. We work it out again after that.")
+                return ProgramEstimate(days: days, reason: "Going from \(p.unit.weight(p.weightKg)) to \(p.unit.weight(p.targetWeightKg)) at \(pace) takes over a year, so this is your first stage. We work it out again after that.")
             }
-            return ProgramEstimate(days: days, reason: "Going from \(p.unit.weight(p.weightKg)) to \(p.unit.weight(p.targetWeightKg)) at a gentle pace takes about \(weeks) week\(weeks == 1 ? "" : "s").")
+            return ProgramEstimate(days: days, reason: "Going from \(p.unit.weight(p.weightKg)) to \(p.unit.weight(p.targetWeightKg)) at \(pace) takes about \(weeks) week\(weeks == 1 ? "" : "s").")
         }
         switch p.goal {
         case .performance:

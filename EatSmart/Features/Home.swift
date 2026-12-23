@@ -33,7 +33,16 @@ struct HomeView: View {
                         } else {
                             Card {
                                 ContentUnavailableView {
-                                    Label(store.programFinished ? "You finished your plan!" : "No plan yet", systemImage: store.programFinished ? "trophy.fill" : "calendar.badge.plus")
+                                    if store.programFinished {
+                                        VStack(spacing: 8) {
+                                            SproutClipView(.trophy, size: 190)
+                                                .padding(.vertical, -14)
+                                                .accessibilityHidden(true)
+                                            Text("You finished your plan!").font(.system(.title2, design: .rounded, weight: .heavy))
+                                        }
+                                    } else {
+                                        Label("No plan yet", systemImage: "calendar.badge.plus")
+                                    }
                                 } description: {
                                     Text("Build a week of meals that fits your goal and budget.")
                                 } actions: {
@@ -262,8 +271,8 @@ struct HomeSlider: View {
             if let r = idea { recipeSlide(r, tag: "TRY SOMETHING NEW", cta: "See recipe", color: Color(hex: 0xB3ACF5)) }
         case .shopping:
             Button { store.tab = .shopping } label: {
-                slideBody(tag: "SHOPPING", title: store.cart.isEmpty ? "What will you cook this week?" : "\(store.shopping.count) things on your list",
-                          cta: store.cart.isEmpty ? "Choose recipes" : "Open list", color: Color(hex: 0x8FD6A8)) {
+                slideBody(tag: "SHOPPING", title: store.listIsEmpty ? "What will you cook this week?" : "\(store.shopping.count) things on your list",
+                          cta: store.listIsEmpty ? "Choose recipes" : "Open list", color: Color(hex: 0x8FD6A8)) {
                     SproutClipView(.shopping, size: 165)
                 }
             }
@@ -479,7 +488,7 @@ struct BudgetCard: View {
                         .foregroundStyle(over ? Color(hex: 0xB3322E) : Color.brandDark)
                 }
                 ProgressView(value: min(cost, budget), total: max(budget, 1)).tint(over ? Color.danger : Color.brand)
-                Text(store.cart.isEmpty ? "Choose what you'll cook to see the cost." : "Your list costs about \(cost.money) of \(budget.money)").font(.caption).opacity(0.75)
+                Text(store.listIsEmpty ? "Choose what you'll cook to see the cost." : "Your list costs about \(cost.money) of \(budget.money)").font(.caption).opacity(0.75)
             }
             .foregroundStyle(Color.ink)
             .joyCard(.mint)

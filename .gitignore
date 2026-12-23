@@ -4,3 +4,7 @@ DerivedData/
 build/
 # Stray copies of the project
 EatSmart [0-9]*.xcodeproj/
+# Holds the backend admin key
+.insforge/
+# Stray numbered copies of cook animations (the build leaves them out)
+EatSmart/Cooking/* [0-9]*.json

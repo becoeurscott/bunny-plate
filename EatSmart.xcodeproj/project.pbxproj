@@ -7,77 +7,535 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		003DD3DEBBFC50EA2726371D /* cook-blend-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = 44040F3DA6DF85EA34C21184 /* cook-blend-sauce.json */; };
 		01433395B8A34B582B74D172 /* Lessons.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70AB999DD1CEF058C3C79B8 /* Lessons.swift */; };
 		017658D2B6C9CBA93D758F53 /* NutritionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334649450ACDDEFF5FBA92D7 /* NutritionEngine.swift */; };
+		05373C517B5F4A3804F9075F /* cook-temper-chocolate.json in Resources */ = {isa = PBXBuildFile; fileRef = BEB349BB2F31202C66B11E2D /* cook-temper-chocolate.json */; };
+		05F79F852F4FBECF26113C59 /* cook-steam.json in Resources */ = {isa = PBXBuildFile; fileRef = 186B82928962FE346ED1E606 /* cook-steam.json */; };
+		06FAB73749C8CA589E820B91 /* cook-wash-vegetables.json in Resources */ = {isa = PBXBuildFile; fileRef = F2CCEB181923438A79912BE6 /* cook-wash-vegetables.json */; };
+		081B60D43711288F5470A353 /* cook-measure-liquid.json in Resources */ = {isa = PBXBuildFile; fileRef = 16EACFEC76A8C4DDB09742CE /* cook-measure-liquid.json */; };
+		08E49D08099C1AA774939E27 /* cook-deep-fry.json in Resources */ = {isa = PBXBuildFile; fileRef = C0A23E702BDB7922D1D19AA8 /* cook-deep-fry.json */; };
+		0A98AA3BFCABCBD090AF0914 /* cook-preheat.json in Resources */ = {isa = PBXBuildFile; fileRef = 80AFE197479C1EE5AEED0C32 /* cook-preheat.json */; };
+		0AB819A7B0583DDA9833BE00 /* cook-add-rice.json in Resources */ = {isa = PBXBuildFile; fileRef = DBD08F6513B2B3A40BA7D380 /* cook-add-rice.json */; };
+		0C26A9748AC336FF895B71C4 /* cook-add-onions.json in Resources */ = {isa = PBXBuildFile; fileRef = 293DCDEBF0E0A1F0069C84E9 /* cook-add-onions.json */; };
+		0C2F348AC5B9D6AA18E91493 /* cook-serve-rice.json in Resources */ = {isa = PBXBuildFile; fileRef = 40F173873DD6267289F19EA1 /* cook-serve-rice.json */; };
+		0C2F86B4E3D4435778667DFE /* cook-wash-tomatoes.json in Resources */ = {isa = PBXBuildFile; fileRef = 1D310F12510B938E7EA42F78 /* cook-wash-tomatoes.json */; };
+		0E003150BCE47410F0E97D7E /* FoodsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E682888DE9E163F7DC0B588F /* FoodsTests.swift */; };
+		1205A877E75EC4057DC265B0 /* Subscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1FC38C427B0751BA563EF60 /* Subscription.swift */; };
+		1323B8060947997E12263138 /* cook-wash-rice.json in Resources */ = {isa = PBXBuildFile; fileRef = F99E7C26BDE53189F70D64F1 /* cook-wash-rice.json */; };
+		13BF0864880F2E918A48E9BD /* cook-drain-can.json in Resources */ = {isa = PBXBuildFile; fileRef = 2DCF6321253D2AA91AD9C292 /* cook-drain-can.json */; };
+		155F2C5317613BFE73395E5E /* cook-serve-tofu.json in Resources */ = {isa = PBXBuildFile; fileRef = 4FF1E4CE9496614BCE9740FB /* cook-serve-tofu.json */; };
+		157B850249CA00957A195BC1 /* cook-soften-onions.json in Resources */ = {isa = PBXBuildFile; fileRef = 5106C90DE1ED3496B6BA66EF /* cook-soften-onions.json */; };
+		15BE037B3529C803CA1B422B /* cook-put-on-gloves.json in Resources */ = {isa = PBXBuildFile; fileRef = DBA19A829EDF55B92CC1C3F3 /* cook-put-on-gloves.json */; };
+		16F7D5FB06A34DF7C0A1ABE9 /* CloudBackupTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F098F4FFEB189DB7FB53D1A2 /* CloudBackupTests.swift */; };
+		17D2E5D9058B674DFF8F8234 /* cook-grease-pan.json in Resources */ = {isa = PBXBuildFile; fileRef = 079B5DDA7882FE5F04B9855C /* cook-grease-pan.json */; };
+		18BA30B6E259465ECC257F51 /* cook-clean-seafood.json in Resources */ = {isa = PBXBuildFile; fileRef = AB528D0CD76A183D05A88CB4 /* cook-clean-seafood.json */; };
+		1B68A64A11AD0043DA85E364 /* cook-roast-vegetables.json in Resources */ = {isa = PBXBuildFile; fileRef = B889FB4420A1F344F56B6E8A /* cook-roast-vegetables.json */; };
+		1B6D3A9A49BB78CB8A496193 /* cook-cook.json in Resources */ = {isa = PBXBuildFile; fileRef = 49500560B986AF0EE5AA0FBF /* cook-cook.json */; };
 		1C9056213704BF77B36F0FE6 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B1179B42F28FF8F3F8BB6F /* Home.swift */; };
+		1CBF449D2308D8D62C36177E /* cook-slice-tomato.json in Resources */ = {isa = PBXBuildFile; fileRef = 5831C2531E0164D5384170E6 /* cook-slice-tomato.json */; };
+		1E6AE15FB2002C8A88C65B37 /* cook-separate-cloves.json in Resources */ = {isa = PBXBuildFile; fileRef = 8933080EE2944F7EC90B89B5 /* cook-separate-cloves.json */; };
+		1FC38B26CDD7FB93A11D7F34 /* cook-taste-season.json in Resources */ = {isa = PBXBuildFile; fileRef = A45D0EA82AB88A10BD41A557 /* cook-taste-season.json */; };
+		1FFC9D07660B732026E5E437 /* cook-drizzle-oil.json in Resources */ = {isa = PBXBuildFile; fileRef = C4B9920F0C1DC87D42C3D7CE /* cook-drizzle-oil.json */; };
+		215186029485E71B804DD660 /* cook-stir-pasta.json in Resources */ = {isa = PBXBuildFile; fileRef = C2E4ECA2DEA3D3C0F710A438 /* cook-stir-pasta.json */; };
+		26D9D1DC9D08387866C07344 /* cook-whisk-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = 448E7851C0D9F4E810F752C1 /* cook-whisk-sauce.json */; };
+		29F0379277F207CE40C127AE /* cook-combine-jar.json in Resources */ = {isa = PBXBuildFile; fileRef = 906A043418193FC6861E412D /* cook-combine-jar.json */; };
+		2E4B0E8A788616DCE11874FA /* cook-peel.json in Resources */ = {isa = PBXBuildFile; fileRef = 3312C67BA513A1CC540B5914 /* cook-peel.json */; };
+		2E550A41B49E237028270227 /* SubscriptionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D69F2F02DCC45FA490D24A /* SubscriptionTests.swift */; };
+		30984958C814B2FFEEC6D0E6 /* cook-food-waste.json in Resources */ = {isa = PBXBuildFile; fileRef = D1B3B5157BBFAA9E520432A3 /* cook-food-waste.json */; };
 		30B0572A557F72BEA16FBE5F /* EatSmartApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3418334E097AF23C81E776A5 /* EatSmartApp.swift */; };
 		327E00352BA3F2DF0A62EBB1 /* BuddyViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F276D42762AADB46CAE07A93 /* BuddyViews.swift */; };
+		33B3A2E8CB57CE834754FC35 /* cook-drain-cooked.json in Resources */ = {isa = PBXBuildFile; fileRef = F7C24F94D7600FF22D6678A2 /* cook-drain-cooked.json */; };
 		348A12EC9C76BA3BE951D232 /* HomeStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAFC975E6DAF44C08EE40C47 /* HomeStyles.swift */; };
+		35188895AAEF10D224EC9013 /* cook-flambe.json in Resources */ = {isa = PBXBuildFile; fileRef = D9F4C309D8451374F7B39943 /* cook-flambe.json */; };
+		360066131E575B1D32CB9D1E /* cook-cover-pot.json in Resources */ = {isa = PBXBuildFile; fileRef = C8C3E8B32D177AFF5C4D90FB /* cook-cover-pot.json */; };
+		361BA6B38E092C81FF053348 /* cook-pipe-cream.json in Resources */ = {isa = PBXBuildFile; fileRef = C317A798643317C7FB69673B /* cook-pipe-cream.json */; };
 		370E1FDB4B72ADEE6A7BD123 /* Shopping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D75DFAEE00E39487D778256 /* Shopping.swift */; };
+		3A186A84F5AF1D0029099CA2 /* cook-chop-banana.json in Resources */ = {isa = PBXBuildFile; fileRef = 64B8F491438BC737EF5C969C /* cook-chop-banana.json */; };
+		3AB28D45145761FA903CB1AA /* cook-drain-oil.json in Resources */ = {isa = PBXBuildFile; fileRef = C2A2F331645530CD959C1871 /* cook-drain-oil.json */; };
 		3B029508E0D5B6F3F20E3BBF /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD0E2D80B50AA59699B7EB8 /* Reminders.swift */; };
+		3B0D34ACBF70F03485A6FB63 /* cook-add-herbs.json in Resources */ = {isa = PBXBuildFile; fileRef = A7210107DB9281A594E2728A /* cook-add-herbs.json */; };
 		3CD616BB0547AF6A47382876 /* Recipes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F6CC486677754BD739BBBC /* Recipes.swift */; };
+		3D1183536AB337BFD0DACAAE /* cook-lemon-wedge.json in Resources */ = {isa = PBXBuildFile; fileRef = 3D1BFF063BDAAD637D7C2E40 /* cook-lemon-wedge.json */; };
+		3DD732968A9B75C68166FABA /* cook-mix-batter.json in Resources */ = {isa = PBXBuildFile; fileRef = 8E6F9EFCBC30699BCAA33279 /* cook-mix-batter.json */; };
+		3E390845370D77C3061E7792 /* cook-marinate-fish.json in Resources */ = {isa = PBXBuildFile; fileRef = DDD5EC8141C33D65545B478D /* cook-marinate-fish.json */; };
+		3F85C57E039C8C5A38FCA493 /* cook-activate-yeast.json in Resources */ = {isa = PBXBuildFile; fileRef = DD0B657E81926935A81A1F5E /* cook-activate-yeast.json */; };
+		406FB89CB4AE1DC3D6C11A2F /* CloudBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9EDA815C034DF80D53601A5 /* CloudBackup.swift */; };
+		414480A9A799F81D9BDEF266 /* cook-knead-dough.json in Resources */ = {isa = PBXBuildFile; fileRef = 986FA7B639AFDCF695F6DEF2 /* cook-knead-dough.json */; };
+		425107D64D81C20C5F0D435B /* cook-drizzle-dressing.json in Resources */ = {isa = PBXBuildFile; fileRef = 08926631C4A74DAF4F0FD347 /* cook-drizzle-dressing.json */; };
+		468A14E5176116D8AE2BA5B5 /* cook-chill.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DC9F03AC7C7E7BDFDD3DD0C /* cook-chill.json */; };
+		46A5619D7867928824ED6894 /* cook-scramble.json in Resources */ = {isa = PBXBuildFile; fileRef = A01F47D2A8381E7776886481 /* cook-scramble.json */; };
+		46AE4A0B34C2B82B22D3162F /* cook-roll-dough.json in Resources */ = {isa = PBXBuildFile; fileRef = 7C14D48E334E35D8D9541B56 /* cook-roll-dough.json */; };
+		473AC76BF380C47D3B1C5F75 /* cook-fry-mince.json in Resources */ = {isa = PBXBuildFile; fileRef = FD3E21490201F0F12E0CA675 /* cook-fry-mince.json */; };
+		478A35D99DA027EC1958E89F /* cook-rough-chop.json in Resources */ = {isa = PBXBuildFile; fileRef = 9C389B7D007EA8F840F9F762 /* cook-rough-chop.json */; };
+		4799FA568CBF55F381D454EE /* CookAnimationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C4C89CBCD5CC163F9A5EDAC /* CookAnimationTests.swift */; };
+		481B65251E15F9B7969A78E4 /* cook-add-pepper.json in Resources */ = {isa = PBXBuildFile; fileRef = F972BE27879AB2C9AF126661 /* cook-add-pepper.json */; };
+		488B2561C6D488E180AE3057 /* Paywall.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7739B71638B0B907DEFD592 /* Paywall.swift */; };
+		49682297D170B905DD09469E /* cook-garnish.json in Resources */ = {isa = PBXBuildFile; fileRef = C0DF7A4C57AD547088E75F89 /* cook-garnish.json */; };
+		49A7B039BDF4F4EA11A26DFB /* cook-fry-vegetables.json in Resources */ = {isa = PBXBuildFile; fileRef = B5071B21A93B634B84B3F399 /* cook-fry-vegetables.json */; };
 		4AA2F8197473D1BB85D029B5 /* Buddy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59CCAC2BA63E4E82D4D575EB /* Buddy.swift */; };
 		4B57F7E5DB23B7B677CAE694 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B71A82AF927AA80F8630A33 /* Profile.swift */; };
+		4C1AF9FD136160ED48E75958 /* cook-high-heat.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B6AA0E1C766C32BD630FA0C /* cook-high-heat.json */; };
+		4CC4AC9A480EE8E79EBA76FF /* cook-fry-tofu.json in Resources */ = {isa = PBXBuildFile; fileRef = 9ACF796EF942F9E2C1CE2148 /* cook-fry-tofu.json */; };
+		4D66B0783A2EFD2968512E77 /* cook-cut-wedges.json in Resources */ = {isa = PBXBuildFile; fileRef = 3A621791473FC6CF2B3C91A6 /* cook-cut-wedges.json */; };
+		4EB551A0A605D105806A465B /* cook-marinate-chicken.json in Resources */ = {isa = PBXBuildFile; fileRef = 4CAB5ED0F914AEB2F4043C22 /* cook-marinate-chicken.json */; };
+		4F2CAC85C287F2B90BC41542 /* cook-scrub-potatoes.json in Resources */ = {isa = PBXBuildFile; fileRef = E17067B33412237C94240BF3 /* cook-scrub-potatoes.json */; };
+		4F614E31F9FCAF50BB3ED126 /* cook-crush-garlic.json in Resources */ = {isa = PBXBuildFile; fileRef = 32CB27528F2B54934A0FC96C /* cook-crush-garlic.json */; };
+		4F7C417C035DBBAA56ADA2BF /* cook-mash.json in Resources */ = {isa = PBXBuildFile; fileRef = 23BB9FA2029A271E328142D3 /* cook-mash.json */; };
+		4F949C25924AE1A1652A00A5 /* cook-halve-tomato.json in Resources */ = {isa = PBXBuildFile; fileRef = 59B7CED5E7A5A2CEF6F1B90E /* cook-halve-tomato.json */; };
+		50457390EB900059F1613559 /* cook-serve-dip.json in Resources */ = {isa = PBXBuildFile; fileRef = 08986FFD5FB1FCE579501406 /* cook-serve-dip.json */; };
 		5050B942A05C430E847F7AAE /* GoalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CC4EBD7EF6C0255CDF94F95 /* GoalCard.swift */; };
+		51600CAF7007B390814E826F /* cook-fry-meat.json in Resources */ = {isa = PBXBuildFile; fileRef = 52FCA04CB7B41490D0947BB3 /* cook-fry-meat.json */; };
+		517E6D70F4289D87C35E7CD4 /* cook-dice-carrots.json in Resources */ = {isa = PBXBuildFile; fileRef = 7B5E4737F12759DCA76FF0C3 /* cook-dice-carrots.json */; };
+		528883634168942750873744 /* cook-melt-butter.json in Resources */ = {isa = PBXBuildFile; fileRef = BA34A8BBAAE1C90ED5BF359C /* cook-melt-butter.json */; };
+		5321F8CAC0E903921D355153 /* cook-level-cup.json in Resources */ = {isa = PBXBuildFile; fileRef = B9A5734A99B1B4785CF0D8E9 /* cook-level-cup.json */; };
+		53EE02D35C79310897793E3F /* cook-toast-rice.json in Resources */ = {isa = PBXBuildFile; fileRef = 634B5D363DA4FC09A6D66131 /* cook-toast-rice.json */; };
+		55FBA8B16865C4A000E0A32B /* cook-remove-tray.json in Resources */ = {isa = PBXBuildFile; fileRef = 54B9CFF682D6FA5D4DA44D8E /* cook-remove-tray.json */; };
+		57299B6CC2F127EC3CD008D4 /* cook-measure-oil.json in Resources */ = {isa = PBXBuildFile; fileRef = AB02B1CEC8D84E61A98E6B9B /* cook-measure-oil.json */; };
+		57BC0C2AC6F2C522B1DE489B /* ReceiptScan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77A600E5BBE877655BAED972 /* ReceiptScan.swift */; };
+		5829558BE520BA03366DEC82 /* CookAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB2E6EB915D3509235DE087 /* CookAnimation.swift */; };
+		589DAE30960EADD2098DDD06 /* cook-sift-flour.json in Resources */ = {isa = PBXBuildFile; fileRef = CB71C9D565EAA01426C0B03F /* cook-sift-flour.json */; };
+		58AC27ACFC575F3578692962 /* cook-fluff-rice.json in Resources */ = {isa = PBXBuildFile; fileRef = 7C2E24FE47DC846689704243 /* cook-fluff-rice.json */; };
+		58E74C821BD8A0A0947A4A53 /* cook-check-temperature.json in Resources */ = {isa = PBXBuildFile; fileRef = 5647FA2D411DD5C864EB7FFC /* cook-check-temperature.json */; };
+		597B1096BCAA26B7AB00A7DC /* cook-line-tray.json in Resources */ = {isa = PBXBuildFile; fileRef = D1A8045CAD003602F868D4F3 /* cook-line-tray.json */; };
+		5B1E7EE7C67FC52B04A19580 /* cook-pat-dry.json in Resources */ = {isa = PBXBuildFile; fileRef = E15EB0783DF41E48F9DCA056 /* cook-pat-dry.json */; };
+		5B3428796B4BACC5D26A1D6F /* cook-fold.json in Resources */ = {isa = PBXBuildFile; fileRef = 1369946E06AC0A5CE57D989B /* cook-fold.json */; };
+		5DA5FF3EEC75B80AFCF47A3E /* cook-store-leftovers.json in Resources */ = {isa = PBXBuildFile; fileRef = 05F83128F11536D76E591DF1 /* cook-store-leftovers.json */; };
+		5E0AB76F69E3FE0490B6F771 /* cook-wash-hands.json in Resources */ = {isa = PBXBuildFile; fileRef = 8FB948A937E192CC1978C3E7 /* cook-wash-hands.json */; };
+		5EB7A3C83A5ED22D9868B2D2 /* cook-plate-food.json in Resources */ = {isa = PBXBuildFile; fileRef = 4E42602ADE6CAA0E10B4A3CC /* cook-plate-food.json */; };
+		5EE4765B881DFA44302BB18A /* DishPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DAC02332B1B081551E34DCE /* DishPage.swift */; };
 		5FE678C703C96439F3B92AE3 /* Plan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01090432FDEA048E9CBE8D72 /* Plan.swift */; };
+		5FFE6728305DE327F64BEE85 /* cook-ice-bath.json in Resources */ = {isa = PBXBuildFile; fileRef = 0F7E95C28A84F1B6E7714FEA /* cook-ice-bath.json */; };
+		61E5DE88010BBE6A0F622315 /* cook-cool.json in Resources */ = {isa = PBXBuildFile; fileRef = 70088E1ED3E83A03F7B15524 /* cook-cool.json */; };
+		625CC8BB72322FB7B8B9D946 /* cook-chop-tofu.json in Resources */ = {isa = PBXBuildFile; fileRef = AE277B52AB13EE5D51E3F756 /* cook-chop-tofu.json */; };
+		65C18944AF660E1107B8656E /* cook-whisk.json in Resources */ = {isa = PBXBuildFile; fileRef = 049953052675CC23BBFC226A /* cook-whisk.json */; };
+		66B5158F1617F683CC094CEB /* cook-refrigerate.json in Resources */ = {isa = PBXBuildFile; fileRef = 03F8A8F00EF85C93C7021B4C /* cook-refrigerate.json */; };
+		66E6C44C978859F0691D95A0 /* cook-trim.json in Resources */ = {isa = PBXBuildFile; fileRef = 3E847396D885EC088515FF1B /* cook-trim.json */; };
+		66F0785C2BE85C965C737E8E /* cook-check-doneness.json in Resources */ = {isa = PBXBuildFile; fileRef = C41E0B2A540670E0EEB26AF1 /* cook-check-doneness.json */; };
+		670C4869C2EAF39B738DCA28 /* cook-final-seasoning.json in Resources */ = {isa = PBXBuildFile; fileRef = 1D9BADE03FF8E0A404BB5F0C /* cook-final-seasoning.json */; };
 		69A0B02544FCDB7C66104A6F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93088CD67C8E5B4FD1475799 /* Models.swift */; };
+		69C5831376CE23821DEAFCCF /* cook-drain.json in Resources */ = {isa = PBXBuildFile; fileRef = A29A438E179390B499EFC1B6 /* cook-drain.json */; };
+		6B8A270583E91F50A46DEB9D /* cook-chop-chicken.json in Resources */ = {isa = PBXBuildFile; fileRef = 0D3B979069D4EC845EF43D9E /* cook-chop-chicken.json */; };
 		6CC8155A9E9A0BBF6ACC08B6 /* Program.swift in Sources */ = {isa = PBXBuildFile; fileRef = 824803D3016E6D9FD7939AC0 /* Program.swift */; };
+		6F9370FC6A535126DA7CCB85 /* cook-remove-stem.json in Resources */ = {isa = PBXBuildFile; fileRef = 9B70EA634116ACF62C219B84 /* cook-remove-stem.json */; };
 		7040B0B49991CA1A4B1B340A /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778B2353B1D485F81629DAFF /* SampleData.swift */; };
+		707F3501371CCB844FD1C410 /* cook-cook-rice.json in Resources */ = {isa = PBXBuildFile; fileRef = 7DDDA53955636207A1F7BFEF /* cook-cook-rice.json */; };
+		71AB8ACAC45F5885BBD03FC8 /* cook-beat-butter.json in Resources */ = {isa = PBXBuildFile; fileRef = 07AF6B8C097F2D12E0F8B7E7 /* cook-beat-butter.json */; };
+		73603B1D91E3B5C48FFBF46F /* RecipeLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6A087D766EC27FBBD3A598 /* RecipeLibraryTests.swift */; };
 		743907901989A1CC5EE4C4CD /* ChooseRecipes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84024837CB011EBE63D3A856 /* ChooseRecipes.swift */; };
+		7487CB2CFD21757694E72F25 /* cook-low-heat.json in Resources */ = {isa = PBXBuildFile; fileRef = C609ACE0267DA694F819B214 /* cook-low-heat.json */; };
+		774A2FF49DF98CA6AB4CB4EE /* cook-halve-onion.json in Resources */ = {isa = PBXBuildFile; fileRef = B789EF82B8C8F479703C730B /* cook-halve-onion.json */; };
+		77D85333D9894D893904E106 /* cook-clean-mushrooms.json in Resources */ = {isa = PBXBuildFile; fileRef = 59E9A8ED2C2B9A1FF68B6CC9 /* cook-clean-mushrooms.json */; };
+		78087C3E5E5EEA81EE3087A0 /* cook-measure-spices.json in Resources */ = {isa = PBXBuildFile; fileRef = 1275A483F321E2B81EC90FA6 /* cook-measure-spices.json */; };
+		7871FA5700FBBC0F59BDD939 /* cook-sanitize-counter.json in Resources */ = {isa = PBXBuildFile; fileRef = 24A129D76FDA5474BAA387DF /* cook-sanitize-counter.json */; };
 		78BC80C67B658A56340E186E /* Amounts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47FF161BDE2ADFACF10EB632 /* Amounts.swift */; };
 		78C9F7CA0C60194219D0F397 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD84C8AEAC3E32DC2514E3D /* Theme.swift */; };
 		79F4D6C0AE2F3E3428E45B83 /* Welcome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FB8BE48F015D9A033F49A5 /* Welcome.swift */; };
+		7A09DC65A865819159E875AE /* cook-pour-stock.json in Resources */ = {isa = PBXBuildFile; fileRef = 90D8A3D8E4E96B018FB460E6 /* cook-pour-stock.json */; };
+		7A2B5C366E964642F8A5F2A3 /* cook-roast-salmon.json in Resources */ = {isa = PBXBuildFile; fileRef = AA215124C3E2183058B15FAE /* cook-roast-salmon.json */; };
+		7ABD5C1BED2BE630B623AD81 /* cook-boil-ingredients.json in Resources */ = {isa = PBXBuildFile; fileRef = A802AE4AE7B238AB1CD06577 /* cook-boil-ingredients.json */; };
+		7E1181A6EB82038641667198 /* cook-peel-onion.json in Resources */ = {isa = PBXBuildFile; fileRef = 6F7DE8D2A0AF059D9FB70F0A /* cook-peel-onion.json */; };
+		80003BF1BFC2722886091397 /* GiftView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6477A28A9C5BB7801384E23F /* GiftView.swift */; };
+		808437183F115ACFBA758686 /* cook-flip.json in Resources */ = {isa = PBXBuildFile; fileRef = 7F00C25D3BC911973D9DD522 /* cook-flip.json */; };
+		813A7FAC61765B9BD7A4372F /* cook-dice-onion.json in Resources */ = {isa = PBXBuildFile; fileRef = FA30804EB8C9071767B8FB82 /* cook-dice-onion.json */; };
+		824ADBD43912A355713FC4AE /* cook-cut-rounds.json in Resources */ = {isa = PBXBuildFile; fileRef = 91414A46D3D16ACFB8119D83 /* cook-cut-rounds.json */; };
+		84FCE496F5123DF2B9CF475D /* cook-remove-lid.json in Resources */ = {isa = PBXBuildFile; fileRef = 857D23A8705067320173E8AE /* cook-remove-lid.json */; };
+		85FBDF9E3E4CCC25C38F4D72 /* cook-emulsify.json in Resources */ = {isa = PBXBuildFile; fileRef = B6E24A8129750D6C8F1430B5 /* cook-emulsify.json */; };
+		86FC8835946D3D59EF59C150 /* cook-cut-strips.json in Resources */ = {isa = PBXBuildFile; fileRef = C90D15A86C254E7C8C8DD5C8 /* cook-cut-strips.json */; };
+		87ABBD19E30630427D0D81CD /* cook-simmer-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = 080CEAC491797529F06CCDDC /* cook-simmer-sauce.json */; };
+		895CA93B8CA5D336AD233AB9 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 719B4DF48FE327CD46592D06 /* Lottie */; };
+		8A7AB967C77452F30D785D4B /* cook-add-cream.json in Resources */ = {isa = PBXBuildFile; fileRef = 7136A477C330CF7A923C668D /* cook-add-cream.json */; };
+		8A92FED9BACE1CB366277826 /* cook-crush-tomato.json in Resources */ = {isa = PBXBuildFile; fileRef = 793FF6434B439B8131AD7351 /* cook-crush-tomato.json */; };
 		8B1DB015A68B7CA785AC2EE4 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7B8130E57200831EA69C3D /* Onboarding.swift */; };
+		8BAF597351A8F6740CDBBC54 /* cook-heat.json in Resources */ = {isa = PBXBuildFile; fileRef = A746E8BB975589947451BFB3 /* cook-heat.json */; };
 		8C29FDA5D17E688F96CCF045 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8A46E515BB7A6FE02409CBC /* Assets.xcassets */; };
+		8DED266DC8B1C6AF5D56EB9C /* cook-rinse-fruit.json in Resources */ = {isa = PBXBuildFile; fileRef = 913722A35668A0029FFFB284 /* cook-rinse-fruit.json */; };
+		8FFB2430C4E25957DB45B53A /* cook-simmer.json in Resources */ = {isa = PBXBuildFile; fileRef = 23FCC5783113DA2212B8BF2E /* cook-simmer.json */; };
+		9022BB2016A7830A69210521 /* cook-chop-vegetables.json in Resources */ = {isa = PBXBuildFile; fileRef = A135140D56634D708916CD4A /* cook-chop-vegetables.json */; };
+		90ACCF193BF29DFAACDF75C3 /* cook-decorate-pastry.json in Resources */ = {isa = PBXBuildFile; fileRef = 0DA919FA74B9F152449352A6 /* cook-decorate-pastry.json */; };
+		91DD0C4032C7FE3B179BC3FE /* Foods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01BAC1A07ACC48948B243E0B /* Foods.swift */; };
+		92E708E3D9C413AADCC4F964 /* cook-serve-sandwich.json in Resources */ = {isa = PBXBuildFile; fileRef = 8804363868A95B007BA8B0B4 /* cook-serve-sandwich.json */; };
 		9382E9EC779162B35EE11019 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED14B52EC76607284B90C28B /* AppStore.swift */; };
+		964449FECF3C46DE230FB186 /* cook-drain-vegetables.json in Resources */ = {isa = PBXBuildFile; fileRef = 8BBB15F377AD74D3C69192FE /* cook-drain-vegetables.json */; };
+		96495D407B892D8515629114 /* jingle.wav in Resources */ = {isa = PBXBuildFile; fileRef = 0252A68AB8C4C41AC1333D41 /* jingle.wav */; };
+		99B5CB5AFBF9E6A35C4E6BE0 /* cook-separate-eggs.json in Resources */ = {isa = PBXBuildFile; fileRef = BC6D8D59611B5072C64676EB /* cook-separate-eggs.json */; };
+		9B5FB332AA7924560F04718B /* cook-pour-seasoning.json in Resources */ = {isa = PBXBuildFile; fileRef = 1FBD007EDAFA1D430C03BA6B /* cook-pour-seasoning.json */; };
+		9B7B07B5001E4E25145543AC /* cook-wipe-plate.json in Resources */ = {isa = PBXBuildFile; fileRef = BCB494AF2A20F1A268DB3F44 /* cook-wipe-plate.json */; };
 		9B8C42FB1D0578668E221197 /* Splash.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26FF4289B1C299AB4E77DBA6 /* Splash.swift */; };
+		9DAF55DCE6B493BC5C58CB99 /* cook-toast-spices.json in Resources */ = {isa = PBXBuildFile; fileRef = 2BDCACA4C32488B3740F605D /* cook-toast-spices.json */; };
+		9E20AD6C3C1611D5DEC3B128 /* cook-spoon.json in Resources */ = {isa = PBXBuildFile; fileRef = 85EB81D5DD7BFC50BCC32EB0 /* cook-spoon.json */; };
+		9E9F95AA465642D8B82A306E /* cook-slice.json in Resources */ = {isa = PBXBuildFile; fileRef = 198B9CD3ECE68C56478C7D56 /* cook-slice.json */; };
+		9FC253735AD740FAEC401E00 /* cook-blanch.json in Resources */ = {isa = PBXBuildFile; fileRef = 610CAACF21E4C7D62D86E147 /* cook-blanch.json */; };
+		A189357F9B9B8323766DA070 /* cook-sprinkle-herbs.json in Resources */ = {isa = PBXBuildFile; fileRef = 88B200818ED0736AC4F4225B /* cook-sprinkle-herbs.json */; };
+		A1A233EA0F39266388A3028A /* cook-wrap.json in Resources */ = {isa = PBXBuildFile; fileRef = AB59B73C302D99D3B540513F /* cook-wrap.json */; };
+		A2F0EC922BF1085D80BCF298 /* cook-add-tomato-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = 57DD520151DF07552C3FA432 /* cook-add-tomato-sauce.json */; };
+		A44B78A27F2EC81D3B722F56 /* cook-clean-knife.json in Resources */ = {isa = PBXBuildFile; fileRef = 3670F692A289BFDE01D4E358 /* cook-clean-knife.json */; };
+		A450CDF9629ED868D8065BCB /* cook-brunoise.json in Resources */ = {isa = PBXBuildFile; fileRef = 182DC1441EED0D4072CA9961 /* cook-brunoise.json */; };
+		A69219790530BB789A9CE19B /* cook-dice.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DF7C9C476B17B3F1ECA25FD /* cook-dice.json */; };
+		A69242162EFFBADED2AA775B /* cook-coat.json in Resources */ = {isa = PBXBuildFile; fileRef = 06ADA4B793750FE07AC2A3A3 /* cook-coat.json */; };
+		A7534B6BD647CA2253E375B9 /* cook-chop-green-onion.json in Resources */ = {isa = PBXBuildFile; fileRef = D355D52E671F0DE25B79D33E /* cook-chop-green-onion.json */; };
+		A8295837C53640EA31E78113 /* cook-egg-wash.json in Resources */ = {isa = PBXBuildFile; fileRef = 972EBF13D3D95FD9D2C9D97F /* cook-egg-wash.json */; };
+		AB87E7D8D2F9FC8EEB409830 /* cook-stir-in.json in Resources */ = {isa = PBXBuildFile; fileRef = E99087E3564629ED50922A6C /* cook-stir-in.json */; };
+		ABAB5EFB8B63292E8133CED6 /* cook-smoke.json in Resources */ = {isa = PBXBuildFile; fileRef = 3C1D29D18AED665B5F124D69 /* cook-smoke.json */; };
+		AE1DC7F2519197477D8FA530 /* cook-pour-batter.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F61ED336CA0576184D5D177 /* cook-pour-batter.json */; };
 		AE88208BA85619AB67385E95 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 37D53D3CA1B27B0368EE0B26 /* PrivacyInfo.xcprivacy */; };
+		AEA976C03F08CB89E8C25AFB /* GiftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ADFAE24D95127758133700A /* GiftTests.swift */; };
+		AF23CC6F9CE500AD2BD71049 /* cook-boil.json in Resources */ = {isa = PBXBuildFile; fileRef = 12A0A77B4A694BDB213AE03C /* cook-boil.json */; };
+		AFEAEB7141F91E1C77E8F367 /* cook-shape-bread.json in Resources */ = {isa = PBXBuildFile; fileRef = 294E86B6EF834F1DA7F733D5 /* cook-shape-bread.json */; };
+		B04A3088A61A814951D44912 /* cook-boil-water.json in Resources */ = {isa = PBXBuildFile; fileRef = 9C6E2938110552DB1167E0CB /* cook-boil-water.json */; };
+		B1BEECAAD388B5542C0D08B1 /* cook-top.json in Resources */ = {isa = PBXBuildFile; fileRef = 8E98F744FEF84EE45CB15E1B /* cook-top.json */; };
+		B275917193CE76C37AAE6BE7 /* cook-measure-rice-water.json in Resources */ = {isa = PBXBuildFile; fileRef = E521E13761E74EF2425B2EF4 /* cook-measure-rice-water.json */; };
+		B3BFE09020850F1A39D6E6FB /* PaceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A2186D0392742517F1C235 /* PaceTests.swift */; };
 		B5F2C6B48875C784B90B7CA9 /* DataViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FC911F9AE03B085C58547A /* DataViews.swift */; };
+		B5FAA17EA9FAD2CDC99D5171 /* cook-brown-meat.json in Resources */ = {isa = PBXBuildFile; fileRef = 394E32A5567517B0347A6F99 /* cook-brown-meat.json */; };
 		B6775C2109F6FFE22FBD9DBD /* Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC94F99C7EF92B33CCE7242 /* Units.swift */; };
+		B79C1DC3CD061C76F06551F1 /* cook-serve-chicken.json in Resources */ = {isa = PBXBuildFile; fileRef = 7FEA93C8AC4719AB06AA1797 /* cook-serve-chicken.json */; };
+		B7D9955A5BD549935FC03094 /* cook-combine-pot.json in Resources */ = {isa = PBXBuildFile; fileRef = 8FC05668B3764361A1C2CF36 /* cook-combine-pot.json */; };
+		B91445F208B51114E8E70F83 /* FoodsToBuy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D8D9FA5D08D58919A91670 /* FoodsToBuy.swift */; };
+		B914883B73B3FFBE6CD567F3 /* cook-bake.json in Resources */ = {isa = PBXBuildFile; fileRef = 01A3018B797E0C974BC06232 /* cook-bake.json */; };
+		B96FB88930C2646C28CB6262 /* cook-thin-slice.json in Resources */ = {isa = PBXBuildFile; fileRef = 1B88FC9BB636B036FDEF5EF9 /* cook-thin-slice.json */; };
+		BA7705542CBA681BF43D0287 /* cook-thicken-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = 0451FBE5AD509ECF0DA764BB /* cook-thicken-sauce.json */; };
+		BCDEFAE71830BE6783A69358 /* cook-poach-eggs.json in Resources */ = {isa = PBXBuildFile; fileRef = F30E470467DC4E7A50C30DB4 /* cook-poach-eggs.json */; };
+		BD40DC496E3FD5378A362104 /* cook-braise.json in Resources */ = {isa = PBXBuildFile; fileRef = 1E5AE066F0F3EFB8DA31B4AD /* cook-braise.json */; };
+		BF20F29B49F1088729DF413B /* cook-mince-garlic.json in Resources */ = {isa = PBXBuildFile; fileRef = 02EB05FB03429CE95F3A1C2B /* cook-mince-garlic.json */; };
+		BFDC2CA0D0FCA07C7F5857F9 /* cook-crumble.json in Resources */ = {isa = PBXBuildFile; fileRef = D6548F01DAE59F94F7C88339 /* cook-crumble.json */; };
+		C1114389776F839B6F473AE8 /* cook-melt-chocolate.json in Resources */ = {isa = PBXBuildFile; fileRef = 914B94B87D9229F6E03B4C50 /* cook-melt-chocolate.json */; };
+		C16200AA96FF63873383D004 /* cook-cut-dough.json in Resources */ = {isa = PBXBuildFile; fileRef = 99FD9573FDD1DD2D97FD3C0A /* cook-cut-dough.json */; };
 		C1C77F5AA55A83E4EDE99E18 /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61FA235B0316F7191AE79EAD /* Storage.swift */; };
+		C1E1D0E85DFF114E791D0CB5 /* cook-stir.json in Resources */ = {isa = PBXBuildFile; fileRef = 19B1F65AC49DCD192D02B3BD /* cook-stir.json */; };
+		C2E88D6D5A47DE3C8369A6AB /* cook-toss-salad.json in Resources */ = {isa = PBXBuildFile; fileRef = 903D7B50BEF045FEEE4B3306 /* cook-toss-salad.json */; };
+		C3BED821AA8B590CF8BFB77C /* cook-dice-tomato.json in Resources */ = {isa = PBXBuildFile; fileRef = 0E84414F385CD421F6D59CAE /* cook-dice-tomato.json */; };
+		C496AB4D5A063EE374B29896 /* cook-slice-onion.json in Resources */ = {isa = PBXBuildFile; fileRef = 25E067A694A97948CD1E2AC8 /* cook-slice-onion.json */; };
+		C599B42D4D78FC30086586A3 /* cook-stir-fry.json in Resources */ = {isa = PBXBuildFile; fileRef = DB72220CD94E58FF3F45A9D7 /* cook-stir-fry.json */; };
+		C5B782009E69F1850D0E6DF9 /* cook-drain-pasta.json in Resources */ = {isa = PBXBuildFile; fileRef = A8998CC2340B7B406B40713E /* cook-drain-pasta.json */; };
+		C6ABEFBA378E50C1DC6D8DDD /* cook-slice-garlic.json in Resources */ = {isa = PBXBuildFile; fileRef = 2B40BBAD723D3C9BBB915566 /* cook-slice-garlic.json */; };
+		C7EA40CB9B8091912FDAA1A3 /* cook-proof-dough.json in Resources */ = {isa = PBXBuildFile; fileRef = E9E5EBE242A05BF09D85F530 /* cook-proof-dough.json */; };
+		C81374B98868D625CB63D49A /* cook-crack-eggs.json in Resources */ = {isa = PBXBuildFile; fileRef = 378F4CCD41E6258E35D630C8 /* cook-crack-eggs.json */; };
+		C82872CA457FE5CE5168B04B /* cook-caramelize-onions.json in Resources */ = {isa = PBXBuildFile; fileRef = E09D633D906F487F8B3D9DA1 /* cook-caramelize-onions.json */; };
+		C8A298BC62F52E695053A1E0 /* cook-drizzle.json in Resources */ = {isa = PBXBuildFile; fileRef = 8A1F3C7689E2C0CB3ACE9A0C /* cook-drizzle.json */; };
+		C98BD4DB4D0C370CEB06C6CB /* cook-cook-couscous.json in Resources */ = {isa = PBXBuildFile; fileRef = BD5440AE295BCA6021B5E2B3 /* cook-cook-couscous.json */; };
 		CDE2A5DE1D6D6025A15F1FDD /* PersonaViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F87E13E87784D2C922F8BE0 /* PersonaViews.swift */; };
+		CE8EA7B3C48891460809A940 /* cook-weigh.json in Resources */ = {isa = PBXBuildFile; fileRef = F0511FBEC12713AD466A2874 /* cook-weigh.json */; };
+		CF1D855667030C50E08BA73D /* cook-clean-board.json in Resources */ = {isa = PBXBuildFile; fileRef = E6806D62B093F538CB7CD0EC /* cook-clean-board.json */; };
+		D1B4C245FCE481D47AF18CD6 /* cook-spread.json in Resources */ = {isa = PBXBuildFile; fileRef = FF496B59B12D3C0F23DAD9A8 /* cook-spread.json */; };
+		D22CDB534C79997F03B5A996 /* Gift.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA22D99E158EE863B041373D /* Gift.swift */; };
+		D261E4C2E79C90E2A35CC324 /* cook-deglaze.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F6D48C0A221BA86B49F38CB /* cook-deglaze.json */; };
+		D2B3361C37537084C31AC145 /* cook-pour-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = CC9CA62DD82AA978C7A95C85 /* cook-pour-sauce.json */; };
+		D42237444FF3761B7C95C606 /* cook-strain-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = CBA3694CFC04830094DEB425 /* cook-strain-sauce.json */; };
 		D643F9B943915F39EC3CC720 /* Persona.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A5E52E3CE75EEA40D6E6E8 /* Persona.swift */; };
+		D64DFB04D3423D0CFBB42A61 /* cook-cook-quinoa.json in Resources */ = {isa = PBXBuildFile; fileRef = 80CE8C3D8E92F4CEC463BE65 /* cook-cook-quinoa.json */; };
+		D73F3E0DF15FE0B46C224640 /* cook-small-dice.json in Resources */ = {isa = PBXBuildFile; fileRef = FFF0DAE22E80D5E2B73015F4 /* cook-small-dice.json */; };
+		D8B8F7B9772D135A3AC447EB /* cook-measure-flour.json in Resources */ = {isa = PBXBuildFile; fileRef = 5CBE14095801396CC08CD41E /* cook-measure-flour.json */; };
+		D90D8C232AB19A66B68489EE /* cook-tray-in.json in Resources */ = {isa = PBXBuildFile; fileRef = 86B6AC9A7DE5D71FF5D94E05 /* cook-tray-in.json */; };
+		D987F7757BDB4DB768CB3014 /* RecipeLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A69968330248B5E1B7D9008B /* RecipeLibrary.swift */; };
+		D9EA7C109290733116280380 /* cook-saute-garlic.json in Resources */ = {isa = PBXBuildFile; fileRef = 81CA99D1B24D14A27B7C0FE8 /* cook-saute-garlic.json */; };
+		DB10E62C7D13A42CB015C938 /* cook-sprinkle-spices.json in Resources */ = {isa = PBXBuildFile; fileRef = 9D0F18D2C561925277386833 /* cook-sprinkle-spices.json */; };
+		DC01AA06989DB58C55EAC797 /* cook-shallow-fry.json in Resources */ = {isa = PBXBuildFile; fileRef = A33B6333C29102AA7AB932BB /* cook-shallow-fry.json */; };
+		DC1A83EA88AAC557B0E66FE1 /* cook-rotate-tray.json in Resources */ = {isa = PBXBuildFile; fileRef = 989BB91BA83B14ADD312F883 /* cook-rotate-tray.json */; };
+		DC485564B78372D312C3DD87 /* cook-broil.json in Resources */ = {isa = PBXBuildFile; fileRef = 37626BA6AAD4700006D48CFE /* cook-broil.json */; };
+		DDDACE662029E5D401E357D4 /* cook-fine-chop.json in Resources */ = {isa = PBXBuildFile; fileRef = DC8C8B5EAD3E3CC3C914F44E /* cook-fine-chop.json */; };
+		DEE1F8FA86232C97F6D86637 /* cook-remove-from-oil.json in Resources */ = {isa = PBXBuildFile; fileRef = F5936EDC48C33A3144864305 /* cook-remove-from-oil.json */; };
+		DF9BFBDA151F80D07413C61C /* cook-add-salt.json in Resources */ = {isa = PBXBuildFile; fileRef = 874BF60946D3C8A94BE68CA5 /* cook-add-salt.json */; };
+		E1054DD9F6345B6A7B4A19B7 /* cook-slice-carrots.json in Resources */ = {isa = PBXBuildFile; fileRef = 420A2D29DBE2E0CC6E67D84D /* cook-slice-carrots.json */; };
+		E1B280468FEE28D1A88D334D /* cook-peel-garlic.json in Resources */ = {isa = PBXBuildFile; fileRef = F2E0FBE144E3F85BD39A4021 /* cook-peel-garlic.json */; };
+		E64FC79C6B7B6655E3FDCC38 /* cook-reduce-sauce.json in Resources */ = {isa = PBXBuildFile; fileRef = 8A39680B759EC29EA053A509 /* cook-reduce-sauce.json */; };
+		E789A8127B1A6128B9F1D497 /* cook-combine-dry.json in Resources */ = {isa = PBXBuildFile; fileRef = 9625CE649D553D463BC98550 /* cook-combine-dry.json */; };
+		E798E4538E16DF7AA4622295 /* cook-medium-heat.json in Resources */ = {isa = PBXBuildFile; fileRef = 6E9BC1C7379E11154923E86B /* cook-medium-heat.json */; };
+		E7CA310587BD528E11975C97 /* cook-grate.json in Resources */ = {isa = PBXBuildFile; fileRef = 88BC92B8C4000C3A65B96929 /* cook-grate.json */; };
+		E9427F8C39BBBD6EF5562BB2 /* cook-chop-herbs.json in Resources */ = {isa = PBXBuildFile; fileRef = 8DD12A4D9A9A2BACBD7F8998 /* cook-chop-herbs.json */; };
+		E96781A265FD4ECC433F9183 /* cook-toast.json in Resources */ = {isa = PBXBuildFile; fileRef = 3959AD9B14E74F3E91129821 /* cook-toast.json */; };
+		EB3EC8E0FD792CA49C29AC89 /* cook-mince-onion.json in Resources */ = {isa = PBXBuildFile; fileRef = BDD1AC60388C9E970B82D26A /* cook-mince-onion.json */; };
+		EB47D3741FFFD71F9C23F689 /* cook-stretch-dough.json in Resources */ = {isa = PBXBuildFile; fileRef = 14BDBAC670340E8A97AB212D /* cook-stretch-dough.json */; };
 		EB6D2B19243EF9C75EA769E6 /* ReminderCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514412980899BC8B56220248 /* ReminderCenter.swift */; };
+		EBBB3C832F0C11708EEC6876 /* cook-pan-fry.json in Resources */ = {isa = PBXBuildFile; fileRef = 3B1EA1DA1119CA92C8C8641E /* cook-pan-fry.json */; };
 		ED63F981D621BDAC0D8DD1D0 /* Mascot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73289E9E3A377097CC7FCD53 /* Mascot.swift */; };
+		EDDB24982B0BF1DFA93B3E0E /* cook-slice-dish.json in Resources */ = {isa = PBXBuildFile; fileRef = DA403DDFEAE80C0BA2D82C9E /* cook-slice-dish.json */; };
 		EFEDC612E50200B5C5BA9825 /* MaskoPlayer in Frameworks */ = {isa = PBXBuildFile; productRef = 26F44587802BAFD0063EEE4D /* MaskoPlayer */; };
+		F004D240903A7A6F200A854C /* cook-measure-sugar.json in Resources */ = {isa = PBXBuildFile; fileRef = AC77BD4F2512F0FD1BF54F15 /* cook-measure-sugar.json */; };
+		F067E6D19973B6041EDB92A1 /* cook-fold-dough.json in Resources */ = {isa = PBXBuildFile; fileRef = FEF203B4D4ED91A872FAA1C4 /* cook-fold-dough.json */; };
+		F0CDEB53BF15BCEBA3FBEC3C /* cook-large-dice.json in Resources */ = {isa = PBXBuildFile; fileRef = C12811773A03ABDA6175CAF6 /* cook-large-dice.json */; };
+		F12B6190AF073C0C86BB102B /* cook-blend.json in Resources */ = {isa = PBXBuildFile; fileRef = 7A1A0D81134463DB604944F1 /* cook-blend.json */; };
+		F140AB884F18769537077CE6 /* cook-toss-pasta.json in Resources */ = {isa = PBXBuildFile; fileRef = E7C0084B246FA27C9266D99A /* cook-toss-pasta.json */; };
+		F18A37F93D3C85720853D9E5 /* cook-combine-wet.json in Resources */ = {isa = PBXBuildFile; fileRef = 0029227347B9AE6AB81C79FD /* cook-combine-wet.json */; };
+		F2A561980D980E6CF8E5CBBA /* BunnyPlate.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 0D5C65E9AEE2467AEBA843BC /* BunnyPlate.storekit */; };
+		F43B704F63B4DB1CA307C8F6 /* cook-rub-spices.json in Resources */ = {isa = PBXBuildFile; fileRef = 756A8AF8CCD697E81CC9AA38 /* cook-rub-spices.json */; };
 		F8A52DD4708833313E24A58E /* Learn.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC92777BE3D446B27C819C1 /* Learn.swift */; };
+		F9477528497B21F1A92C572E /* cook-serve-tray.json in Resources */ = {isa = PBXBuildFile; fileRef = 58429DDE7515E42408E9621A /* cook-serve-tray.json */; };
+		F94CEBCC42AF495026189231 /* cook-cream-butter-sugar.json in Resources */ = {isa = PBXBuildFile; fileRef = CE9A40404090EB86C5187E9A /* cook-cream-butter-sugar.json */; };
+		F9E8E064F67794057B2493BF /* cook-stir-occasionally.json in Resources */ = {isa = PBXBuildFile; fileRef = D6C202D9398C49F2AD5C11E1 /* cook-stir-occasionally.json */; };
+		FB3C5625BCA98133306478B0 /* cook-separate-raw.json in Resources */ = {isa = PBXBuildFile; fileRef = 6659C1F6A4D396DF02E7AE86 /* cook-separate-raw.json */; };
+		FE691912A1001CDF9080BE00 /* cook-julienne.json in Resources */ = {isa = PBXBuildFile; fileRef = 82412BF21CCBCCE3F99FF5D5 /* cook-julienne.json */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		F2FAB87511F622635109F002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1F93D36B46212C24C67D67A5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9450DE8EA940FAE86E12B16F;
+			remoteInfo = EatSmart;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		0029227347B9AE6AB81C79FD /* cook-combine-wet.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-combine-wet.json"; sourceTree = "<group>"; };
 		01090432FDEA048E9CBE8D72 /* Plan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plan.swift; sourceTree = "<group>"; };
+		01A3018B797E0C974BC06232 /* cook-bake.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-bake.json"; sourceTree = "<group>"; };
+		01BAC1A07ACC48948B243E0B /* Foods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Foods.swift; sourceTree = "<group>"; };
+		0252A68AB8C4C41AC1333D41 /* jingle.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = jingle.wav; sourceTree = "<group>"; };
 		02A5E52E3CE75EEA40D6E6E8 /* Persona.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persona.swift; sourceTree = "<group>"; };
+		02EB05FB03429CE95F3A1C2B /* cook-mince-garlic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-mince-garlic.json"; sourceTree = "<group>"; };
+		03F8A8F00EF85C93C7021B4C /* cook-refrigerate.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-refrigerate.json"; sourceTree = "<group>"; };
+		0451FBE5AD509ECF0DA764BB /* cook-thicken-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-thicken-sauce.json"; sourceTree = "<group>"; };
+		049953052675CC23BBFC226A /* cook-whisk.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-whisk.json"; sourceTree = "<group>"; };
+		05F83128F11536D76E591DF1 /* cook-store-leftovers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-store-leftovers.json"; sourceTree = "<group>"; };
+		06ADA4B793750FE07AC2A3A3 /* cook-coat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-coat.json"; sourceTree = "<group>"; };
+		079B5DDA7882FE5F04B9855C /* cook-grease-pan.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-grease-pan.json"; sourceTree = "<group>"; };
+		07AF6B8C097F2D12E0F8B7E7 /* cook-beat-butter.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-beat-butter.json"; sourceTree = "<group>"; };
+		080CEAC491797529F06CCDDC /* cook-simmer-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-simmer-sauce.json"; sourceTree = "<group>"; };
+		08926631C4A74DAF4F0FD347 /* cook-drizzle-dressing.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drizzle-dressing.json"; sourceTree = "<group>"; };
+		08986FFD5FB1FCE579501406 /* cook-serve-dip.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-serve-dip.json"; sourceTree = "<group>"; };
+		09D69F2F02DCC45FA490D24A /* SubscriptionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionTests.swift; sourceTree = "<group>"; };
+		0B6AA0E1C766C32BD630FA0C /* cook-high-heat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-high-heat.json"; sourceTree = "<group>"; };
+		0D3B979069D4EC845EF43D9E /* cook-chop-chicken.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-chop-chicken.json"; sourceTree = "<group>"; };
+		0D5C65E9AEE2467AEBA843BC /* BunnyPlate.storekit */ = {isa = PBXFileReference; path = BunnyPlate.storekit; sourceTree = "<group>"; };
+		0DA919FA74B9F152449352A6 /* cook-decorate-pastry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-decorate-pastry.json"; sourceTree = "<group>"; };
+		0E84414F385CD421F6D59CAE /* cook-dice-tomato.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-dice-tomato.json"; sourceTree = "<group>"; };
+		0F7E95C28A84F1B6E7714FEA /* cook-ice-bath.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-ice-bath.json"; sourceTree = "<group>"; };
+		1275A483F321E2B81EC90FA6 /* cook-measure-spices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-measure-spices.json"; sourceTree = "<group>"; };
+		12A0A77B4A694BDB213AE03C /* cook-boil.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-boil.json"; sourceTree = "<group>"; };
+		1369946E06AC0A5CE57D989B /* cook-fold.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fold.json"; sourceTree = "<group>"; };
+		14BDBAC670340E8A97AB212D /* cook-stretch-dough.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-stretch-dough.json"; sourceTree = "<group>"; };
+		16EACFEC76A8C4DDB09742CE /* cook-measure-liquid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-measure-liquid.json"; sourceTree = "<group>"; };
+		182DC1441EED0D4072CA9961 /* cook-brunoise.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-brunoise.json"; sourceTree = "<group>"; };
+		186B82928962FE346ED1E606 /* cook-steam.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-steam.json"; sourceTree = "<group>"; };
+		198B9CD3ECE68C56478C7D56 /* cook-slice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-slice.json"; sourceTree = "<group>"; };
+		19B1F65AC49DCD192D02B3BD /* cook-stir.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-stir.json"; sourceTree = "<group>"; };
+		1B88FC9BB636B036FDEF5EF9 /* cook-thin-slice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-thin-slice.json"; sourceTree = "<group>"; };
+		1C6A087D766EC27FBBD3A598 /* RecipeLibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeLibraryTests.swift; sourceTree = "<group>"; };
+		1D310F12510B938E7EA42F78 /* cook-wash-tomatoes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-wash-tomatoes.json"; sourceTree = "<group>"; };
+		1D9BADE03FF8E0A404BB5F0C /* cook-final-seasoning.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-final-seasoning.json"; sourceTree = "<group>"; };
+		1E5AE066F0F3EFB8DA31B4AD /* cook-braise.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-braise.json"; sourceTree = "<group>"; };
+		1F61ED336CA0576184D5D177 /* cook-pour-batter.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-pour-batter.json"; sourceTree = "<group>"; };
+		1F6D48C0A221BA86B49F38CB /* cook-deglaze.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-deglaze.json"; sourceTree = "<group>"; };
+		1FBD007EDAFA1D430C03BA6B /* cook-pour-seasoning.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-pour-seasoning.json"; sourceTree = "<group>"; };
+		23BB9FA2029A271E328142D3 /* cook-mash.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-mash.json"; sourceTree = "<group>"; };
+		23FCC5783113DA2212B8BF2E /* cook-simmer.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-simmer.json"; sourceTree = "<group>"; };
+		24A129D76FDA5474BAA387DF /* cook-sanitize-counter.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-sanitize-counter.json"; sourceTree = "<group>"; };
+		25E067A694A97948CD1E2AC8 /* cook-slice-onion.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-slice-onion.json"; sourceTree = "<group>"; };
 		26FF4289B1C299AB4E77DBA6 /* Splash.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Splash.swift; sourceTree = "<group>"; };
 		28B1179B42F28FF8F3F8BB6F /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
+		293DCDEBF0E0A1F0069C84E9 /* cook-add-onions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-add-onions.json"; sourceTree = "<group>"; };
+		294E86B6EF834F1DA7F733D5 /* cook-shape-bread.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-shape-bread.json"; sourceTree = "<group>"; };
+		2B40BBAD723D3C9BBB915566 /* cook-slice-garlic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-slice-garlic.json"; sourceTree = "<group>"; };
+		2BDCACA4C32488B3740F605D /* cook-toast-spices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-toast-spices.json"; sourceTree = "<group>"; };
 		2D75DFAEE00E39487D778256 /* Shopping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shopping.swift; sourceTree = "<group>"; };
+		2DCF6321253D2AA91AD9C292 /* cook-drain-can.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drain-can.json"; sourceTree = "<group>"; };
+		32CB27528F2B54934A0FC96C /* cook-crush-garlic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-crush-garlic.json"; sourceTree = "<group>"; };
+		3312C67BA513A1CC540B5914 /* cook-peel.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-peel.json"; sourceTree = "<group>"; };
 		334649450ACDDEFF5FBA92D7 /* NutritionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionEngine.swift; sourceTree = "<group>"; };
 		3418334E097AF23C81E776A5 /* EatSmartApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EatSmartApp.swift; sourceTree = "<group>"; };
 		35F6CC486677754BD739BBBC /* Recipes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipes.swift; sourceTree = "<group>"; };
+		3670F692A289BFDE01D4E358 /* cook-clean-knife.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-clean-knife.json"; sourceTree = "<group>"; };
+		37626BA6AAD4700006D48CFE /* cook-broil.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-broil.json"; sourceTree = "<group>"; };
+		378F4CCD41E6258E35D630C8 /* cook-crack-eggs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-crack-eggs.json"; sourceTree = "<group>"; };
 		37D53D3CA1B27B0368EE0B26 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		394E32A5567517B0347A6F99 /* cook-brown-meat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-brown-meat.json"; sourceTree = "<group>"; };
+		3959AD9B14E74F3E91129821 /* cook-toast.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-toast.json"; sourceTree = "<group>"; };
+		3A621791473FC6CF2B3C91A6 /* cook-cut-wedges.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cut-wedges.json"; sourceTree = "<group>"; };
+		3B1EA1DA1119CA92C8C8641E /* cook-pan-fry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-pan-fry.json"; sourceTree = "<group>"; };
 		3B71A82AF927AA80F8630A33 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
 		3BD0E2D80B50AA59699B7EB8 /* Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+		3C1D29D18AED665B5F124D69 /* cook-smoke.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-smoke.json"; sourceTree = "<group>"; };
+		3D1BFF063BDAAD637D7C2E40 /* cook-lemon-wedge.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-lemon-wedge.json"; sourceTree = "<group>"; };
+		3E847396D885EC088515FF1B /* cook-trim.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-trim.json"; sourceTree = "<group>"; };
+		40F173873DD6267289F19EA1 /* cook-serve-rice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-serve-rice.json"; sourceTree = "<group>"; };
+		420A2D29DBE2E0CC6E67D84D /* cook-slice-carrots.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-slice-carrots.json"; sourceTree = "<group>"; };
+		44040F3DA6DF85EA34C21184 /* cook-blend-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-blend-sauce.json"; sourceTree = "<group>"; };
+		448E7851C0D9F4E810F752C1 /* cook-whisk-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-whisk-sauce.json"; sourceTree = "<group>"; };
 		47FF161BDE2ADFACF10EB632 /* Amounts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Amounts.swift; sourceTree = "<group>"; };
+		49500560B986AF0EE5AA0FBF /* cook-cook.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cook.json"; sourceTree = "<group>"; };
+		4CAB5ED0F914AEB2F4043C22 /* cook-marinate-chicken.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-marinate-chicken.json"; sourceTree = "<group>"; };
+		4E42602ADE6CAA0E10B4A3CC /* cook-plate-food.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-plate-food.json"; sourceTree = "<group>"; };
 		4F87E13E87784D2C922F8BE0 /* PersonaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonaViews.swift; sourceTree = "<group>"; };
+		4FF1E4CE9496614BCE9740FB /* cook-serve-tofu.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-serve-tofu.json"; sourceTree = "<group>"; };
+		5106C90DE1ED3496B6BA66EF /* cook-soften-onions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-soften-onions.json"; sourceTree = "<group>"; };
 		514412980899BC8B56220248 /* ReminderCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCenter.swift; sourceTree = "<group>"; };
+		52FCA04CB7B41490D0947BB3 /* cook-fry-meat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fry-meat.json"; sourceTree = "<group>"; };
+		54B9CFF682D6FA5D4DA44D8E /* cook-remove-tray.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-remove-tray.json"; sourceTree = "<group>"; };
+		5647FA2D411DD5C864EB7FFC /* cook-check-temperature.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-check-temperature.json"; sourceTree = "<group>"; };
 		56E643617D8D4DF03BE21FA8 /* EatSmart.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EatSmart.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		56FB8BE48F015D9A033F49A5 /* Welcome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Welcome.swift; sourceTree = "<group>"; };
+		57DD520151DF07552C3FA432 /* cook-add-tomato-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-add-tomato-sauce.json"; sourceTree = "<group>"; };
+		5831C2531E0164D5384170E6 /* cook-slice-tomato.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-slice-tomato.json"; sourceTree = "<group>"; };
+		58429DDE7515E42408E9621A /* cook-serve-tray.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-serve-tray.json"; sourceTree = "<group>"; };
+		59B7CED5E7A5A2CEF6F1B90E /* cook-halve-tomato.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-halve-tomato.json"; sourceTree = "<group>"; };
 		59CCAC2BA63E4E82D4D575EB /* Buddy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Buddy.swift; sourceTree = "<group>"; };
+		59E9A8ED2C2B9A1FF68B6CC9 /* cook-clean-mushrooms.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-clean-mushrooms.json"; sourceTree = "<group>"; };
+		5CBE14095801396CC08CD41E /* cook-measure-flour.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-measure-flour.json"; sourceTree = "<group>"; };
 		5D7B8130E57200831EA69C3D /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		5DAC02332B1B081551E34DCE /* DishPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DishPage.swift; sourceTree = "<group>"; };
+		5DC9F03AC7C7E7BDFDD3DD0C /* cook-chill.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-chill.json"; sourceTree = "<group>"; };
+		5DF7C9C476B17B3F1ECA25FD /* cook-dice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-dice.json"; sourceTree = "<group>"; };
+		610CAACF21E4C7D62D86E147 /* cook-blanch.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-blanch.json"; sourceTree = "<group>"; };
 		61FA235B0316F7191AE79EAD /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		634B5D363DA4FC09A6D66131 /* cook-toast-rice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-toast-rice.json"; sourceTree = "<group>"; };
+		6477A28A9C5BB7801384E23F /* GiftView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftView.swift; sourceTree = "<group>"; };
+		64B8F491438BC737EF5C969C /* cook-chop-banana.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-chop-banana.json"; sourceTree = "<group>"; };
+		6659C1F6A4D396DF02E7AE86 /* cook-separate-raw.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-separate-raw.json"; sourceTree = "<group>"; };
 		6CD84C8AEAC3E32DC2514E3D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		6E9BC1C7379E11154923E86B /* cook-medium-heat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-medium-heat.json"; sourceTree = "<group>"; };
+		6F7DE8D2A0AF059D9FB70F0A /* cook-peel-onion.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-peel-onion.json"; sourceTree = "<group>"; };
+		6F8829F6F0D67B686BEDA0BA /* StoreTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		70088E1ED3E83A03F7B15524 /* cook-cool.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cool.json"; sourceTree = "<group>"; };
+		7136A477C330CF7A923C668D /* cook-add-cream.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-add-cream.json"; sourceTree = "<group>"; };
 		73289E9E3A377097CC7FCD53 /* Mascot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mascot.swift; sourceTree = "<group>"; };
+		756A8AF8CCD697E81CC9AA38 /* cook-rub-spices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-rub-spices.json"; sourceTree = "<group>"; };
 		778B2353B1D485F81629DAFF /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		77A600E5BBE877655BAED972 /* ReceiptScan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptScan.swift; sourceTree = "<group>"; };
+		793FF6434B439B8131AD7351 /* cook-crush-tomato.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-crush-tomato.json"; sourceTree = "<group>"; };
+		7A1A0D81134463DB604944F1 /* cook-blend.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-blend.json"; sourceTree = "<group>"; };
+		7ADFAE24D95127758133700A /* GiftTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftTests.swift; sourceTree = "<group>"; };
+		7B5E4737F12759DCA76FF0C3 /* cook-dice-carrots.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-dice-carrots.json"; sourceTree = "<group>"; };
+		7C14D48E334E35D8D9541B56 /* cook-roll-dough.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-roll-dough.json"; sourceTree = "<group>"; };
+		7C2E24FE47DC846689704243 /* cook-fluff-rice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fluff-rice.json"; sourceTree = "<group>"; };
+		7C4C89CBCD5CC163F9A5EDAC /* CookAnimationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookAnimationTests.swift; sourceTree = "<group>"; };
+		7DB2E6EB915D3509235DE087 /* CookAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookAnimation.swift; sourceTree = "<group>"; };
+		7DDDA53955636207A1F7BFEF /* cook-cook-rice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cook-rice.json"; sourceTree = "<group>"; };
+		7F00C25D3BC911973D9DD522 /* cook-flip.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-flip.json"; sourceTree = "<group>"; };
+		7FEA93C8AC4719AB06AA1797 /* cook-serve-chicken.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-serve-chicken.json"; sourceTree = "<group>"; };
+		80AFE197479C1EE5AEED0C32 /* cook-preheat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-preheat.json"; sourceTree = "<group>"; };
+		80CE8C3D8E92F4CEC463BE65 /* cook-cook-quinoa.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cook-quinoa.json"; sourceTree = "<group>"; };
+		81CA99D1B24D14A27B7C0FE8 /* cook-saute-garlic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-saute-garlic.json"; sourceTree = "<group>"; };
+		82412BF21CCBCCE3F99FF5D5 /* cook-julienne.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-julienne.json"; sourceTree = "<group>"; };
 		824803D3016E6D9FD7939AC0 /* Program.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Program.swift; sourceTree = "<group>"; };
+		83A2186D0392742517F1C235 /* PaceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaceTests.swift; sourceTree = "<group>"; };
 		84024837CB011EBE63D3A856 /* ChooseRecipes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseRecipes.swift; sourceTree = "<group>"; };
+		857D23A8705067320173E8AE /* cook-remove-lid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-remove-lid.json"; sourceTree = "<group>"; };
+		85EB81D5DD7BFC50BCC32EB0 /* cook-spoon.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-spoon.json"; sourceTree = "<group>"; };
+		86B6AC9A7DE5D71FF5D94E05 /* cook-tray-in.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-tray-in.json"; sourceTree = "<group>"; };
+		874BF60946D3C8A94BE68CA5 /* cook-add-salt.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-add-salt.json"; sourceTree = "<group>"; };
+		8804363868A95B007BA8B0B4 /* cook-serve-sandwich.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-serve-sandwich.json"; sourceTree = "<group>"; };
+		88B200818ED0736AC4F4225B /* cook-sprinkle-herbs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-sprinkle-herbs.json"; sourceTree = "<group>"; };
+		88BC92B8C4000C3A65B96929 /* cook-grate.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-grate.json"; sourceTree = "<group>"; };
+		8933080EE2944F7EC90B89B5 /* cook-separate-cloves.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-separate-cloves.json"; sourceTree = "<group>"; };
+		8A1F3C7689E2C0CB3ACE9A0C /* cook-drizzle.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drizzle.json"; sourceTree = "<group>"; };
+		8A39680B759EC29EA053A509 /* cook-reduce-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-reduce-sauce.json"; sourceTree = "<group>"; };
+		8BBB15F377AD74D3C69192FE /* cook-drain-vegetables.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drain-vegetables.json"; sourceTree = "<group>"; };
+		8DD12A4D9A9A2BACBD7F8998 /* cook-chop-herbs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-chop-herbs.json"; sourceTree = "<group>"; };
+		8E6F9EFCBC30699BCAA33279 /* cook-mix-batter.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-mix-batter.json"; sourceTree = "<group>"; };
+		8E98F744FEF84EE45CB15E1B /* cook-top.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-top.json"; sourceTree = "<group>"; };
+		8FB948A937E192CC1978C3E7 /* cook-wash-hands.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-wash-hands.json"; sourceTree = "<group>"; };
+		8FC05668B3764361A1C2CF36 /* cook-combine-pot.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-combine-pot.json"; sourceTree = "<group>"; };
+		903D7B50BEF045FEEE4B3306 /* cook-toss-salad.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-toss-salad.json"; sourceTree = "<group>"; };
+		906A043418193FC6861E412D /* cook-combine-jar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-combine-jar.json"; sourceTree = "<group>"; };
+		90D8A3D8E4E96B018FB460E6 /* cook-pour-stock.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-pour-stock.json"; sourceTree = "<group>"; };
+		913722A35668A0029FFFB284 /* cook-rinse-fruit.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-rinse-fruit.json"; sourceTree = "<group>"; };
+		91414A46D3D16ACFB8119D83 /* cook-cut-rounds.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cut-rounds.json"; sourceTree = "<group>"; };
+		914B94B87D9229F6E03B4C50 /* cook-melt-chocolate.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-melt-chocolate.json"; sourceTree = "<group>"; };
 		93088CD67C8E5B4FD1475799 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		9625CE649D553D463BC98550 /* cook-combine-dry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-combine-dry.json"; sourceTree = "<group>"; };
+		972EBF13D3D95FD9D2C9D97F /* cook-egg-wash.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-egg-wash.json"; sourceTree = "<group>"; };
+		986FA7B639AFDCF695F6DEF2 /* cook-knead-dough.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-knead-dough.json"; sourceTree = "<group>"; };
+		989BB91BA83B14ADD312F883 /* cook-rotate-tray.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-rotate-tray.json"; sourceTree = "<group>"; };
+		99FD9573FDD1DD2D97FD3C0A /* cook-cut-dough.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cut-dough.json"; sourceTree = "<group>"; };
+		9ACF796EF942F9E2C1CE2148 /* cook-fry-tofu.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fry-tofu.json"; sourceTree = "<group>"; };
+		9B70EA634116ACF62C219B84 /* cook-remove-stem.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-remove-stem.json"; sourceTree = "<group>"; };
+		9C389B7D007EA8F840F9F762 /* cook-rough-chop.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-rough-chop.json"; sourceTree = "<group>"; };
+		9C6E2938110552DB1167E0CB /* cook-boil-water.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-boil-water.json"; sourceTree = "<group>"; };
 		9CC4EBD7EF6C0255CDF94F95 /* GoalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCard.swift; sourceTree = "<group>"; };
+		9D0F18D2C561925277386833 /* cook-sprinkle-spices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-sprinkle-spices.json"; sourceTree = "<group>"; };
+		A01F47D2A8381E7776886481 /* cook-scramble.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-scramble.json"; sourceTree = "<group>"; };
+		A135140D56634D708916CD4A /* cook-chop-vegetables.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-chop-vegetables.json"; sourceTree = "<group>"; };
+		A29A438E179390B499EFC1B6 /* cook-drain.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drain.json"; sourceTree = "<group>"; };
+		A33B6333C29102AA7AB932BB /* cook-shallow-fry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-shallow-fry.json"; sourceTree = "<group>"; };
+		A45D0EA82AB88A10BD41A557 /* cook-taste-season.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-taste-season.json"; sourceTree = "<group>"; };
+		A69968330248B5E1B7D9008B /* RecipeLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeLibrary.swift; sourceTree = "<group>"; };
+		A7210107DB9281A594E2728A /* cook-add-herbs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-add-herbs.json"; sourceTree = "<group>"; };
+		A746E8BB975589947451BFB3 /* cook-heat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-heat.json"; sourceTree = "<group>"; };
+		A802AE4AE7B238AB1CD06577 /* cook-boil-ingredients.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-boil-ingredients.json"; sourceTree = "<group>"; };
+		A8998CC2340B7B406B40713E /* cook-drain-pasta.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drain-pasta.json"; sourceTree = "<group>"; };
+		A9EDA815C034DF80D53601A5 /* CloudBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudBackup.swift; sourceTree = "<group>"; };
+		AA215124C3E2183058B15FAE /* cook-roast-salmon.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-roast-salmon.json"; sourceTree = "<group>"; };
+		AB02B1CEC8D84E61A98E6B9B /* cook-measure-oil.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-measure-oil.json"; sourceTree = "<group>"; };
+		AB528D0CD76A183D05A88CB4 /* cook-clean-seafood.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-clean-seafood.json"; sourceTree = "<group>"; };
+		AB59B73C302D99D3B540513F /* cook-wrap.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-wrap.json"; sourceTree = "<group>"; };
+		AC77BD4F2512F0FD1BF54F15 /* cook-measure-sugar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-measure-sugar.json"; sourceTree = "<group>"; };
+		AE277B52AB13EE5D51E3F756 /* cook-chop-tofu.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-chop-tofu.json"; sourceTree = "<group>"; };
+		B5071B21A93B634B84B3F399 /* cook-fry-vegetables.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fry-vegetables.json"; sourceTree = "<group>"; };
+		B6E24A8129750D6C8F1430B5 /* cook-emulsify.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-emulsify.json"; sourceTree = "<group>"; };
 		B6FC911F9AE03B085C58547A /* DataViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataViews.swift; sourceTree = "<group>"; };
 		B70AB999DD1CEF058C3C79B8 /* Lessons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lessons.swift; sourceTree = "<group>"; };
+		B789EF82B8C8F479703C730B /* cook-halve-onion.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-halve-onion.json"; sourceTree = "<group>"; };
+		B889FB4420A1F344F56B6E8A /* cook-roast-vegetables.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-roast-vegetables.json"; sourceTree = "<group>"; };
+		B9A5734A99B1B4785CF0D8E9 /* cook-level-cup.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-level-cup.json"; sourceTree = "<group>"; };
+		BA34A8BBAAE1C90ED5BF359C /* cook-melt-butter.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-melt-butter.json"; sourceTree = "<group>"; };
+		BC6D8D59611B5072C64676EB /* cook-separate-eggs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-separate-eggs.json"; sourceTree = "<group>"; };
+		BCB494AF2A20F1A268DB3F44 /* cook-wipe-plate.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-wipe-plate.json"; sourceTree = "<group>"; };
+		BD5440AE295BCA6021B5E2B3 /* cook-cook-couscous.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cook-couscous.json"; sourceTree = "<group>"; };
+		BDD1AC60388C9E970B82D26A /* cook-mince-onion.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-mince-onion.json"; sourceTree = "<group>"; };
+		BEB349BB2F31202C66B11E2D /* cook-temper-chocolate.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-temper-chocolate.json"; sourceTree = "<group>"; };
+		C0A23E702BDB7922D1D19AA8 /* cook-deep-fry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-deep-fry.json"; sourceTree = "<group>"; };
+		C0DF7A4C57AD547088E75F89 /* cook-garnish.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-garnish.json"; sourceTree = "<group>"; };
+		C12811773A03ABDA6175CAF6 /* cook-large-dice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-large-dice.json"; sourceTree = "<group>"; };
+		C2A2F331645530CD959C1871 /* cook-drain-oil.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drain-oil.json"; sourceTree = "<group>"; };
+		C2E4ECA2DEA3D3C0F710A438 /* cook-stir-pasta.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-stir-pasta.json"; sourceTree = "<group>"; };
+		C317A798643317C7FB69673B /* cook-pipe-cream.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-pipe-cream.json"; sourceTree = "<group>"; };
+		C3D8D9FA5D08D58919A91670 /* FoodsToBuy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodsToBuy.swift; sourceTree = "<group>"; };
+		C41E0B2A540670E0EEB26AF1 /* cook-check-doneness.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-check-doneness.json"; sourceTree = "<group>"; };
+		C4B9920F0C1DC87D42C3D7CE /* cook-drizzle-oil.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drizzle-oil.json"; sourceTree = "<group>"; };
+		C609ACE0267DA694F819B214 /* cook-low-heat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-low-heat.json"; sourceTree = "<group>"; };
+		C7739B71638B0B907DEFD592 /* Paywall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Paywall.swift; sourceTree = "<group>"; };
+		C8C3E8B32D177AFF5C4D90FB /* cook-cover-pot.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cover-pot.json"; sourceTree = "<group>"; };
+		C90D15A86C254E7C8C8DD5C8 /* cook-cut-strips.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cut-strips.json"; sourceTree = "<group>"; };
+		CA22D99E158EE863B041373D /* Gift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gift.swift; sourceTree = "<group>"; };
 		CAFC975E6DAF44C08EE40C47 /* HomeStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeStyles.swift; sourceTree = "<group>"; };
+		CB71C9D565EAA01426C0B03F /* cook-sift-flour.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-sift-flour.json"; sourceTree = "<group>"; };
+		CBA3694CFC04830094DEB425 /* cook-strain-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-strain-sauce.json"; sourceTree = "<group>"; };
+		CC9CA62DD82AA978C7A95C85 /* cook-pour-sauce.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-pour-sauce.json"; sourceTree = "<group>"; };
+		CE9A40404090EB86C5187E9A /* cook-cream-butter-sugar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-cream-butter-sugar.json"; sourceTree = "<group>"; };
+		D1A8045CAD003602F868D4F3 /* cook-line-tray.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-line-tray.json"; sourceTree = "<group>"; };
+		D1B3B5157BBFAA9E520432A3 /* cook-food-waste.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-food-waste.json"; sourceTree = "<group>"; };
+		D1FC38C427B0751BA563EF60 /* Subscription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Subscription.swift; sourceTree = "<group>"; };
+		D355D52E671F0DE25B79D33E /* cook-chop-green-onion.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-chop-green-onion.json"; sourceTree = "<group>"; };
+		D6548F01DAE59F94F7C88339 /* cook-crumble.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-crumble.json"; sourceTree = "<group>"; };
+		D6C202D9398C49F2AD5C11E1 /* cook-stir-occasionally.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-stir-occasionally.json"; sourceTree = "<group>"; };
 		D8A46E515BB7A6FE02409CBC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D9F4C309D8451374F7B39943 /* cook-flambe.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-flambe.json"; sourceTree = "<group>"; };
+		DA403DDFEAE80C0BA2D82C9E /* cook-slice-dish.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-slice-dish.json"; sourceTree = "<group>"; };
+		DB72220CD94E58FF3F45A9D7 /* cook-stir-fry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-stir-fry.json"; sourceTree = "<group>"; };
+		DBA19A829EDF55B92CC1C3F3 /* cook-put-on-gloves.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-put-on-gloves.json"; sourceTree = "<group>"; };
+		DBD08F6513B2B3A40BA7D380 /* cook-add-rice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-add-rice.json"; sourceTree = "<group>"; };
+		DC8C8B5EAD3E3CC3C914F44E /* cook-fine-chop.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fine-chop.json"; sourceTree = "<group>"; };
+		DD0B657E81926935A81A1F5E /* cook-activate-yeast.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-activate-yeast.json"; sourceTree = "<group>"; };
+		DDD5EC8141C33D65545B478D /* cook-marinate-fish.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-marinate-fish.json"; sourceTree = "<group>"; };
 		DEC92777BE3D446B27C819C1 /* Learn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Learn.swift; sourceTree = "<group>"; };
+		E09D633D906F487F8B3D9DA1 /* cook-caramelize-onions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-caramelize-onions.json"; sourceTree = "<group>"; };
+		E15EB0783DF41E48F9DCA056 /* cook-pat-dry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-pat-dry.json"; sourceTree = "<group>"; };
+		E17067B33412237C94240BF3 /* cook-scrub-potatoes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-scrub-potatoes.json"; sourceTree = "<group>"; };
+		E521E13761E74EF2425B2EF4 /* cook-measure-rice-water.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-measure-rice-water.json"; sourceTree = "<group>"; };
+		E6806D62B093F538CB7CD0EC /* cook-clean-board.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-clean-board.json"; sourceTree = "<group>"; };
+		E682888DE9E163F7DC0B588F /* FoodsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodsTests.swift; sourceTree = "<group>"; };
+		E7C0084B246FA27C9266D99A /* cook-toss-pasta.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-toss-pasta.json"; sourceTree = "<group>"; };
+		E99087E3564629ED50922A6C /* cook-stir-in.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-stir-in.json"; sourceTree = "<group>"; };
+		E9E5EBE242A05BF09D85F530 /* cook-proof-dough.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-proof-dough.json"; sourceTree = "<group>"; };
 		ECC94F99C7EF92B33CCE7242 /* Units.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Units.swift; sourceTree = "<group>"; };
 		ED14B52EC76607284B90C28B /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		F0511FBEC12713AD466A2874 /* cook-weigh.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-weigh.json"; sourceTree = "<group>"; };
+		F098F4FFEB189DB7FB53D1A2 /* CloudBackupTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudBackupTests.swift; sourceTree = "<group>"; };
 		F276D42762AADB46CAE07A93 /* BuddyViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuddyViews.swift; sourceTree = "<group>"; };
+		F2CCEB181923438A79912BE6 /* cook-wash-vegetables.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-wash-vegetables.json"; sourceTree = "<group>"; };
+		F2E0FBE144E3F85BD39A4021 /* cook-peel-garlic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-peel-garlic.json"; sourceTree = "<group>"; };
+		F30E470467DC4E7A50C30DB4 /* cook-poach-eggs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-poach-eggs.json"; sourceTree = "<group>"; };
+		F5936EDC48C33A3144864305 /* cook-remove-from-oil.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-remove-from-oil.json"; sourceTree = "<group>"; };
+		F7C24F94D7600FF22D6678A2 /* cook-drain-cooked.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-drain-cooked.json"; sourceTree = "<group>"; };
+		F972BE27879AB2C9AF126661 /* cook-add-pepper.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-add-pepper.json"; sourceTree = "<group>"; };
+		F99E7C26BDE53189F70D64F1 /* cook-wash-rice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-wash-rice.json"; sourceTree = "<group>"; };
+		FA30804EB8C9071767B8FB82 /* cook-dice-onion.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-dice-onion.json"; sourceTree = "<group>"; };
+		FD3E21490201F0F12E0CA675 /* cook-fry-mince.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fry-mince.json"; sourceTree = "<group>"; };
+		FEF203B4D4ED91A872FAA1C4 /* cook-fold-dough.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-fold-dough.json"; sourceTree = "<group>"; };
+		FF496B59B12D3C0F23DAD9A8 /* cook-spread.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-spread.json"; sourceTree = "<group>"; };
+		FFF0DAE22E80D5E2B73015F4 /* cook-small-dice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "cook-small-dice.json"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -86,16 +544,228 @@
 			buildActionMask = 2147483647;
 			files = (
 				EFEDC612E50200B5C5BA9825 /* MaskoPlayer in Frameworks */,
+				895CA93B8CA5D336AD233AB9 /* Lottie in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0D46C226D4E3DB995AE204C4 /* Cooking */ = {
+			isa = PBXGroup;
+			children = (
+				DD0B657E81926935A81A1F5E /* cook-activate-yeast.json */,
+				7136A477C330CF7A923C668D /* cook-add-cream.json */,
+				A7210107DB9281A594E2728A /* cook-add-herbs.json */,
+				293DCDEBF0E0A1F0069C84E9 /* cook-add-onions.json */,
+				F972BE27879AB2C9AF126661 /* cook-add-pepper.json */,
+				DBD08F6513B2B3A40BA7D380 /* cook-add-rice.json */,
+				874BF60946D3C8A94BE68CA5 /* cook-add-salt.json */,
+				57DD520151DF07552C3FA432 /* cook-add-tomato-sauce.json */,
+				01A3018B797E0C974BC06232 /* cook-bake.json */,
+				07AF6B8C097F2D12E0F8B7E7 /* cook-beat-butter.json */,
+				610CAACF21E4C7D62D86E147 /* cook-blanch.json */,
+				44040F3DA6DF85EA34C21184 /* cook-blend-sauce.json */,
+				7A1A0D81134463DB604944F1 /* cook-blend.json */,
+				A802AE4AE7B238AB1CD06577 /* cook-boil-ingredients.json */,
+				9C6E2938110552DB1167E0CB /* cook-boil-water.json */,
+				12A0A77B4A694BDB213AE03C /* cook-boil.json */,
+				1E5AE066F0F3EFB8DA31B4AD /* cook-braise.json */,
+				37626BA6AAD4700006D48CFE /* cook-broil.json */,
+				394E32A5567517B0347A6F99 /* cook-brown-meat.json */,
+				182DC1441EED0D4072CA9961 /* cook-brunoise.json */,
+				E09D633D906F487F8B3D9DA1 /* cook-caramelize-onions.json */,
+				C41E0B2A540670E0EEB26AF1 /* cook-check-doneness.json */,
+				5647FA2D411DD5C864EB7FFC /* cook-check-temperature.json */,
+				5DC9F03AC7C7E7BDFDD3DD0C /* cook-chill.json */,
+				64B8F491438BC737EF5C969C /* cook-chop-banana.json */,
+				0D3B979069D4EC845EF43D9E /* cook-chop-chicken.json */,
+				D355D52E671F0DE25B79D33E /* cook-chop-green-onion.json */,
+				8DD12A4D9A9A2BACBD7F8998 /* cook-chop-herbs.json */,
+				AE277B52AB13EE5D51E3F756 /* cook-chop-tofu.json */,
+				A135140D56634D708916CD4A /* cook-chop-vegetables.json */,
+				E6806D62B093F538CB7CD0EC /* cook-clean-board.json */,
+				3670F692A289BFDE01D4E358 /* cook-clean-knife.json */,
+				59E9A8ED2C2B9A1FF68B6CC9 /* cook-clean-mushrooms.json */,
+				AB528D0CD76A183D05A88CB4 /* cook-clean-seafood.json */,
+				06ADA4B793750FE07AC2A3A3 /* cook-coat.json */,
+				9625CE649D553D463BC98550 /* cook-combine-dry.json */,
+				906A043418193FC6861E412D /* cook-combine-jar.json */,
+				8FC05668B3764361A1C2CF36 /* cook-combine-pot.json */,
+				0029227347B9AE6AB81C79FD /* cook-combine-wet.json */,
+				BD5440AE295BCA6021B5E2B3 /* cook-cook-couscous.json */,
+				80CE8C3D8E92F4CEC463BE65 /* cook-cook-quinoa.json */,
+				7DDDA53955636207A1F7BFEF /* cook-cook-rice.json */,
+				49500560B986AF0EE5AA0FBF /* cook-cook.json */,
+				70088E1ED3E83A03F7B15524 /* cook-cool.json */,
+				C8C3E8B32D177AFF5C4D90FB /* cook-cover-pot.json */,
+				378F4CCD41E6258E35D630C8 /* cook-crack-eggs.json */,
+				CE9A40404090EB86C5187E9A /* cook-cream-butter-sugar.json */,
+				D6548F01DAE59F94F7C88339 /* cook-crumble.json */,
+				32CB27528F2B54934A0FC96C /* cook-crush-garlic.json */,
+				793FF6434B439B8131AD7351 /* cook-crush-tomato.json */,
+				99FD9573FDD1DD2D97FD3C0A /* cook-cut-dough.json */,
+				91414A46D3D16ACFB8119D83 /* cook-cut-rounds.json */,
+				C90D15A86C254E7C8C8DD5C8 /* cook-cut-strips.json */,
+				3A621791473FC6CF2B3C91A6 /* cook-cut-wedges.json */,
+				0DA919FA74B9F152449352A6 /* cook-decorate-pastry.json */,
+				C0A23E702BDB7922D1D19AA8 /* cook-deep-fry.json */,
+				1F6D48C0A221BA86B49F38CB /* cook-deglaze.json */,
+				7B5E4737F12759DCA76FF0C3 /* cook-dice-carrots.json */,
+				FA30804EB8C9071767B8FB82 /* cook-dice-onion.json */,
+				0E84414F385CD421F6D59CAE /* cook-dice-tomato.json */,
+				5DF7C9C476B17B3F1ECA25FD /* cook-dice.json */,
+				2DCF6321253D2AA91AD9C292 /* cook-drain-can.json */,
+				F7C24F94D7600FF22D6678A2 /* cook-drain-cooked.json */,
+				C2A2F331645530CD959C1871 /* cook-drain-oil.json */,
+				A8998CC2340B7B406B40713E /* cook-drain-pasta.json */,
+				8BBB15F377AD74D3C69192FE /* cook-drain-vegetables.json */,
+				A29A438E179390B499EFC1B6 /* cook-drain.json */,
+				08926631C4A74DAF4F0FD347 /* cook-drizzle-dressing.json */,
+				C4B9920F0C1DC87D42C3D7CE /* cook-drizzle-oil.json */,
+				8A1F3C7689E2C0CB3ACE9A0C /* cook-drizzle.json */,
+				972EBF13D3D95FD9D2C9D97F /* cook-egg-wash.json */,
+				B6E24A8129750D6C8F1430B5 /* cook-emulsify.json */,
+				1D9BADE03FF8E0A404BB5F0C /* cook-final-seasoning.json */,
+				DC8C8B5EAD3E3CC3C914F44E /* cook-fine-chop.json */,
+				D9F4C309D8451374F7B39943 /* cook-flambe.json */,
+				7F00C25D3BC911973D9DD522 /* cook-flip.json */,
+				7C2E24FE47DC846689704243 /* cook-fluff-rice.json */,
+				FEF203B4D4ED91A872FAA1C4 /* cook-fold-dough.json */,
+				1369946E06AC0A5CE57D989B /* cook-fold.json */,
+				D1B3B5157BBFAA9E520432A3 /* cook-food-waste.json */,
+				52FCA04CB7B41490D0947BB3 /* cook-fry-meat.json */,
+				FD3E21490201F0F12E0CA675 /* cook-fry-mince.json */,
+				9ACF796EF942F9E2C1CE2148 /* cook-fry-tofu.json */,
+				B5071B21A93B634B84B3F399 /* cook-fry-vegetables.json */,
+				C0DF7A4C57AD547088E75F89 /* cook-garnish.json */,
+				88BC92B8C4000C3A65B96929 /* cook-grate.json */,
+				079B5DDA7882FE5F04B9855C /* cook-grease-pan.json */,
+				B789EF82B8C8F479703C730B /* cook-halve-onion.json */,
+				59B7CED5E7A5A2CEF6F1B90E /* cook-halve-tomato.json */,
+				A746E8BB975589947451BFB3 /* cook-heat.json */,
+				0B6AA0E1C766C32BD630FA0C /* cook-high-heat.json */,
+				0F7E95C28A84F1B6E7714FEA /* cook-ice-bath.json */,
+				82412BF21CCBCCE3F99FF5D5 /* cook-julienne.json */,
+				986FA7B639AFDCF695F6DEF2 /* cook-knead-dough.json */,
+				C12811773A03ABDA6175CAF6 /* cook-large-dice.json */,
+				3D1BFF063BDAAD637D7C2E40 /* cook-lemon-wedge.json */,
+				B9A5734A99B1B4785CF0D8E9 /* cook-level-cup.json */,
+				D1A8045CAD003602F868D4F3 /* cook-line-tray.json */,
+				C609ACE0267DA694F819B214 /* cook-low-heat.json */,
+				4CAB5ED0F914AEB2F4043C22 /* cook-marinate-chicken.json */,
+				DDD5EC8141C33D65545B478D /* cook-marinate-fish.json */,
+				23BB9FA2029A271E328142D3 /* cook-mash.json */,
+				5CBE14095801396CC08CD41E /* cook-measure-flour.json */,
+				16EACFEC76A8C4DDB09742CE /* cook-measure-liquid.json */,
+				AB02B1CEC8D84E61A98E6B9B /* cook-measure-oil.json */,
+				E521E13761E74EF2425B2EF4 /* cook-measure-rice-water.json */,
+				1275A483F321E2B81EC90FA6 /* cook-measure-spices.json */,
+				AC77BD4F2512F0FD1BF54F15 /* cook-measure-sugar.json */,
+				6E9BC1C7379E11154923E86B /* cook-medium-heat.json */,
+				BA34A8BBAAE1C90ED5BF359C /* cook-melt-butter.json */,
+				914B94B87D9229F6E03B4C50 /* cook-melt-chocolate.json */,
+				02EB05FB03429CE95F3A1C2B /* cook-mince-garlic.json */,
+				BDD1AC60388C9E970B82D26A /* cook-mince-onion.json */,
+				8E6F9EFCBC30699BCAA33279 /* cook-mix-batter.json */,
+				3B1EA1DA1119CA92C8C8641E /* cook-pan-fry.json */,
+				E15EB0783DF41E48F9DCA056 /* cook-pat-dry.json */,
+				F2E0FBE144E3F85BD39A4021 /* cook-peel-garlic.json */,
+				6F7DE8D2A0AF059D9FB70F0A /* cook-peel-onion.json */,
+				3312C67BA513A1CC540B5914 /* cook-peel.json */,
+				C317A798643317C7FB69673B /* cook-pipe-cream.json */,
+				4E42602ADE6CAA0E10B4A3CC /* cook-plate-food.json */,
+				F30E470467DC4E7A50C30DB4 /* cook-poach-eggs.json */,
+				1F61ED336CA0576184D5D177 /* cook-pour-batter.json */,
+				CC9CA62DD82AA978C7A95C85 /* cook-pour-sauce.json */,
+				1FBD007EDAFA1D430C03BA6B /* cook-pour-seasoning.json */,
+				90D8A3D8E4E96B018FB460E6 /* cook-pour-stock.json */,
+				80AFE197479C1EE5AEED0C32 /* cook-preheat.json */,
+				E9E5EBE242A05BF09D85F530 /* cook-proof-dough.json */,
+				DBA19A829EDF55B92CC1C3F3 /* cook-put-on-gloves.json */,
+				8A39680B759EC29EA053A509 /* cook-reduce-sauce.json */,
+				03F8A8F00EF85C93C7021B4C /* cook-refrigerate.json */,
+				F5936EDC48C33A3144864305 /* cook-remove-from-oil.json */,
+				857D23A8705067320173E8AE /* cook-remove-lid.json */,
+				9B70EA634116ACF62C219B84 /* cook-remove-stem.json */,
+				54B9CFF682D6FA5D4DA44D8E /* cook-remove-tray.json */,
+				913722A35668A0029FFFB284 /* cook-rinse-fruit.json */,
+				AA215124C3E2183058B15FAE /* cook-roast-salmon.json */,
+				B889FB4420A1F344F56B6E8A /* cook-roast-vegetables.json */,
+				7C14D48E334E35D8D9541B56 /* cook-roll-dough.json */,
+				989BB91BA83B14ADD312F883 /* cook-rotate-tray.json */,
+				9C389B7D007EA8F840F9F762 /* cook-rough-chop.json */,
+				756A8AF8CCD697E81CC9AA38 /* cook-rub-spices.json */,
+				24A129D76FDA5474BAA387DF /* cook-sanitize-counter.json */,
+				81CA99D1B24D14A27B7C0FE8 /* cook-saute-garlic.json */,
+				A01F47D2A8381E7776886481 /* cook-scramble.json */,
+				E17067B33412237C94240BF3 /* cook-scrub-potatoes.json */,
+				8933080EE2944F7EC90B89B5 /* cook-separate-cloves.json */,
+				BC6D8D59611B5072C64676EB /* cook-separate-eggs.json */,
+				6659C1F6A4D396DF02E7AE86 /* cook-separate-raw.json */,
+				7FEA93C8AC4719AB06AA1797 /* cook-serve-chicken.json */,
+				08986FFD5FB1FCE579501406 /* cook-serve-dip.json */,
+				40F173873DD6267289F19EA1 /* cook-serve-rice.json */,
+				8804363868A95B007BA8B0B4 /* cook-serve-sandwich.json */,
+				4FF1E4CE9496614BCE9740FB /* cook-serve-tofu.json */,
+				58429DDE7515E42408E9621A /* cook-serve-tray.json */,
+				A33B6333C29102AA7AB932BB /* cook-shallow-fry.json */,
+				294E86B6EF834F1DA7F733D5 /* cook-shape-bread.json */,
+				CB71C9D565EAA01426C0B03F /* cook-sift-flour.json */,
+				080CEAC491797529F06CCDDC /* cook-simmer-sauce.json */,
+				23FCC5783113DA2212B8BF2E /* cook-simmer.json */,
+				420A2D29DBE2E0CC6E67D84D /* cook-slice-carrots.json */,
+				DA403DDFEAE80C0BA2D82C9E /* cook-slice-dish.json */,
+				2B40BBAD723D3C9BBB915566 /* cook-slice-garlic.json */,
+				25E067A694A97948CD1E2AC8 /* cook-slice-onion.json */,
+				5831C2531E0164D5384170E6 /* cook-slice-tomato.json */,
+				198B9CD3ECE68C56478C7D56 /* cook-slice.json */,
+				FFF0DAE22E80D5E2B73015F4 /* cook-small-dice.json */,
+				3C1D29D18AED665B5F124D69 /* cook-smoke.json */,
+				5106C90DE1ED3496B6BA66EF /* cook-soften-onions.json */,
+				85EB81D5DD7BFC50BCC32EB0 /* cook-spoon.json */,
+				FF496B59B12D3C0F23DAD9A8 /* cook-spread.json */,
+				88B200818ED0736AC4F4225B /* cook-sprinkle-herbs.json */,
+				9D0F18D2C561925277386833 /* cook-sprinkle-spices.json */,
+				186B82928962FE346ED1E606 /* cook-steam.json */,
+				DB72220CD94E58FF3F45A9D7 /* cook-stir-fry.json */,
+				E99087E3564629ED50922A6C /* cook-stir-in.json */,
+				D6C202D9398C49F2AD5C11E1 /* cook-stir-occasionally.json */,
+				C2E4ECA2DEA3D3C0F710A438 /* cook-stir-pasta.json */,
+				19B1F65AC49DCD192D02B3BD /* cook-stir.json */,
+				05F83128F11536D76E591DF1 /* cook-store-leftovers.json */,
+				CBA3694CFC04830094DEB425 /* cook-strain-sauce.json */,
+				14BDBAC670340E8A97AB212D /* cook-stretch-dough.json */,
+				A45D0EA82AB88A10BD41A557 /* cook-taste-season.json */,
+				BEB349BB2F31202C66B11E2D /* cook-temper-chocolate.json */,
+				0451FBE5AD509ECF0DA764BB /* cook-thicken-sauce.json */,
+				1B88FC9BB636B036FDEF5EF9 /* cook-thin-slice.json */,
+				634B5D363DA4FC09A6D66131 /* cook-toast-rice.json */,
+				2BDCACA4C32488B3740F605D /* cook-toast-spices.json */,
+				3959AD9B14E74F3E91129821 /* cook-toast.json */,
+				8E98F744FEF84EE45CB15E1B /* cook-top.json */,
+				E7C0084B246FA27C9266D99A /* cook-toss-pasta.json */,
+				903D7B50BEF045FEEE4B3306 /* cook-toss-salad.json */,
+				86B6AC9A7DE5D71FF5D94E05 /* cook-tray-in.json */,
+				3E847396D885EC088515FF1B /* cook-trim.json */,
+				8FB948A937E192CC1978C3E7 /* cook-wash-hands.json */,
+				F99E7C26BDE53189F70D64F1 /* cook-wash-rice.json */,
+				1D310F12510B938E7EA42F78 /* cook-wash-tomatoes.json */,
+				F2CCEB181923438A79912BE6 /* cook-wash-vegetables.json */,
+				F0511FBEC12713AD466A2874 /* cook-weigh.json */,
+				448E7851C0D9F4E810F752C1 /* cook-whisk-sauce.json */,
+				049953052675CC23BBFC226A /* cook-whisk.json */,
+				BCB494AF2A20F1A268DB3F44 /* cook-wipe-plate.json */,
+				AB59B73C302D99D3B540513F /* cook-wrap.json */,
+			);
+			path = Cooking;
+			sourceTree = "<group>";
+		};
 		1CF6F47B6FC75A043885CF26 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				56E643617D8D4DF03BE21FA8 /* EatSmart.app */,
+				6F8829F6F0D67B686BEDA0BA /* StoreTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -103,7 +773,9 @@
 		20C796B3DDF8B39108769119 = {
 			isa = PBXGroup;
 			children = (
+				0D5C65E9AEE2467AEBA843BC /* BunnyPlate.storekit */,
 				8A17F7DB162CB113E19A3D43 /* EatSmart */,
+				7C84BF51E052E0834E4746B4 /* StoreTests */,
 				1CF6F47B6FC75A043885CF26 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -114,17 +786,36 @@
 				47FF161BDE2ADFACF10EB632 /* Amounts.swift */,
 				ED14B52EC76607284B90C28B /* AppStore.swift */,
 				59CCAC2BA63E4E82D4D575EB /* Buddy.swift */,
+				A9EDA815C034DF80D53601A5 /* CloudBackup.swift */,
+				01BAC1A07ACC48948B243E0B /* Foods.swift */,
+				CA22D99E158EE863B041373D /* Gift.swift */,
 				B70AB999DD1CEF058C3C79B8 /* Lessons.swift */,
 				93088CD67C8E5B4FD1475799 /* Models.swift */,
 				334649450ACDDEFF5FBA92D7 /* NutritionEngine.swift */,
 				02A5E52E3CE75EEA40D6E6E8 /* Persona.swift */,
 				824803D3016E6D9FD7939AC0 /* Program.swift */,
+				A69968330248B5E1B7D9008B /* RecipeLibrary.swift */,
 				3BD0E2D80B50AA59699B7EB8 /* Reminders.swift */,
 				778B2353B1D485F81629DAFF /* SampleData.swift */,
 				61FA235B0316F7191AE79EAD /* Storage.swift */,
+				D1FC38C427B0751BA563EF60 /* Subscription.swift */,
 				ECC94F99C7EF92B33CCE7242 /* Units.swift */,
 			);
 			path = Core;
+			sourceTree = "<group>";
+		};
+		7C84BF51E052E0834E4746B4 /* StoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				F098F4FFEB189DB7FB53D1A2 /* CloudBackupTests.swift */,
+				7C4C89CBCD5CC163F9A5EDAC /* CookAnimationTests.swift */,
+				E682888DE9E163F7DC0B588F /* FoodsTests.swift */,
+				7ADFAE24D95127758133700A /* GiftTests.swift */,
+				83A2186D0392742517F1C235 /* PaceTests.swift */,
+				1C6A087D766EC27FBBD3A598 /* RecipeLibraryTests.swift */,
+				09D69F2F02DCC45FA490D24A /* SubscriptionTests.swift */,
+			);
+			path = StoreTests;
 			sourceTree = "<group>";
 		};
 		8A17F7DB162CB113E19A3D43 /* EatSmart */ = {
@@ -133,10 +824,20 @@
 				D8A46E515BB7A6FE02409CBC /* Assets.xcassets */,
 				37D53D3CA1B27B0368EE0B26 /* PrivacyInfo.xcprivacy */,
 				B1AA2C832E7B642547513400 /* App */,
+				0D46C226D4E3DB995AE204C4 /* Cooking */,
 				55CA79694298FB5213E55492 /* Core */,
 				D44B40C7BB675A86F5E1F4B1 /* Features */,
+				9D149398584510B2565DC973 /* Sounds */,
 			);
 			path = EatSmart;
+			sourceTree = "<group>";
+		};
+		9D149398584510B2565DC973 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				0252A68AB8C4C41AC1333D41 /* jingle.wav */,
+			);
+			path = Sounds;
 			sourceTree = "<group>";
 		};
 		B1AA2C832E7B642547513400 /* App */ = {
@@ -156,15 +857,21 @@
 			children = (
 				F276D42762AADB46CAE07A93 /* BuddyViews.swift */,
 				84024837CB011EBE63D3A856 /* ChooseRecipes.swift */,
+				7DB2E6EB915D3509235DE087 /* CookAnimation.swift */,
 				B6FC911F9AE03B085C58547A /* DataViews.swift */,
+				5DAC02332B1B081551E34DCE /* DishPage.swift */,
+				C3D8D9FA5D08D58919A91670 /* FoodsToBuy.swift */,
+				6477A28A9C5BB7801384E23F /* GiftView.swift */,
 				9CC4EBD7EF6C0255CDF94F95 /* GoalCard.swift */,
 				28B1179B42F28FF8F3F8BB6F /* Home.swift */,
 				CAFC975E6DAF44C08EE40C47 /* HomeStyles.swift */,
 				DEC92777BE3D446B27C819C1 /* Learn.swift */,
 				5D7B8130E57200831EA69C3D /* Onboarding.swift */,
+				C7739B71638B0B907DEFD592 /* Paywall.swift */,
 				4F87E13E87784D2C922F8BE0 /* PersonaViews.swift */,
 				01090432FDEA048E9CBE8D72 /* Plan.swift */,
 				3B71A82AF927AA80F8630A33 /* Profile.swift */,
+				77A600E5BBE877655BAED972 /* ReceiptScan.swift */,
 				35F6CC486677754BD739BBBC /* Recipes.swift */,
 				2D75DFAEE00E39487D778256 /* Shopping.swift */,
 				56FB8BE48F015D9A033F49A5 /* Welcome.swift */,
@@ -190,10 +897,30 @@
 			name = EatSmart;
 			packageProductDependencies = (
 				26F44587802BAFD0063EEE4D /* MaskoPlayer */,
+				719B4DF48FE327CD46592D06 /* Lottie */,
 			);
 			productName = EatSmart;
 			productReference = 56E643617D8D4DF03BE21FA8 /* EatSmart.app */;
 			productType = "com.apple.product-type.application";
+		};
+		E9A51CE4D9E7A4FA3CDC9689 /* StoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D14FB8EFD16D395276488C5B /* Build configuration list for PBXNativeTarget "StoreTests" */;
+			buildPhases = (
+				24BFDD56205759F53AAC0A4F /* Sources */,
+				4656A1564F40BB5592EC4399 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6D769BBEA288FF160211BAE /* PBXTargetDependency */,
+			);
+			name = StoreTests;
+			packageProductDependencies = (
+			);
+			productName = StoreTests;
+			productReference = 6F8829F6F0D67B686BEDA0BA /* StoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -204,6 +931,14 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					9450DE8EA940FAE86E12B16F = {
+						DevelopmentTeam = LGHS3SPMJ7;
+						ProvisioningStyle = Automatic;
+					};
+					E9A51CE4D9E7A4FA3CDC9689 = {
+						DevelopmentTeam = LGHS3SPMJ7;
+						ProvisioningStyle = Automatic;
+					};
 				};
 			};
 			buildConfigurationList = 8613AAA6B76E20ED8467D7E4 /* Build configuration list for PBXProject "EatSmart" */;
@@ -216,6 +951,7 @@
 			mainGroup = 20C796B3DDF8B39108769119;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
+				B8817AAD876E64DF67D096FE /* XCRemoteSwiftPackageReference "lottie-spm" */,
 				F908E08072900062F69B5FA5 /* XCRemoteSwiftPackageReference "masko-player" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -224,6 +960,7 @@
 			projectRoot = "";
 			targets = (
 				9450DE8EA940FAE86E12B16F /* EatSmart */,
+				E9A51CE4D9E7A4FA3CDC9689 /* StoreTests */,
 			);
 		};
 /* End PBXProject section */
@@ -235,12 +972,238 @@
 			files = (
 				8C29FDA5D17E688F96CCF045 /* Assets.xcassets in Resources */,
 				AE88208BA85619AB67385E95 /* PrivacyInfo.xcprivacy in Resources */,
+				3F85C57E039C8C5A38FCA493 /* cook-activate-yeast.json in Resources */,
+				8A7AB967C77452F30D785D4B /* cook-add-cream.json in Resources */,
+				3B0D34ACBF70F03485A6FB63 /* cook-add-herbs.json in Resources */,
+				0C26A9748AC336FF895B71C4 /* cook-add-onions.json in Resources */,
+				481B65251E15F9B7969A78E4 /* cook-add-pepper.json in Resources */,
+				0AB819A7B0583DDA9833BE00 /* cook-add-rice.json in Resources */,
+				DF9BFBDA151F80D07413C61C /* cook-add-salt.json in Resources */,
+				A2F0EC922BF1085D80BCF298 /* cook-add-tomato-sauce.json in Resources */,
+				B914883B73B3FFBE6CD567F3 /* cook-bake.json in Resources */,
+				71AB8ACAC45F5885BBD03FC8 /* cook-beat-butter.json in Resources */,
+				9FC253735AD740FAEC401E00 /* cook-blanch.json in Resources */,
+				003DD3DEBBFC50EA2726371D /* cook-blend-sauce.json in Resources */,
+				F12B6190AF073C0C86BB102B /* cook-blend.json in Resources */,
+				7ABD5C1BED2BE630B623AD81 /* cook-boil-ingredients.json in Resources */,
+				B04A3088A61A814951D44912 /* cook-boil-water.json in Resources */,
+				AF23CC6F9CE500AD2BD71049 /* cook-boil.json in Resources */,
+				BD40DC496E3FD5378A362104 /* cook-braise.json in Resources */,
+				DC485564B78372D312C3DD87 /* cook-broil.json in Resources */,
+				B5FAA17EA9FAD2CDC99D5171 /* cook-brown-meat.json in Resources */,
+				A450CDF9629ED868D8065BCB /* cook-brunoise.json in Resources */,
+				C82872CA457FE5CE5168B04B /* cook-caramelize-onions.json in Resources */,
+				66F0785C2BE85C965C737E8E /* cook-check-doneness.json in Resources */,
+				58E74C821BD8A0A0947A4A53 /* cook-check-temperature.json in Resources */,
+				468A14E5176116D8AE2BA5B5 /* cook-chill.json in Resources */,
+				3A186A84F5AF1D0029099CA2 /* cook-chop-banana.json in Resources */,
+				6B8A270583E91F50A46DEB9D /* cook-chop-chicken.json in Resources */,
+				A7534B6BD647CA2253E375B9 /* cook-chop-green-onion.json in Resources */,
+				E9427F8C39BBBD6EF5562BB2 /* cook-chop-herbs.json in Resources */,
+				625CC8BB72322FB7B8B9D946 /* cook-chop-tofu.json in Resources */,
+				9022BB2016A7830A69210521 /* cook-chop-vegetables.json in Resources */,
+				CF1D855667030C50E08BA73D /* cook-clean-board.json in Resources */,
+				A44B78A27F2EC81D3B722F56 /* cook-clean-knife.json in Resources */,
+				77D85333D9894D893904E106 /* cook-clean-mushrooms.json in Resources */,
+				18BA30B6E259465ECC257F51 /* cook-clean-seafood.json in Resources */,
+				A69242162EFFBADED2AA775B /* cook-coat.json in Resources */,
+				E789A8127B1A6128B9F1D497 /* cook-combine-dry.json in Resources */,
+				29F0379277F207CE40C127AE /* cook-combine-jar.json in Resources */,
+				B7D9955A5BD549935FC03094 /* cook-combine-pot.json in Resources */,
+				F18A37F93D3C85720853D9E5 /* cook-combine-wet.json in Resources */,
+				C98BD4DB4D0C370CEB06C6CB /* cook-cook-couscous.json in Resources */,
+				D64DFB04D3423D0CFBB42A61 /* cook-cook-quinoa.json in Resources */,
+				707F3501371CCB844FD1C410 /* cook-cook-rice.json in Resources */,
+				1B6D3A9A49BB78CB8A496193 /* cook-cook.json in Resources */,
+				61E5DE88010BBE6A0F622315 /* cook-cool.json in Resources */,
+				360066131E575B1D32CB9D1E /* cook-cover-pot.json in Resources */,
+				C81374B98868D625CB63D49A /* cook-crack-eggs.json in Resources */,
+				F94CEBCC42AF495026189231 /* cook-cream-butter-sugar.json in Resources */,
+				BFDC2CA0D0FCA07C7F5857F9 /* cook-crumble.json in Resources */,
+				4F614E31F9FCAF50BB3ED126 /* cook-crush-garlic.json in Resources */,
+				8A92FED9BACE1CB366277826 /* cook-crush-tomato.json in Resources */,
+				C16200AA96FF63873383D004 /* cook-cut-dough.json in Resources */,
+				824ADBD43912A355713FC4AE /* cook-cut-rounds.json in Resources */,
+				86FC8835946D3D59EF59C150 /* cook-cut-strips.json in Resources */,
+				4D66B0783A2EFD2968512E77 /* cook-cut-wedges.json in Resources */,
+				90ACCF193BF29DFAACDF75C3 /* cook-decorate-pastry.json in Resources */,
+				08E49D08099C1AA774939E27 /* cook-deep-fry.json in Resources */,
+				D261E4C2E79C90E2A35CC324 /* cook-deglaze.json in Resources */,
+				517E6D70F4289D87C35E7CD4 /* cook-dice-carrots.json in Resources */,
+				813A7FAC61765B9BD7A4372F /* cook-dice-onion.json in Resources */,
+				C3BED821AA8B590CF8BFB77C /* cook-dice-tomato.json in Resources */,
+				A69219790530BB789A9CE19B /* cook-dice.json in Resources */,
+				13BF0864880F2E918A48E9BD /* cook-drain-can.json in Resources */,
+				33B3A2E8CB57CE834754FC35 /* cook-drain-cooked.json in Resources */,
+				3AB28D45145761FA903CB1AA /* cook-drain-oil.json in Resources */,
+				C5B782009E69F1850D0E6DF9 /* cook-drain-pasta.json in Resources */,
+				964449FECF3C46DE230FB186 /* cook-drain-vegetables.json in Resources */,
+				69C5831376CE23821DEAFCCF /* cook-drain.json in Resources */,
+				425107D64D81C20C5F0D435B /* cook-drizzle-dressing.json in Resources */,
+				1FFC9D07660B732026E5E437 /* cook-drizzle-oil.json in Resources */,
+				C8A298BC62F52E695053A1E0 /* cook-drizzle.json in Resources */,
+				A8295837C53640EA31E78113 /* cook-egg-wash.json in Resources */,
+				85FBDF9E3E4CCC25C38F4D72 /* cook-emulsify.json in Resources */,
+				670C4869C2EAF39B738DCA28 /* cook-final-seasoning.json in Resources */,
+				DDDACE662029E5D401E357D4 /* cook-fine-chop.json in Resources */,
+				35188895AAEF10D224EC9013 /* cook-flambe.json in Resources */,
+				808437183F115ACFBA758686 /* cook-flip.json in Resources */,
+				58AC27ACFC575F3578692962 /* cook-fluff-rice.json in Resources */,
+				F067E6D19973B6041EDB92A1 /* cook-fold-dough.json in Resources */,
+				5B3428796B4BACC5D26A1D6F /* cook-fold.json in Resources */,
+				30984958C814B2FFEEC6D0E6 /* cook-food-waste.json in Resources */,
+				51600CAF7007B390814E826F /* cook-fry-meat.json in Resources */,
+				473AC76BF380C47D3B1C5F75 /* cook-fry-mince.json in Resources */,
+				4CC4AC9A480EE8E79EBA76FF /* cook-fry-tofu.json in Resources */,
+				49A7B039BDF4F4EA11A26DFB /* cook-fry-vegetables.json in Resources */,
+				49682297D170B905DD09469E /* cook-garnish.json in Resources */,
+				E7CA310587BD528E11975C97 /* cook-grate.json in Resources */,
+				17D2E5D9058B674DFF8F8234 /* cook-grease-pan.json in Resources */,
+				774A2FF49DF98CA6AB4CB4EE /* cook-halve-onion.json in Resources */,
+				4F949C25924AE1A1652A00A5 /* cook-halve-tomato.json in Resources */,
+				8BAF597351A8F6740CDBBC54 /* cook-heat.json in Resources */,
+				4C1AF9FD136160ED48E75958 /* cook-high-heat.json in Resources */,
+				5FFE6728305DE327F64BEE85 /* cook-ice-bath.json in Resources */,
+				FE691912A1001CDF9080BE00 /* cook-julienne.json in Resources */,
+				414480A9A799F81D9BDEF266 /* cook-knead-dough.json in Resources */,
+				F0CDEB53BF15BCEBA3FBEC3C /* cook-large-dice.json in Resources */,
+				3D1183536AB337BFD0DACAAE /* cook-lemon-wedge.json in Resources */,
+				5321F8CAC0E903921D355153 /* cook-level-cup.json in Resources */,
+				597B1096BCAA26B7AB00A7DC /* cook-line-tray.json in Resources */,
+				7487CB2CFD21757694E72F25 /* cook-low-heat.json in Resources */,
+				4EB551A0A605D105806A465B /* cook-marinate-chicken.json in Resources */,
+				3E390845370D77C3061E7792 /* cook-marinate-fish.json in Resources */,
+				4F7C417C035DBBAA56ADA2BF /* cook-mash.json in Resources */,
+				D8B8F7B9772D135A3AC447EB /* cook-measure-flour.json in Resources */,
+				081B60D43711288F5470A353 /* cook-measure-liquid.json in Resources */,
+				57299B6CC2F127EC3CD008D4 /* cook-measure-oil.json in Resources */,
+				B275917193CE76C37AAE6BE7 /* cook-measure-rice-water.json in Resources */,
+				78087C3E5E5EEA81EE3087A0 /* cook-measure-spices.json in Resources */,
+				F004D240903A7A6F200A854C /* cook-measure-sugar.json in Resources */,
+				E798E4538E16DF7AA4622295 /* cook-medium-heat.json in Resources */,
+				528883634168942750873744 /* cook-melt-butter.json in Resources */,
+				C1114389776F839B6F473AE8 /* cook-melt-chocolate.json in Resources */,
+				BF20F29B49F1088729DF413B /* cook-mince-garlic.json in Resources */,
+				EB3EC8E0FD792CA49C29AC89 /* cook-mince-onion.json in Resources */,
+				3DD732968A9B75C68166FABA /* cook-mix-batter.json in Resources */,
+				EBBB3C832F0C11708EEC6876 /* cook-pan-fry.json in Resources */,
+				5B1E7EE7C67FC52B04A19580 /* cook-pat-dry.json in Resources */,
+				E1B280468FEE28D1A88D334D /* cook-peel-garlic.json in Resources */,
+				7E1181A6EB82038641667198 /* cook-peel-onion.json in Resources */,
+				2E4B0E8A788616DCE11874FA /* cook-peel.json in Resources */,
+				361BA6B38E092C81FF053348 /* cook-pipe-cream.json in Resources */,
+				5EB7A3C83A5ED22D9868B2D2 /* cook-plate-food.json in Resources */,
+				BCDEFAE71830BE6783A69358 /* cook-poach-eggs.json in Resources */,
+				AE1DC7F2519197477D8FA530 /* cook-pour-batter.json in Resources */,
+				D2B3361C37537084C31AC145 /* cook-pour-sauce.json in Resources */,
+				9B5FB332AA7924560F04718B /* cook-pour-seasoning.json in Resources */,
+				7A09DC65A865819159E875AE /* cook-pour-stock.json in Resources */,
+				0A98AA3BFCABCBD090AF0914 /* cook-preheat.json in Resources */,
+				C7EA40CB9B8091912FDAA1A3 /* cook-proof-dough.json in Resources */,
+				15BE037B3529C803CA1B422B /* cook-put-on-gloves.json in Resources */,
+				E64FC79C6B7B6655E3FDCC38 /* cook-reduce-sauce.json in Resources */,
+				66B5158F1617F683CC094CEB /* cook-refrigerate.json in Resources */,
+				DEE1F8FA86232C97F6D86637 /* cook-remove-from-oil.json in Resources */,
+				84FCE496F5123DF2B9CF475D /* cook-remove-lid.json in Resources */,
+				6F9370FC6A535126DA7CCB85 /* cook-remove-stem.json in Resources */,
+				55FBA8B16865C4A000E0A32B /* cook-remove-tray.json in Resources */,
+				8DED266DC8B1C6AF5D56EB9C /* cook-rinse-fruit.json in Resources */,
+				7A2B5C366E964642F8A5F2A3 /* cook-roast-salmon.json in Resources */,
+				1B68A64A11AD0043DA85E364 /* cook-roast-vegetables.json in Resources */,
+				46AE4A0B34C2B82B22D3162F /* cook-roll-dough.json in Resources */,
+				DC1A83EA88AAC557B0E66FE1 /* cook-rotate-tray.json in Resources */,
+				478A35D99DA027EC1958E89F /* cook-rough-chop.json in Resources */,
+				F43B704F63B4DB1CA307C8F6 /* cook-rub-spices.json in Resources */,
+				7871FA5700FBBC0F59BDD939 /* cook-sanitize-counter.json in Resources */,
+				D9EA7C109290733116280380 /* cook-saute-garlic.json in Resources */,
+				46A5619D7867928824ED6894 /* cook-scramble.json in Resources */,
+				4F2CAC85C287F2B90BC41542 /* cook-scrub-potatoes.json in Resources */,
+				1E6AE15FB2002C8A88C65B37 /* cook-separate-cloves.json in Resources */,
+				99B5CB5AFBF9E6A35C4E6BE0 /* cook-separate-eggs.json in Resources */,
+				FB3C5625BCA98133306478B0 /* cook-separate-raw.json in Resources */,
+				B79C1DC3CD061C76F06551F1 /* cook-serve-chicken.json in Resources */,
+				50457390EB900059F1613559 /* cook-serve-dip.json in Resources */,
+				0C2F348AC5B9D6AA18E91493 /* cook-serve-rice.json in Resources */,
+				92E708E3D9C413AADCC4F964 /* cook-serve-sandwich.json in Resources */,
+				155F2C5317613BFE73395E5E /* cook-serve-tofu.json in Resources */,
+				F9477528497B21F1A92C572E /* cook-serve-tray.json in Resources */,
+				DC01AA06989DB58C55EAC797 /* cook-shallow-fry.json in Resources */,
+				AFEAEB7141F91E1C77E8F367 /* cook-shape-bread.json in Resources */,
+				589DAE30960EADD2098DDD06 /* cook-sift-flour.json in Resources */,
+				87ABBD19E30630427D0D81CD /* cook-simmer-sauce.json in Resources */,
+				8FFB2430C4E25957DB45B53A /* cook-simmer.json in Resources */,
+				E1054DD9F6345B6A7B4A19B7 /* cook-slice-carrots.json in Resources */,
+				EDDB24982B0BF1DFA93B3E0E /* cook-slice-dish.json in Resources */,
+				C6ABEFBA378E50C1DC6D8DDD /* cook-slice-garlic.json in Resources */,
+				C496AB4D5A063EE374B29896 /* cook-slice-onion.json in Resources */,
+				1CBF449D2308D8D62C36177E /* cook-slice-tomato.json in Resources */,
+				9E9F95AA465642D8B82A306E /* cook-slice.json in Resources */,
+				D73F3E0DF15FE0B46C224640 /* cook-small-dice.json in Resources */,
+				ABAB5EFB8B63292E8133CED6 /* cook-smoke.json in Resources */,
+				157B850249CA00957A195BC1 /* cook-soften-onions.json in Resources */,
+				9E20AD6C3C1611D5DEC3B128 /* cook-spoon.json in Resources */,
+				D1B4C245FCE481D47AF18CD6 /* cook-spread.json in Resources */,
+				A189357F9B9B8323766DA070 /* cook-sprinkle-herbs.json in Resources */,
+				DB10E62C7D13A42CB015C938 /* cook-sprinkle-spices.json in Resources */,
+				05F79F852F4FBECF26113C59 /* cook-steam.json in Resources */,
+				C599B42D4D78FC30086586A3 /* cook-stir-fry.json in Resources */,
+				AB87E7D8D2F9FC8EEB409830 /* cook-stir-in.json in Resources */,
+				F9E8E064F67794057B2493BF /* cook-stir-occasionally.json in Resources */,
+				215186029485E71B804DD660 /* cook-stir-pasta.json in Resources */,
+				C1E1D0E85DFF114E791D0CB5 /* cook-stir.json in Resources */,
+				5DA5FF3EEC75B80AFCF47A3E /* cook-store-leftovers.json in Resources */,
+				D42237444FF3761B7C95C606 /* cook-strain-sauce.json in Resources */,
+				EB47D3741FFFD71F9C23F689 /* cook-stretch-dough.json in Resources */,
+				1FC38B26CDD7FB93A11D7F34 /* cook-taste-season.json in Resources */,
+				05373C517B5F4A3804F9075F /* cook-temper-chocolate.json in Resources */,
+				BA7705542CBA681BF43D0287 /* cook-thicken-sauce.json in Resources */,
+				B96FB88930C2646C28CB6262 /* cook-thin-slice.json in Resources */,
+				53EE02D35C79310897793E3F /* cook-toast-rice.json in Resources */,
+				9DAF55DCE6B493BC5C58CB99 /* cook-toast-spices.json in Resources */,
+				E96781A265FD4ECC433F9183 /* cook-toast.json in Resources */,
+				B1BEECAAD388B5542C0D08B1 /* cook-top.json in Resources */,
+				F140AB884F18769537077CE6 /* cook-toss-pasta.json in Resources */,
+				C2E88D6D5A47DE3C8369A6AB /* cook-toss-salad.json in Resources */,
+				D90D8C232AB19A66B68489EE /* cook-tray-in.json in Resources */,
+				66E6C44C978859F0691D95A0 /* cook-trim.json in Resources */,
+				5E0AB76F69E3FE0490B6F771 /* cook-wash-hands.json in Resources */,
+				1323B8060947997E12263138 /* cook-wash-rice.json in Resources */,
+				0C2F86B4E3D4435778667DFE /* cook-wash-tomatoes.json in Resources */,
+				06FAB73749C8CA589E820B91 /* cook-wash-vegetables.json in Resources */,
+				CE8EA7B3C48891460809A940 /* cook-weigh.json in Resources */,
+				26D9D1DC9D08387866C07344 /* cook-whisk-sauce.json in Resources */,
+				65C18944AF660E1107B8656E /* cook-whisk.json in Resources */,
+				9B7B07B5001E4E25145543AC /* cook-wipe-plate.json in Resources */,
+				A1A233EA0F39266388A3028A /* cook-wrap.json in Resources */,
+				96495D407B892D8515629114 /* jingle.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4656A1564F40BB5592EC4399 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2A561980D980E6CF8E5CBBA /* BunnyPlate.storekit in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		24BFDD56205759F53AAC0A4F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16F7D5FB06A34DF7C0A1ABE9 /* CloudBackupTests.swift in Sources */,
+				4799FA568CBF55F381D454EE /* CookAnimationTests.swift in Sources */,
+				0E003150BCE47410F0E97D7E /* FoodsTests.swift in Sources */,
+				AEA976C03F08CB89E8C25AFB /* GiftTests.swift in Sources */,
+				B3BFE09020850F1A39D6E6FB /* PaceTests.swift in Sources */,
+				73603B1D91E3B5C48FFBF46F /* RecipeLibraryTests.swift in Sources */,
+				2E550A41B49E237028270227 /* SubscriptionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B92C7736AF25CBEEF71F149F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -250,8 +1213,15 @@
 				4AA2F8197473D1BB85D029B5 /* Buddy.swift in Sources */,
 				327E00352BA3F2DF0A62EBB1 /* BuddyViews.swift in Sources */,
 				743907901989A1CC5EE4C4CD /* ChooseRecipes.swift in Sources */,
+				406FB89CB4AE1DC3D6C11A2F /* CloudBackup.swift in Sources */,
+				5829558BE520BA03366DEC82 /* CookAnimation.swift in Sources */,
 				B5F2C6B48875C784B90B7CA9 /* DataViews.swift in Sources */,
+				5EE4765B881DFA44302BB18A /* DishPage.swift in Sources */,
 				30B0572A557F72BEA16FBE5F /* EatSmartApp.swift in Sources */,
+				91DD0C4032C7FE3B179BC3FE /* Foods.swift in Sources */,
+				B91445F208B51114E8E70F83 /* FoodsToBuy.swift in Sources */,
+				D22CDB534C79997F03B5A996 /* Gift.swift in Sources */,
+				80003BF1BFC2722886091397 /* GiftView.swift in Sources */,
 				5050B942A05C430E847F7AAE /* GoalCard.swift in Sources */,
 				1C9056213704BF77B36F0FE6 /* Home.swift in Sources */,
 				348A12EC9C76BA3BE951D232 /* HomeStyles.swift in Sources */,
@@ -261,11 +1231,14 @@
 				69A0B02544FCDB7C66104A6F /* Models.swift in Sources */,
 				017658D2B6C9CBA93D758F53 /* NutritionEngine.swift in Sources */,
 				8B1DB015A68B7CA785AC2EE4 /* Onboarding.swift in Sources */,
+				488B2561C6D488E180AE3057 /* Paywall.swift in Sources */,
 				D643F9B943915F39EC3CC720 /* Persona.swift in Sources */,
 				CDE2A5DE1D6D6025A15F1FDD /* PersonaViews.swift in Sources */,
 				5FE678C703C96439F3B92AE3 /* Plan.swift in Sources */,
 				4B57F7E5DB23B7B677CAE694 /* Profile.swift in Sources */,
 				6CC8155A9E9A0BBF6ACC08B6 /* Program.swift in Sources */,
+				57BC0C2AC6F2C522B1DE489B /* ReceiptScan.swift in Sources */,
+				D987F7757BDB4DB768CB3014 /* RecipeLibrary.swift in Sources */,
 				3CD616BB0547AF6A47382876 /* Recipes.swift in Sources */,
 				EB6D2B19243EF9C75EA769E6 /* ReminderCenter.swift in Sources */,
 				3B029508E0D5B6F3F20E3BBF /* Reminders.swift in Sources */,
@@ -273,6 +1246,7 @@
 				370E1FDB4B72ADEE6A7BD123 /* Shopping.swift in Sources */,
 				9B8C42FB1D0578668E221197 /* Splash.swift in Sources */,
 				C1C77F5AA55A83E4EDE99E18 /* Storage.swift in Sources */,
+				1205A877E75EC4057DC265B0 /* Subscription.swift in Sources */,
 				78C9F7CA0C60194219D0F397 /* Theme.swift in Sources */,
 				B6775C2109F6FFE22FBD9DBD /* Units.swift in Sources */,
 				79F4D6C0AE2F3E3428E45B83 /* Welcome.swift in Sources */,
@@ -281,7 +1255,51 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A6D769BBEA288FF160211BAE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9450DE8EA940FAE86E12B16F /* EatSmart */;
+			targetProxy = F2FAB87511F622635109F002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		22A9F6A4B6C26411B3DF1A81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bunnyplate.app.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EatSmart.app/EatSmart";
+			};
+			name = Debug;
+		};
+		2F292469B517B82B10C01906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bunnyplate.app.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EatSmart.app/EatSmart";
+			};
+			name = Release;
+		};
 		45F3DCE33674764B17CD10BF /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -315,8 +1333,10 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LGHS3SPMJ7;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -371,8 +1391,10 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LGHS3SPMJ7;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -406,8 +1428,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EatSmart.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = Simulator.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Bunny Plate";
@@ -430,8 +1454,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EatSmart.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = Simulator.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Bunny Plate";
@@ -470,9 +1496,26 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
+		D14FB8EFD16D395276488C5B /* Build configuration list for PBXNativeTarget "StoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22A9F6A4B6C26411B3DF1A81 /* Debug */,
+				2F292469B517B82B10C01906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		B8817AAD876E64DF67D096FE /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-spm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.1;
+			};
+		};
 		F908E08072900062F69B5FA5 /* XCRemoteSwiftPackageReference "masko-player" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/masko-ai/masko-player";
@@ -488,6 +1531,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = F908E08072900062F69B5FA5 /* XCRemoteSwiftPackageReference "masko-player" */;
 			productName = MaskoPlayer;
+		};
+		719B4DF48FE327CD46592D06 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8817AAD876E64DF67D096FE /* XCRemoteSwiftPackageReference "lottie-spm" */;
+			productName = Lottie;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

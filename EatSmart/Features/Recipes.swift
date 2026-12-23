@@ -12,6 +12,7 @@ struct RecipesView: View {
     @State private var sort: RecipeSort = .goal
     @State private var favoritesOnly = false
     @State private var forMeOnly = true
+    @Namespace private var cards
 
     private var results: [Recipe] {
         var list = forMeOnly ? store.eligible : SampleData.recipes
@@ -59,6 +60,7 @@ struct RecipesView: View {
                             ForEach(results) { r in
                                 NavigationLink(value: r) { RecipeCard(recipe: r) }
                                     .buttonStyle(.plain)
+                                    .growsIntoPage(r, in: cards)
                             }
                         }
                         .padding(.horizontal, 16)
@@ -69,7 +71,7 @@ struct RecipesView: View {
             .joyBackground(.butter)
             .navigationTitle("Recipes")
             .searchable(text: $query, prompt: "Recipe or ingredient")
-            .navigationDestination(for: Recipe.self) { RecipeDetailView(recipe: $0) }
+            .navigationDestination(for: Recipe.self) { RecipeDetailView(recipe: $0).grownFromCard($0, in: cards) }
             .toolbar {
                 Menu {
                     Picker("Sort by", selection: $sort) {
@@ -151,6 +153,14 @@ struct RecipeDetailView: View {
     private var isFavorite: Bool { store.favorites.contains(recipe.id) }
 
     var body: some View {
+        if let title = DishLook.title(recipe) {
+            DishPage(recipe: recipe, title: title, servings: $servings)
+        } else {
+            standardPage
+        }
+    }
+
+    private var standardPage: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 Group {
@@ -335,7 +345,7 @@ struct CookingModeView: View {
                 Text("\(recipe.title) is ready. \(recipe.storage)")
                     .multilineTextAlignment(.center).foregroundStyle(.secondary)
             } else {
-                SproutClipView(.cooking, size: 150)
+                CookAnimationView(action: step.action ?? .cook)
                 Text(step.text)
                     .font(.system(.title, design: .rounded, weight: .bold))
                     .multilineTextAlignment(.center)

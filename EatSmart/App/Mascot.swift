@@ -79,8 +79,9 @@ extension BuddyShape {
 
 /// A Masko drawing, sized to match the animations around it.
 struct SproutDrawing: View {
+    static let scale = 0.84
     let name: String
-    var body: some View { Image(name).resizable().scaledToFit().scaleEffect(0.84) }
+    var body: some View { Image(name).resizable().scaledToFit().scaleEffect(Self.scale) }
 }
 
 /// Sprout at the barbell: he strains while you tap and heaves it overhead for each full bar.
@@ -203,9 +204,64 @@ struct SproutMovesView: View {
     }
 }
 
-/// A single looping Sprout animation, played from its permanent Masko link.
+/// Sprout sitting at a bowl of carrots. He waits until you tap, eats the whole bowl, throws it aside and takes the next.
+@MainActor
+final class SproutEater: ObservableObject {
+    private static let canvasURL = URL(string: "https://api.masko.ai/v1/canvases/bde3b81c-35a7-43e9-aa30-8692920ca8c9/delivery")!
+    static let appKey = "masko_app_d1d6b9f293d79c882880f05e7f8f462f541eb5d4046c3caf38f9fce874a8d97d"
+
+    let player: MaskoPlayer
+    @Published private(set) var ready = false
+    /// The first clip has played. From then on he holds its frames instead of the waiting picture.
+    @Published private(set) var moving = false
+    /// How many bowls he has emptied and replaced.
+    @Published private(set) var bowls = 0
+
+    init() {
+        player = MaskoPlayer(url: Self.canvasURL, appKey: Self.appKey)
+        player.sound = false
+        // He takes his time.
+        player.set("tempo", 0.75)
+        player.onEvent = { [weak self] event in self?.follow(event) }
+    }
+
+    func eat() { player.fire("action::eat", instant: true) }
+
+    private func follow(_ event: MaskoPlayer.Event) {
+        switch event {
+        case .clip(_, let kind, _):
+            ready = true
+            if kind != .still && !moving { moving = true; player.stills = false }
+        case .pose("bowlfull"): if moving { bowls += 1 }
+        default: break
+        }
+    }
+}
+
+struct SproutEaterView: View {
+    @ObservedObject var eater: SproutEater
+    var size: CGFloat
+
+    var body: some View {
+        ZStack {
+            // Still picture until the bowl is on screen, and whenever the network is unavailable.
+            if !eater.ready { Image("Sprout").resizable().scaledToFit() }
+            // The waiting picture is drawn larger than the clips. Match them, so he doesn't change size.
+            MaskoView(player: eater.player)
+                .scaleEffect(eater.moving ? 1 : 0.8)
+                .offset(y: eater.moving ? 0 : size * 0.047)
+                .animation(nil, value: eater.moving)
+                .opacity(eater.ready ? 1 : 0)
+        }
+        .frame(width: size, height: size)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Sprout sitting at a bowl of carrots")
+    }
+}
+
+/// A single looping Sprout animation, played from its permanent Masko link, or from a released canvas for the trophy.
 enum SproutClip: String {
-    case cooking, shopping, training
+    case cooking, shopping, training, trophy
 
     var url: URL {
         let base = "https://assets.masko.ai/ca7d9f89/sprout-j7y89z0l/"
@@ -214,6 +270,7 @@ enum SproutClip: String {
         case .cooking: file = "cooking-16576088.mov"
         case .shopping: file = "shopping-b3b9f0e9.mov"
         case .training: file = "training-70d5ba35.mov"
+        case .trophy: return URL(string: "https://api.masko.ai/v1/canvases/71af6163-457c-4ca1-9a37-7308f2861ab9/delivery")!
         }
         return URL(string: base + file)!
     }
@@ -223,8 +280,11 @@ enum SproutClip: String {
         case .cooking: "Sprout stirring a pan"
         case .shopping: "Sprout carrying a grocery bag"
         case .training: "Sprout lifting a dumbbell"
+        case .trophy: "Sprout cheering with a gold trophy"
         }
     }
+    /// The trophy picture is drawn larger than its animation.
+    var stillScale: CGFloat { self == .trophy ? 0.8 : 1 }
 }
 
 @MainActor
@@ -233,8 +293,9 @@ final class SproutClipPlayer: ObservableObject {
     @Published var playing = false
 
     init(_ clip: SproutClip) {
-        player = MaskoPlayer(clip: clip.url)
+        player = clip == .trophy ? MaskoPlayer(url: clip.url, appKey: SproutEater.appKey) : MaskoPlayer(clip: clip.url)
         player.sound = false
+        player.stills = false
         player.onEvent = { [weak self] event in
             if case .clip = event { self?.playing = true }
         }
@@ -256,7 +317,7 @@ struct SproutClipView: View {
         ZStack {
             // Still pose until the clip is on screen, and whenever the network is unavailable.
             if !holder.playing {
-                Image(clip.still).resizable().scaledToFit()
+                Image(clip.still).resizable().scaledToFit().scaleEffect(clip.stillScale)
             }
             MaskoView(player: holder.player)
                 .opacity(holder.playing ? 1 : 0)

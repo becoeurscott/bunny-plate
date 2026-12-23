@@ -27,6 +27,8 @@ private struct SavedState: Codable {
     var startGoal: Goal?
     var cart: [ChosenRecipe]?
     var cartWeek: Int?
+    var extras: [String: Int]?
+    var paceRules: Int?
     var lastVisit: Date?
     var missedDays: Int?
     var quietStart: Bool?
@@ -59,6 +61,8 @@ final class AppStore: ObservableObject {
     /// What the person wants to cook. The shopping list is made from these and nothing else.
     @Published private(set) var cart: [ChosenRecipe] = [] { didSet { save() } }
     private var cartWeek = 0
+    /// Foods added to the list without a recipe: how many packs of each.
+    @Published private(set) var extras: [String: Int] = [:] { didSet { save() } }
     /// Weekly dishes already cooked, as "week-recipe".
     @Published private(set) var batchCooked: Set<String> = [] { didSet { save() } }
 
@@ -94,6 +98,7 @@ final class AppStore: ObservableObject {
         box = storage
         self.now = now
         let copies = storage.copies()
+        var oldPace = false
         let readable = copies.enumerated().lazy.compactMap { i, data in (try? JSONDecoder().decode(SavedState.self, from: data)).map { (i, $0) } }.first
         if let (index, state) = readable {
             if index > 0, (try? JSONDecoder().decode(SavedState.self, from: copies[0])) == nil {
@@ -101,11 +106,22 @@ final class AppStore: ObservableObject {
                 storageProblem = .restoredOlderCopy
             }
             apply(state)
+            oldPace = (state.paceRules ?? 1) < 2
         } else if !copies.isEmpty {
             box.setAside()
             storageProblem = .unreadable
         }
         openNewDays()
+        if oldPace { correctLength() }
+    }
+
+    /// The pace of gaining and losing was corrected. A plan already running gets its new length from today;
+    /// this week's meals stay, because the person may have shopped for them.
+    private func correctLength() {
+        let estimate = ProgramEngine.estimate(for: profile).days
+        guard programStart != nil, !programFinished, profile.goal == .muscle || profile.goal == .fatLoss, estimate != programBasis else { return }
+        programBasis = estimate
+        programDays = max(todayIndex + estimate, (plan.last?.id ?? 0) + 1)
     }
 
     private func apply(_ s: SavedState) {
@@ -116,7 +132,7 @@ final class AppStore: ObservableObject {
         programStart = s.programStart; programDays = s.programDays ?? 0; programBasis = s.programBasis ?? 0
         treats = s.treats ?? []; batchCooked = s.batchCooked ?? []
         startGoal = s.startGoal ?? s.profile.goal
-        cart = s.cart ?? []; cartWeek = s.cartWeek ?? 0
+        cart = s.cart ?? []; cartWeek = s.cartWeek ?? 0; extras = s.extras ?? [:]
         lastVisit = s.lastVisit; missedDays = s.missedDays ?? 0; quietStart = s.quietStart ?? false; wonDay = s.wonDay ?? -1
         reminders = s.reminders ?? ReminderSettings(); lessonsRead = s.lessonsRead ?? []
         if s.cart == nil { checked = [] }
@@ -136,7 +152,7 @@ final class AppStore: ObservableObject {
                    favorites: favorites, checked: checked, pantry: pantry, weights: weights, water: water, cooked: cooked,
                    programStart: programStart, programDays: programDays, programBasis: programBasis,
                    treats: treats, batchCooked: batchCooked, startWeight: startWeight, startGoal: startGoal,
-                   cart: cart, cartWeek: cartWeek,
+                   cart: cart, cartWeek: cartWeek, extras: extras, paceRules: 2,
                    lastVisit: lastVisit, missedDays: missedDays, quietStart: quietStart, wonDay: wonDay,
                    reminders: reminders, lessonsRead: lessonsRead)
     }
@@ -185,6 +201,7 @@ final class AppStore: ObservableObject {
         apply(s)
         storageProblem = storageProblem == .cannotSave ? .cannotSave : nil
         openNewDays()
+        if (s.paceRules ?? 1) < 2 { correctLength() }
         react(.celebrate)
         return true
     }
@@ -198,7 +215,7 @@ final class AppStore: ObservableObject {
         loading = true
         profile = Profile(); onboarded = false; onboardingStep = 0; plan = []; favorites = []
         checked = []; pantry = []; weights = []; water = [:]; cooked = 0
-        programStart = nil; programDays = 0; programBasis = 0; treats = []; batchCooked = []; startWeight = 0; startGoal = nil; cart = []; cartWeek = 0
+        programStart = nil; programDays = 0; programBasis = 0; treats = []; batchCooked = []; startWeight = 0; startGoal = nil; cart = []; cartWeek = 0; extras = [:]
         lastVisit = nil; missedDays = 0; quietStart = false; wonDay = -1; hello = nil; dayWon = nil
         reminders = ReminderSettings(); lessonsRead = []
         loading = false
@@ -234,6 +251,36 @@ final class AppStore: ObservableObject {
                 && Set(r.allergens).isDisjoint(with: profile.allergies)
                 && Set(r.needs).isSubset(of: profile.equipment)
                 && !dislikes.contains { d in r.ingredients.contains { $0.name.lowercased().contains(d) } || r.title.lowercased().contains(d) }
+        }
+    }
+
+    /// Takes in recipes from the server. A meal still to come whose recipe no longer suits this person,
+    /// for example because an allergen was corrected, is swapped for one that does.
+    func useRecipes(_ catalog: RecipeCatalog) {
+        objectWillChange.send()
+        let before = Set(eligible.map(\.id))
+        keepingTicks {
+            SampleData.use(catalog)
+            let pool = eligible, person = profile
+            let lost = before.subtracting(pool.map(\.id))
+            guard !lost.isEmpty else { return }
+            cart.removeAll { lost.contains($0.id) }
+            var days = plan
+            for d in days.indices where days[d].id >= todayIndex {
+                days[d].meals = days[d].meals.compactMap { meal in
+                    guard lost.contains(meal.recipeID), !meal.done, meal.own == nil else { return meal }
+                    let used = Set(days[d].meals.map(\.recipeID))
+                    let fitting = pool.filter { $0.meal == meal.meal }
+                    let fresh = fitting.filter { !used.contains($0.id) }
+                    guard let r = (fresh.isEmpty ? fitting : fresh).max(by: { ProgramEngine.fit($0, for: person) < ProgramEngine.fit($1, for: person) }) else { return nil }
+                    var swapped = meal
+                    let kcal = Double(SampleData.recipe(meal.recipeID)?.kcal ?? r.kcal) * meal.servings
+                    swapped.recipeID = r.id
+                    swapped.servings = max(0.5, (kcal / Double(r.kcal) * 4).rounded() / 4)
+                    return swapped
+                }
+            }
+            if days != plan { plan = days }
         }
     }
 
@@ -318,6 +365,7 @@ final class AppStore: ObservableObject {
         if todayIndex / 7 > cartWeek {
             cartWeek = todayIndex / 7
             cart = []
+            extras = [:]
             checked = []
         }
         guard programStart != nil, programDays > 0, canBuildPlan else { return }
@@ -380,7 +428,10 @@ final class AppStore: ObservableObject {
         }
         // Allergies and diet always win, also over earlier choices.
         let allowed = Set(eligible.map(\.id))
-        keepingTicks { cart.removeAll { !allowed.contains($0.id) } }
+        keepingTicks {
+            cart.removeAll { !allowed.contains($0.id) }
+            extras = extras.filter { name, _ in Foods.named(name).map(suits) ?? false }
+        }
         plan.removeAll { $0.id >= programDays }
         openNewDays()
         return refreshWeek()
@@ -670,7 +721,7 @@ final class AppStore: ObservableObject {
 
     /// How many ingredients of a recipe are neither on this week's list nor in the pantry.
     func extraItems(for recipe: Recipe) -> Int {
-        let have = Set(cart.compactMap { SampleData.recipe($0.id) }.flatMap(\.ingredients).map(\.name) + pantry.map(\.name))
+        let have = Set(cart.compactMap { SampleData.recipe($0.id) }.flatMap(\.ingredients).map(\.name) + pantry.map(\.name) + extras.keys)
         return recipe.ingredients.filter { !have.contains($0.name) }.count
     }
 
@@ -837,12 +888,49 @@ final class AppStore: ObservableObject {
         }
     }
 
+    // Foods to buy without a recipe
+
+    /// Fits this person's diet, allergies and dislikes.
+    func suits(_ food: Food) -> Bool {
+        let dislikes = profile.dislikes.lowercased().split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
+        return food.diets.contains(profile.diet) && Set(food.allergens).isDisjoint(with: profile.allergies)
+            && !dislikes.contains { food.name.lowercased().contains($0) }
+    }
+
+    func setPacks(_ food: Food, _ packs: Int) {
+        keepingTicks { extras[food.name] = packs > 0 ? min(packs, 20) : nil }
+    }
+
+    /// Puts bought foods in the pantry, which takes them off the shopping list.
+    func bought(_ foods: [Receipt.Found]) {
+        keepingTicks {
+            for f in foods where f.packs > 0 {
+                if let left = extras[f.food.name] { extras[f.food.name] = left > f.packs ? left - f.packs : nil }
+                let qty = f.food.pack * Double(f.packs)
+                if let i = pantry.firstIndex(where: { $0.name == f.food.name && $0.unit == f.food.unit }) { pantry[i].qty += qty }
+                else { pantry.append(PantryItem(name: f.food.name, qty: qty, unit: f.food.unit)) }
+            }
+        }
+        react(.celebrate)
+    }
+
+    /// Recipes that use at least one of these foods, the ones needing the fewest other things first.
+    func recipes(using names: Set<String>) -> [(recipe: Recipe, missing: [String])] {
+        eligible.compactMap { r -> (recipe: Recipe, missing: [String], used: Int)? in
+            let missing = r.ingredients.map(\.name).filter { !names.contains($0) }
+            let used = r.ingredients.count - missing.count
+            return used > 0 ? (r, missing, used) : nil
+        }
+        .sorted { ($0.missing.count, -$0.used, -$0.recipe.protein) < ($1.missing.count, -$1.used, -$1.recipe.protein) }
+        .map { ($0.recipe, $0.missing) }
+    }
+
     /// Adds up every ingredient, merges the same ones and leaves out what is in the pantry.
     func shoppingList(for days: [PlanDay]) -> [ShoppingItem] {
         shoppingList(for: days.flatMap(\.meals).filter { $0.own == nil }.map { ChosenRecipe(id: $0.recipeID, servings: $0.servings) })
     }
 
-    func shoppingList(for recipes: [ChosenRecipe]) -> [ShoppingItem] {
+    func shoppingList(for recipes: [ChosenRecipe], extras: [String: Int] = [:]) -> [ShoppingItem] {
         var merged: [String: ShoppingItem] = [:]
         for chosen in recipes {
             guard let r = SampleData.recipe(chosen.id) else { continue }
@@ -867,11 +955,22 @@ final class AppStore: ObservableObject {
             item.cost = item.qty * unitCost
             merged[id] = item.qty > 0.01 ? item : nil
         }
+        // Foods someone adds on purpose are for buying, even when there is some at home.
+        for (name, packs) in extras {
+            guard let food = Foods.named(name) else { continue }
+            let id = food.name + "|" + food.unit, qty = food.pack * Double(packs)
+            var item = merged[id] ?? ShoppingItem(name: food.name, qty: 0, unit: food.unit, aisle: food.aisle, cost: 0)
+            item.qty += qty
+            item.cost += qty * food.unitPrice
+            item.own = true
+            merged[id] = item
+        }
         return merged.values.sorted { $0.name < $1.name }
     }
 
-    /// Made only from the recipes the person chose.
-    var shopping: [ShoppingItem] { shoppingList(for: cart) }
+    /// Made from the recipes the person chose and the foods they added.
+    var shopping: [ShoppingItem] { shoppingList(for: cart, extras: extras) }
+    var listIsEmpty: Bool { cart.isEmpty && extras.isEmpty }
     /// What this week would cost if they cooked every suggestion.
     var planCost: Double { weeklyCost(of: currentWeek) }
     /// Estimated cost of the food eaten on one day.

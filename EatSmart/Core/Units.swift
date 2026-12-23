@@ -17,6 +17,8 @@ enum Units: String, Choice {
     func fromKg(_ kg: Double) -> Double { ((self == .us ? kg / Self.kgPerPound : kg) * 10).rounded() / 10 }
     func toKg(_ value: Double) -> Double { self == .us ? value * Self.kgPerPound : value }
     func weight(_ kg: Double) -> String { "\(fromKg(kg).clean) \(weightUnit)" }
+    /// A weekly change, such as "1 lb" or "0.4 kg".
+    func pace(_ kg: Double) -> String { "\(max(fromKg(kg), 0.1).clean) \(weightUnit)" }
     /// The nearest whole number in this unit, for suggested weights.
     func whole(_ kg: Double) -> Double { toKg(fromKg(kg).rounded()) }
 

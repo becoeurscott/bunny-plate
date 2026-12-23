@@ -4,6 +4,9 @@ struct ShoppingView: View {
     @EnvironmentObject private var store: AppStore
     @State private var showPantry = false
     @State private var choosing = false
+    @State private var foods = false
+    @State private var receipt = false
+    @State private var cooking = false
 
     var body: some View {
         NavigationStack {
@@ -17,7 +20,17 @@ struct ShoppingView: View {
                 }
                 .listSectionSpacing(0)
 
-                if store.cart.isEmpty {
+                Section {
+                    HStack(spacing: 10) {
+                        ShopButton(emoji: "🛒", title: "Foods to buy", color: .peach) { foods = true }
+                        ShopButton(emoji: "🍳", title: "Cook with what I have", color: .butter) { cooking = true }
+                        ShopButton(emoji: "🧾", title: "Scan a receipt", color: .sky) { receipt = true }
+                    }
+                    .listRowBackground(Color.clear)
+                    .listRowInsets(EdgeInsets())
+                }
+
+                if store.listIsEmpty {
                     Section {
                         VStack(spacing: 12) {
                             Text("What do you want to cook?").font(.system(.title2, design: .rounded, weight: .heavy)).multilineTextAlignment(.center)
@@ -37,7 +50,7 @@ struct ShoppingView: View {
                         ForEach(store.cart) { CookingRow(chosen: $0) }
                         Button { choosing = true } label: { Label("Choose recipes", systemImage: "plus.circle.fill").font(.headline) }
                     } header: {
-                        header("🍳", "You're cooking", "\(store.cart.count) recipe\(store.cart.count == 1 ? "" : "s")")
+                        if !store.cart.isEmpty { header("🍳", "You're cooking", "\(store.cart.count) recipe\(store.cart.count == 1 ? "" : "s")") }
                     }
                     Section { BudgetSummary(items: items) }
                     if items.isEmpty {
@@ -74,6 +87,13 @@ struct ShoppingView: View {
             }
             .sheet(isPresented: $showPantry) { PantrySheet() }
             .sheet(isPresented: $choosing) { ChooseRecipesSheet() }
+            .sheet(isPresented: $foods) { FoodsView() }
+            .sheet(isPresented: $receipt) { ReceiptView() }
+            .sheet(isPresented: $cooking) {
+                NavigationStack {
+                    FoodRecipesView().toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { cooking = false } } }
+                }
+            }
         }
     }
 
@@ -87,6 +107,27 @@ struct ShoppingView: View {
         .font(.system(.headline, design: .rounded, weight: .bold))
         .foregroundStyle(Color.ink)
         .textCase(nil)
+    }
+}
+
+private struct ShopButton: View {
+    let emoji: String
+    let title: String
+    let color: Color
+    let action: () -> Void
+    var body: some View {
+        Button(action: action) {
+            VStack(spacing: 6) {
+                Text(emoji).font(.title).accessibilityHidden(true)
+                Text(title).font(.system(.footnote, design: .rounded, weight: .bold)).multilineTextAlignment(.center)
+            }
+            .foregroundStyle(Color.ink)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+            .padding(.vertical, 12).padding(.horizontal, 6)
+            .background(color, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
     }
 }
 
@@ -136,7 +177,7 @@ struct ShoppingRow: View {
                     .foregroundStyle(on ? Color.brand : Color.ink.opacity(0.4))
                 VStack(alignment: .leading, spacing: 2) {
                     Text(item.name).strikethrough(on).foregroundStyle(Color.ink.opacity(on ? 0.6 : 1))
-                    Text(amount + " · for " + item.recipes.joined(separator: ", ")).font(.caption).multilineTextAlignment(.leading).foregroundStyle(Color.ink.opacity(0.7))
+                    Text(amount + (item.recipes.isEmpty ? " · added by you" : " · for " + item.recipes.joined(separator: ", ") + (item.own ? ", and extra" : ""))).font(.caption).multilineTextAlignment(.leading).foregroundStyle(Color.ink.opacity(0.7))
                 }
                 Spacer()
                 Text("≈ \(item.cost.money)").font(.subheadline).foregroundStyle(Color.ink.opacity(0.7)).monospacedDigit()
@@ -149,6 +190,9 @@ struct ShoppingRow: View {
                 store.pantry.append(PantryItem(name: item.name, qty: item.qty, unit: item.unit))
             }
             .tint(.brand)
+            if item.own, let food = Foods.named(item.name) {
+                Button(item.recipes.isEmpty ? "Remove" : "Remove extra", role: .destructive) { store.setPacks(food, 0) }
+            }
         }
         .accessibilityLabel("\(item.name), \(amount), about \(item.cost.money)")
         .accessibilityAddTraits(on ? .isSelected : [])

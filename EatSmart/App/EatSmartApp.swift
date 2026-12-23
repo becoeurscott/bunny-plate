@@ -3,9 +3,13 @@ import SwiftUI
 @main
 struct EatSmartApp: App {
     @StateObject private var store: AppStore
+    @StateObject private var subscription = Subscription()
+    @StateObject private var cloud = Self.makeCloud()
     @Environment(\.scenePhase) private var scenePhase
+    private let recipes = RecipeServer()
 
     init() {
+        SampleData.use(recipes.catalog)
         let store = Self.makeStore()
         store.checkIn()
         _store = StateObject(wrappedValue: store)
@@ -44,16 +48,37 @@ struct EatSmartApp: App {
         return AppStore()
     }
 
+    private static func makeCloud() -> CloudBackup {
+        #if DEBUG
+        // Test storage never touches the real iCloud. Two suites with the same EATSMART_CLOUD act as two phones.
+        let env = ProcessInfo.processInfo.environment
+        if let suite = env["EATSMART_SUITE"], let settings = UserDefaults(suiteName: suite), let shelf = UserDefaults(suiteName: env["EATSMART_CLOUD"] ?? suite + ".cloud") {
+            return CloudBackup(shelf: DefaultsShelf(shelf), settings: settings)
+        }
+        #endif
+        return CloudBackup()
+    }
+
+    private func updateRecipes() async {
+        #if DEBUG
+        if ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil { return } // tests use their own recipes
+        #endif
+        if let catalog = await recipes.refresh() { store.useRecipes(catalog) }
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
-                .modifier(SplashOverlay(persona: store.onboarded ? store.profile.persona : nil))
+                .modifier(SplashOverlay(drawing: store.onboarded ? store.profile.persona.splashDrawing : SproutMoves.Scene.couch.still))
                 .environmentObject(store)
+                .environmentObject(subscription)
+                .environmentObject(cloud)
                 .tint(.brand)
                 .onChange(of: scenePhase) {
-                    if scenePhase == .active { store.openNewDays(); store.checkIn() }
-                    if scenePhase == .background { store.checkOut() }
+                    if scenePhase == .active { cloud.look(); store.openNewDays(); store.checkIn(); Task { await subscription.refresh() }; Task { await updateRecipes() } }
+                    if scenePhase == .background { store.checkOut(); cloud.backUp(store) }
                 }
+                .onReceive(NotificationCenter.default.publisher(for: NSUbiquitousKeyValueStore.didChangeExternallyNotification).receive(on: RunLoop.main)) { cloud.changed($0) }
                 .onReceive(NotificationCenter.default.publisher(for: UIApplication.significantTimeChangeNotification)) { _ in store.openNewDays() }
                 .onChange(of: store.upcomingReminders, initial: true) { ReminderCenter.update(store.upcomingReminders) }
                 .preferredColorScheme(.light) // the palette is designed for light only
@@ -63,25 +88,36 @@ struct EatSmartApp: App {
 
 struct RootView: View {
     @EnvironmentObject private var store: AppStore
+    @EnvironmentObject private var subscription: Subscription
     @State private var noticeSeen = false
+
+    private var open: Bool { subscription.access == .open }
 
     var body: some View {
         Group {
-            if store.onboarded {
-                MainTabView()
-            } else {
+            if !store.onboarded {
                 WelcomeView()
+            } else {
+                // Hard paywall: nothing past this point without a trial or a subscription.
+                switch subscription.access {
+                case .open: MainTabView()
+                case .locked: PaywallView()
+                case .checking: Color("SplashBackground").ignoresSafeArea()
+                }
             }
         }
-        .accessibilityHidden(store.hello != nil || store.dayWon != nil)
+        .accessibilityHidden(open && (store.hello != nil || store.dayWon != nil))
         .overlay {
-            if let day = store.dayWon {
+            if !open {
+                EmptyView()
+            } else if let day = store.dayWon {
                 DayWonScreen(day: day).transition(.opacity)
             } else if let buddy = store.hello {
                 BuddyScreen(buddy: buddy).transition(.opacity)
             }
         }
         .animation(.default, value: store.onboarded)
+        .animation(.default, value: subscription.access)
         .animation(.easeInOut(duration: 0.3), value: store.hello)
         .animation(.easeInOut(duration: 0.3), value: store.dayWon)
         .alert("About your data", isPresented: Binding(get: { store.storageProblem != nil && !noticeSeen }, set: { if !$0 { noticeSeen = true } })) {

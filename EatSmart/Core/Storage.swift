@@ -11,7 +11,7 @@ protocol AppStorageBox {
 }
 
 /// One private file on this iPhone. iOS encrypts it while the phone hasn't been unlocked since it started,
-/// and it is part of the owner's own iPhone backup. Nothing is sent anywhere.
+/// and it is part of the owner's own iPhone backup. CloudBackup can add a copy in their iCloud.
 final class FileBox: AppStorageBox {
     static let legacyKey = "eatsmart.state.v1"
 
