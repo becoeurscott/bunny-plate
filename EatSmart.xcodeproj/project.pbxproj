@@ -1,0 +1,491 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01433395B8A34B582B74D172 /* Lessons.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70AB999DD1CEF058C3C79B8 /* Lessons.swift */; };
+		017658D2B6C9CBA93D758F53 /* NutritionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334649450ACDDEFF5FBA92D7 /* NutritionEngine.swift */; };
+		1C9056213704BF77B36F0FE6 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B1179B42F28FF8F3F8BB6F /* Home.swift */; };
+		30B0572A557F72BEA16FBE5F /* EatSmartApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3418334E097AF23C81E776A5 /* EatSmartApp.swift */; };
+		327E00352BA3F2DF0A62EBB1 /* BuddyViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F276D42762AADB46CAE07A93 /* BuddyViews.swift */; };
+		348A12EC9C76BA3BE951D232 /* HomeStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAFC975E6DAF44C08EE40C47 /* HomeStyles.swift */; };
+		370E1FDB4B72ADEE6A7BD123 /* Shopping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D75DFAEE00E39487D778256 /* Shopping.swift */; };
+		3B029508E0D5B6F3F20E3BBF /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD0E2D80B50AA59699B7EB8 /* Reminders.swift */; };
+		3CD616BB0547AF6A47382876 /* Recipes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F6CC486677754BD739BBBC /* Recipes.swift */; };
+		4AA2F8197473D1BB85D029B5 /* Buddy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59CCAC2BA63E4E82D4D575EB /* Buddy.swift */; };
+		4B57F7E5DB23B7B677CAE694 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B71A82AF927AA80F8630A33 /* Profile.swift */; };
+		5050B942A05C430E847F7AAE /* GoalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CC4EBD7EF6C0255CDF94F95 /* GoalCard.swift */; };
+		5FE678C703C96439F3B92AE3 /* Plan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01090432FDEA048E9CBE8D72 /* Plan.swift */; };
+		69A0B02544FCDB7C66104A6F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93088CD67C8E5B4FD1475799 /* Models.swift */; };
+		6CC8155A9E9A0BBF6ACC08B6 /* Program.swift in Sources */ = {isa = PBXBuildFile; fileRef = 824803D3016E6D9FD7939AC0 /* Program.swift */; };
+		7040B0B49991CA1A4B1B340A /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778B2353B1D485F81629DAFF /* SampleData.swift */; };
+		743907901989A1CC5EE4C4CD /* ChooseRecipes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84024837CB011EBE63D3A856 /* ChooseRecipes.swift */; };
+		78BC80C67B658A56340E186E /* Amounts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47FF161BDE2ADFACF10EB632 /* Amounts.swift */; };
+		78C9F7CA0C60194219D0F397 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD84C8AEAC3E32DC2514E3D /* Theme.swift */; };
+		79F4D6C0AE2F3E3428E45B83 /* Welcome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FB8BE48F015D9A033F49A5 /* Welcome.swift */; };
+		8B1DB015A68B7CA785AC2EE4 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7B8130E57200831EA69C3D /* Onboarding.swift */; };
+		8C29FDA5D17E688F96CCF045 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8A46E515BB7A6FE02409CBC /* Assets.xcassets */; };
+		9382E9EC779162B35EE11019 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED14B52EC76607284B90C28B /* AppStore.swift */; };
+		AE88208BA85619AB67385E95 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 37D53D3CA1B27B0368EE0B26 /* PrivacyInfo.xcprivacy */; };
+		B5F2C6B48875C784B90B7CA9 /* DataViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FC911F9AE03B085C58547A /* DataViews.swift */; };
+		B6775C2109F6FFE22FBD9DBD /* Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC94F99C7EF92B33CCE7242 /* Units.swift */; };
+		C1C77F5AA55A83E4EDE99E18 /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61FA235B0316F7191AE79EAD /* Storage.swift */; };
+		CDE2A5DE1D6D6025A15F1FDD /* PersonaViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F87E13E87784D2C922F8BE0 /* PersonaViews.swift */; };
+		D643F9B943915F39EC3CC720 /* Persona.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A5E52E3CE75EEA40D6E6E8 /* Persona.swift */; };
+		EB6D2B19243EF9C75EA769E6 /* ReminderCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514412980899BC8B56220248 /* ReminderCenter.swift */; };
+		ED63F981D621BDAC0D8DD1D0 /* Mascot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73289E9E3A377097CC7FCD53 /* Mascot.swift */; };
+		EFEDC612E50200B5C5BA9825 /* MaskoPlayer in Frameworks */ = {isa = PBXBuildFile; productRef = 26F44587802BAFD0063EEE4D /* MaskoPlayer */; };
+		F8A52DD4708833313E24A58E /* Learn.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC92777BE3D446B27C819C1 /* Learn.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01090432FDEA048E9CBE8D72 /* Plan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plan.swift; sourceTree = "<group>"; };
+		02A5E52E3CE75EEA40D6E6E8 /* Persona.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persona.swift; sourceTree = "<group>"; };
+		28B1179B42F28FF8F3F8BB6F /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
+		2D75DFAEE00E39487D778256 /* Shopping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shopping.swift; sourceTree = "<group>"; };
+		334649450ACDDEFF5FBA92D7 /* NutritionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionEngine.swift; sourceTree = "<group>"; };
+		3418334E097AF23C81E776A5 /* EatSmartApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EatSmartApp.swift; sourceTree = "<group>"; };
+		35F6CC486677754BD739BBBC /* Recipes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipes.swift; sourceTree = "<group>"; };
+		37D53D3CA1B27B0368EE0B26 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3B71A82AF927AA80F8630A33 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		3BD0E2D80B50AA59699B7EB8 /* Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+		47FF161BDE2ADFACF10EB632 /* Amounts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Amounts.swift; sourceTree = "<group>"; };
+		4F87E13E87784D2C922F8BE0 /* PersonaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonaViews.swift; sourceTree = "<group>"; };
+		514412980899BC8B56220248 /* ReminderCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCenter.swift; sourceTree = "<group>"; };
+		56E643617D8D4DF03BE21FA8 /* EatSmart.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EatSmart.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		56FB8BE48F015D9A033F49A5 /* Welcome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Welcome.swift; sourceTree = "<group>"; };
+		59CCAC2BA63E4E82D4D575EB /* Buddy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Buddy.swift; sourceTree = "<group>"; };
+		5D7B8130E57200831EA69C3D /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		61FA235B0316F7191AE79EAD /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		6CD84C8AEAC3E32DC2514E3D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		73289E9E3A377097CC7FCD53 /* Mascot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mascot.swift; sourceTree = "<group>"; };
+		778B2353B1D485F81629DAFF /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		824803D3016E6D9FD7939AC0 /* Program.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Program.swift; sourceTree = "<group>"; };
+		84024837CB011EBE63D3A856 /* ChooseRecipes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseRecipes.swift; sourceTree = "<group>"; };
+		93088CD67C8E5B4FD1475799 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		9CC4EBD7EF6C0255CDF94F95 /* GoalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCard.swift; sourceTree = "<group>"; };
+		B6FC911F9AE03B085C58547A /* DataViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataViews.swift; sourceTree = "<group>"; };
+		B70AB999DD1CEF058C3C79B8 /* Lessons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lessons.swift; sourceTree = "<group>"; };
+		CAFC975E6DAF44C08EE40C47 /* HomeStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeStyles.swift; sourceTree = "<group>"; };
+		D8A46E515BB7A6FE02409CBC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DEC92777BE3D446B27C819C1 /* Learn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Learn.swift; sourceTree = "<group>"; };
+		ECC94F99C7EF92B33CCE7242 /* Units.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Units.swift; sourceTree = "<group>"; };
+		ED14B52EC76607284B90C28B /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		F276D42762AADB46CAE07A93 /* BuddyViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuddyViews.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F098A1637827FE77F3C603A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EFEDC612E50200B5C5BA9825 /* MaskoPlayer in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CF6F47B6FC75A043885CF26 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				56E643617D8D4DF03BE21FA8 /* EatSmart.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		20C796B3DDF8B39108769119 = {
+			isa = PBXGroup;
+			children = (
+				8A17F7DB162CB113E19A3D43 /* EatSmart */,
+				1CF6F47B6FC75A043885CF26 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		55CA79694298FB5213E55492 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				47FF161BDE2ADFACF10EB632 /* Amounts.swift */,
+				ED14B52EC76607284B90C28B /* AppStore.swift */,
+				59CCAC2BA63E4E82D4D575EB /* Buddy.swift */,
+				B70AB999DD1CEF058C3C79B8 /* Lessons.swift */,
+				93088CD67C8E5B4FD1475799 /* Models.swift */,
+				334649450ACDDEFF5FBA92D7 /* NutritionEngine.swift */,
+				02A5E52E3CE75EEA40D6E6E8 /* Persona.swift */,
+				824803D3016E6D9FD7939AC0 /* Program.swift */,
+				3BD0E2D80B50AA59699B7EB8 /* Reminders.swift */,
+				778B2353B1D485F81629DAFF /* SampleData.swift */,
+				61FA235B0316F7191AE79EAD /* Storage.swift */,
+				ECC94F99C7EF92B33CCE7242 /* Units.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		8A17F7DB162CB113E19A3D43 /* EatSmart */ = {
+			isa = PBXGroup;
+			children = (
+				D8A46E515BB7A6FE02409CBC /* Assets.xcassets */,
+				37D53D3CA1B27B0368EE0B26 /* PrivacyInfo.xcprivacy */,
+				B1AA2C832E7B642547513400 /* App */,
+				55CA79694298FB5213E55492 /* Core */,
+				D44B40C7BB675A86F5E1F4B1 /* Features */,
+			);
+			path = EatSmart;
+			sourceTree = "<group>";
+		};
+		B1AA2C832E7B642547513400 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3418334E097AF23C81E776A5 /* EatSmartApp.swift */,
+				73289E9E3A377097CC7FCD53 /* Mascot.swift */,
+				514412980899BC8B56220248 /* ReminderCenter.swift */,
+				6CD84C8AEAC3E32DC2514E3D /* Theme.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D44B40C7BB675A86F5E1F4B1 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				F276D42762AADB46CAE07A93 /* BuddyViews.swift */,
+				84024837CB011EBE63D3A856 /* ChooseRecipes.swift */,
+				B6FC911F9AE03B085C58547A /* DataViews.swift */,
+				9CC4EBD7EF6C0255CDF94F95 /* GoalCard.swift */,
+				28B1179B42F28FF8F3F8BB6F /* Home.swift */,
+				CAFC975E6DAF44C08EE40C47 /* HomeStyles.swift */,
+				DEC92777BE3D446B27C819C1 /* Learn.swift */,
+				5D7B8130E57200831EA69C3D /* Onboarding.swift */,
+				4F87E13E87784D2C922F8BE0 /* PersonaViews.swift */,
+				01090432FDEA048E9CBE8D72 /* Plan.swift */,
+				3B71A82AF927AA80F8630A33 /* Profile.swift */,
+				35F6CC486677754BD739BBBC /* Recipes.swift */,
+				2D75DFAEE00E39487D778256 /* Shopping.swift */,
+				56FB8BE48F015D9A033F49A5 /* Welcome.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9450DE8EA940FAE86E12B16F /* EatSmart */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B9E9A972740C87AEA5B6B3 /* Build configuration list for PBXNativeTarget "EatSmart" */;
+			buildPhases = (
+				B92C7736AF25CBEEF71F149F /* Sources */,
+				2F13C12A74156EAE512EC9B0 /* Resources */,
+				F098A1637827FE77F3C603A3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EatSmart;
+			packageProductDependencies = (
+				26F44587802BAFD0063EEE4D /* MaskoPlayer */,
+			);
+			productName = EatSmart;
+			productReference = 56E643617D8D4DF03BE21FA8 /* EatSmart.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1F93D36B46212C24C67D67A5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 8613AAA6B76E20ED8467D7E4 /* Build configuration list for PBXProject "EatSmart" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 20C796B3DDF8B39108769119;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F908E08072900062F69B5FA5 /* XCRemoteSwiftPackageReference "masko-player" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1CF6F47B6FC75A043885CF26 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9450DE8EA940FAE86E12B16F /* EatSmart */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2F13C12A74156EAE512EC9B0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C29FDA5D17E688F96CCF045 /* Assets.xcassets in Resources */,
+				AE88208BA85619AB67385E95 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B92C7736AF25CBEEF71F149F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78BC80C67B658A56340E186E /* Amounts.swift in Sources */,
+				9382E9EC779162B35EE11019 /* AppStore.swift in Sources */,
+				4AA2F8197473D1BB85D029B5 /* Buddy.swift in Sources */,
+				327E00352BA3F2DF0A62EBB1 /* BuddyViews.swift in Sources */,
+				743907901989A1CC5EE4C4CD /* ChooseRecipes.swift in Sources */,
+				B5F2C6B48875C784B90B7CA9 /* DataViews.swift in Sources */,
+				30B0572A557F72BEA16FBE5F /* EatSmartApp.swift in Sources */,
+				5050B942A05C430E847F7AAE /* GoalCard.swift in Sources */,
+				1C9056213704BF77B36F0FE6 /* Home.swift in Sources */,
+				348A12EC9C76BA3BE951D232 /* HomeStyles.swift in Sources */,
+				F8A52DD4708833313E24A58E /* Learn.swift in Sources */,
+				01433395B8A34B582B74D172 /* Lessons.swift in Sources */,
+				ED63F981D621BDAC0D8DD1D0 /* Mascot.swift in Sources */,
+				69A0B02544FCDB7C66104A6F /* Models.swift in Sources */,
+				017658D2B6C9CBA93D758F53 /* NutritionEngine.swift in Sources */,
+				8B1DB015A68B7CA785AC2EE4 /* Onboarding.swift in Sources */,
+				D643F9B943915F39EC3CC720 /* Persona.swift in Sources */,
+				CDE2A5DE1D6D6025A15F1FDD /* PersonaViews.swift in Sources */,
+				5FE678C703C96439F3B92AE3 /* Plan.swift in Sources */,
+				4B57F7E5DB23B7B677CAE694 /* Profile.swift in Sources */,
+				6CC8155A9E9A0BBF6ACC08B6 /* Program.swift in Sources */,
+				3CD616BB0547AF6A47382876 /* Recipes.swift in Sources */,
+				EB6D2B19243EF9C75EA769E6 /* ReminderCenter.swift in Sources */,
+				3B029508E0D5B6F3F20E3BBF /* Reminders.swift in Sources */,
+				7040B0B49991CA1A4B1B340A /* SampleData.swift in Sources */,
+				370E1FDB4B72ADEE6A7BD123 /* Shopping.swift in Sources */,
+				C1C77F5AA55A83E4EDE99E18 /* Storage.swift in Sources */,
+				78C9F7CA0C60194219D0F397 /* Theme.swift in Sources */,
+				B6775C2109F6FFE22FBD9DBD /* Units.swift in Sources */,
+				79F4D6C0AE2F3E3428E45B83 /* Welcome.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		45F3DCE33674764B17CD10BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6B92B197515DA17E4336BA49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C0C690E775BD3373AD248D8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bunny Plate";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bunnyplate.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D0D2778F5E33DAD5651F175C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bunny Plate";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bunnyplate.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8613AAA6B76E20ED8467D7E4 /* Build configuration list for PBXProject "EatSmart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B92B197515DA17E4336BA49 /* Debug */,
+				45F3DCE33674764B17CD10BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A1B9E9A972740C87AEA5B6B3 /* Build configuration list for PBXNativeTarget "EatSmart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0C690E775BD3373AD248D8F /* Debug */,
+				D0D2778F5E33DAD5651F175C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F908E08072900062F69B5FA5 /* XCRemoteSwiftPackageReference "masko-player" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/masko-ai/masko-player";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.1.25;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		26F44587802BAFD0063EEE4D /* MaskoPlayer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F908E08072900062F69B5FA5 /* XCRemoteSwiftPackageReference "masko-player" */;
+			productName = MaskoPlayer;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1F93D36B46212C24C67D67A5 /* Project object */;
+}

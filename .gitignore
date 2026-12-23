@@ -1,0 +1,6 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+# Stray copies of the project
+EatSmart [0-9]*.xcodeproj/

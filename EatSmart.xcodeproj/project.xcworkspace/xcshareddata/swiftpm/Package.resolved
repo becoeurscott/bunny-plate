@@ -1,0 +1,15 @@
+{
+  "originHash" : "bb6f7b617b3600b0ab052fd08c260c5b7179a8fc13acf9fccc084b10fdeaeab8",
+  "pins" : [
+    {
+      "identity" : "masko-player",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/masko-ai/masko-player",
+      "state" : {
+        "revision" : "fa3cc65091aa77791cbb054acb69c975f765d8fe",
+        "version" : "0.1.25"
+      }
+    }
+  ],
+  "version" : 3
+}
