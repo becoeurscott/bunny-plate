@@ -370,7 +370,7 @@ struct CookingModeView: View {
             Spacer(minLength: 0)
 
             if finished {
-                Button("Finish") { dismiss() }.buttonStyle(.primary)
+                Button("Finish") { store.finishedCooking(); dismiss() }.buttonStyle(.primary)
             } else {
                 HStack(spacing: 10) {
                     Button("Previous") { index -= 1 }.buttonStyle(.secondary).disabled(index == 0).opacity(index == 0 ? 0.4 : 1)

@@ -1,3 +1,4 @@
+import StoreKit
 import SwiftUI
 
 @main
@@ -131,6 +132,8 @@ struct RootView: View {
 
 struct MainTabView: View {
     @EnvironmentObject private var store: AppStore
+    @Environment(\.requestReview) private var requestReview
+    @State private var rating = RatingRequest()
 
     var body: some View {
         TabView(selection: $store.tab) {
@@ -139,6 +142,15 @@ struct MainTabView: View {
             PlanView().tabItem { Label("My Plan", systemImage: "calendar") }.tag(AppTab.plan)
             ShoppingView().tabItem { Label("Shopping", systemImage: "cart.fill") }.tag(AppTab.shopping)
             ProfileView().tabItem { Label("Profile", systemImage: "person.fill") }.tag(AppTab.profile)
+        }
+        .onChange(of: store.goodMoments) {
+            guard rating.goodMoment(planDay: store.todayIndex) else { return }
+            Task {
+                try? await Task.sleep(for: .seconds(1.2)) // let the celebration close first
+                guard UIApplication.shared.applicationState == .active, store.hello == nil, store.dayWon == nil else { return }
+                rating.asked()
+                requestReview()
+            }
         }
     }
 }

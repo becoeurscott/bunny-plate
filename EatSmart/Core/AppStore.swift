@@ -79,6 +79,8 @@ final class AppStore: ObservableObject {
     /// The hello on screen, and the finished day being celebrated.
     @Published private(set) var hello: Buddy?
     @Published private(set) var dayWon: Int?
+    /// Bumps when a finished day or a cooked recipe has just been closed: a fair time to ask for a rating. Not saved.
+    @Published private(set) var goodMoments = 0
 
     /// The selected tab, so any screen can send people to another one. Not saved.
     @Published var tab: AppTab = .home
@@ -804,7 +806,14 @@ final class AppStore: ObservableObject {
     func playWithSprout() { hello = buddy }
     func helpedSprout() { missedDays = 0 }
     func closeBuddy() { hello = nil }
-    func closeDayWon() { dayWon = nil }
+    func closeDayWon() {
+        guard dayWon != nil else { return }
+        dayWon = nil
+        goodMoments += 1
+    }
+
+    /// Call when the person closes the "Nicely done!" screen.
+    func finishedCooking() { goodMoments += 1 }
 
     /// Once a day, when the last meal of today is ticked.
     private func celebrateIfDayDone() {
