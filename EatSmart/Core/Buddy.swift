@@ -116,11 +116,20 @@ struct Buddy: Equatable {
 
     var onCouch: Bool { persona == .solo }
 
+    /// Chosen by the kind of person. After days away he asks for help with his shape instead, so the goal decides.
     var firstMove: BuddyMove {
-        switch (persona, goal) {
-        case (.solo, _), (.foodie, _): .feed
-        case (.athlete, _), (_, .muscle), (_, .performance): .lift
-        case (_, .fatLoss), (_, .recomp): .run
+        if persona == .solo { return .feed }
+        if let persona, missed == 0 || steadyShape {
+            switch persona {
+            case .solo, .foodie: return .feed
+            case .busy: return .run
+            case .saver: return .pushup
+            case .athlete: return .lift
+            }
+        }
+        switch goal {
+        case .muscle, .performance: return .lift
+        case .fatLoss, .recomp: return .run
         }
     }
 

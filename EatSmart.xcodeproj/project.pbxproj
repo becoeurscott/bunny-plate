@@ -30,6 +30,7 @@
 		8B1DB015A68B7CA785AC2EE4 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7B8130E57200831EA69C3D /* Onboarding.swift */; };
 		8C29FDA5D17E688F96CCF045 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8A46E515BB7A6FE02409CBC /* Assets.xcassets */; };
 		9382E9EC779162B35EE11019 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED14B52EC76607284B90C28B /* AppStore.swift */; };
+		9B8C42FB1D0578668E221197 /* Splash.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26FF4289B1C299AB4E77DBA6 /* Splash.swift */; };
 		AE88208BA85619AB67385E95 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 37D53D3CA1B27B0368EE0B26 /* PrivacyInfo.xcprivacy */; };
 		B5F2C6B48875C784B90B7CA9 /* DataViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FC911F9AE03B085C58547A /* DataViews.swift */; };
 		B6775C2109F6FFE22FBD9DBD /* Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC94F99C7EF92B33CCE7242 /* Units.swift */; };
@@ -45,6 +46,7 @@
 /* Begin PBXFileReference section */
 		01090432FDEA048E9CBE8D72 /* Plan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plan.swift; sourceTree = "<group>"; };
 		02A5E52E3CE75EEA40D6E6E8 /* Persona.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persona.swift; sourceTree = "<group>"; };
+		26FF4289B1C299AB4E77DBA6 /* Splash.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Splash.swift; sourceTree = "<group>"; };
 		28B1179B42F28FF8F3F8BB6F /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
 		2D75DFAEE00E39487D778256 /* Shopping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shopping.swift; sourceTree = "<group>"; };
 		334649450ACDDEFF5FBA92D7 /* NutritionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionEngine.swift; sourceTree = "<group>"; };
@@ -143,6 +145,7 @@
 				3418334E097AF23C81E776A5 /* EatSmartApp.swift */,
 				73289E9E3A377097CC7FCD53 /* Mascot.swift */,
 				514412980899BC8B56220248 /* ReminderCenter.swift */,
+				26FF4289B1C299AB4E77DBA6 /* Splash.swift */,
 				6CD84C8AEAC3E32DC2514E3D /* Theme.swift */,
 			);
 			path = App;
@@ -268,6 +271,7 @@
 				3B029508E0D5B6F3F20E3BBF /* Reminders.swift in Sources */,
 				7040B0B49991CA1A4B1B340A /* SampleData.swift in Sources */,
 				370E1FDB4B72ADEE6A7BD123 /* Shopping.swift in Sources */,
+				9B8C42FB1D0578668E221197 /* Splash.swift in Sources */,
 				C1C77F5AA55A83E4EDE99E18 /* Storage.swift in Sources */,
 				78C9F7CA0C60194219D0F397 /* Theme.swift in Sources */,
 				B6775C2109F6FFE22FBD9DBD /* Units.swift in Sources */,
@@ -405,9 +409,9 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Bunny Plate";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -429,9 +433,9 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Bunny Plate";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

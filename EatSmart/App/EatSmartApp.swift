@@ -47,6 +47,7 @@ struct EatSmartApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                .modifier(SplashOverlay(persona: store.onboarded ? store.profile.persona : nil))
                 .environmentObject(store)
                 .tint(.brand)
                 .onChange(of: scenePhase) {

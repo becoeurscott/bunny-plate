@@ -148,8 +148,10 @@ final class SproutMoves: ObservableObject {
     private static let appKey = "masko_app_9da7fdc630c0b4cdeed95d262bc2470543e9f7261d2c7055921d87c41ef05359"
 
     let player: MaskoPlayer
-    @Published private var playing = false
-    @Published private var current = Scene.push
+    private var playing = false
+    private var current = Scene.push
+    /// The scene whose clip is really on screen. It follows `current` once the clip has loaded.
+    @Published private var onScreen: Scene?
     private var wanted = Scene.push
     /// How many times he has really pushed himself all the way up.
     @Published var pushUps = 0
@@ -162,7 +164,7 @@ final class SproutMoves: ObservableObject {
         player.onEvent = { [weak self] event in self?.follow(event) }
     }
 
-    func ready(_ scene: Scene) -> Bool { playing && current == scene }
+    func ready(_ scene: Scene) -> Bool { onScreen == scene }
     func show(_ scene: Scene) { wanted = scene; go() }
     /// From 0, easy, to 1, as fast as he can.
     func speed(_ effort: Double) { player.set("tempo", 0.7 + 1.6 * effort) }
@@ -173,7 +175,9 @@ final class SproutMoves: ObservableObject {
     }
     private func follow(_ event: MaskoPlayer.Event) {
         switch event {
-        case .clip(_, let kind, _) where kind != .still:
+        case .clip(let clip, let kind, _) where kind != .still:
+            // Clips are named after their scene: push-up, run-loop, couch-loop.
+            onScreen = Scene(rawValue: String(clip.prefix { $0 != "-" }))
             if !playing { playing = true; go() }
         case .pose(let pose):
             if pose == "pushhigh" { pushUps += 1 }

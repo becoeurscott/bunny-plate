@@ -120,7 +120,7 @@ struct BuddyScreen: View {
         if done {
             Button("Let's go") { store.closeBuddy() }.buttonStyle(.primary)
         } else {
-            VStack(spacing: 12) {
+            VStack(spacing: 14) {
                 Text(taps == 0 ? move.hint : move.count(effort.reps))
                     .font(.system(.title3, design: .rounded, weight: .heavy)).monospacedDigit()
                 if move.needsSpeed {
@@ -135,22 +135,6 @@ struct BuddyScreen: View {
                     }
                 }
                 .accessibilityHidden(true)
-                HStack(spacing: 8) {
-                    ForEach(BuddyMove.allCases) { m in
-                        Button { withAnimation(.snappy) { move = m; effort.drop() } } label: {
-                            VStack(spacing: 2) {
-                                Text(m.emoji).font(.title3)
-                                Text(m.label).font(.system(.subheadline, design: .rounded, weight: .bold)).lineLimit(1).minimumScaleFactor(0.7)
-                            }
-                                .foregroundStyle(move == m ? .white : Color.ink)
-                                .frame(maxWidth: .infinity, minHeight: 60)
-                                .background(move == m ? Color.ink : .white.opacity(0.8), in: RoundedRectangle(cornerRadius: 20, style: .continuous))
-                                .contentShape(Rectangle())
-                        }
-                        .buttonStyle(.plain)
-                        .accessibilityAddTraits(move == m ? .isSelected : [])
-                    }
-                }
             }
             .foregroundStyle(Color.ink)
             .accessibilityAction(named: "Help Sprout") { let before = effort.reps; for _ in 0..<4 where effort.reps == before { help() } }

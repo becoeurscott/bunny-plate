@@ -12,6 +12,15 @@ targets:
     type: application
     platform: iOS
     sources: [EatSmart]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen:
+          UIColorName: SplashBackground
+          UIImageName: SplashName
+          UIImageRespectsSafeAreaInsets: false
     dependencies:
       - package: MaskoPlayer
         product: MaskoPlayer
@@ -23,7 +32,6 @@ targets:
         CURRENT_PROJECT_VERSION: "1"
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1"
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_CFBundleDisplayName: Bunny Plate
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
