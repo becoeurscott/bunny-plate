@@ -60,11 +60,11 @@ enum Persona: String, Choice {
 
     var steps: [SetupStep] {
         switch self {
-        case .solo: [.persona, .about, .rhythm, .kitchen, .diet, .goal, .body, .target, .activity, .budget, .review, .results]
-        case .busy: [.persona, .about, .rhythm, .goal, .body, .target, .activity, .diet, .kitchen, .budget, .review, .results]
-        case .saver: [.persona, .about, .budget, .rhythm, .diet, .kitchen, .goal, .body, .target, .activity, .review, .results]
-        case .athlete: [.persona, .about, .goal, .body, .target, .activity, .diet, .kitchen, .budget, .review, .results]
-        case .foodie: [.persona, .about, .diet, .kitchen, .goal, .body, .target, .activity, .budget, .review, .results]
+        case .solo: [.persona, .about, .rhythm, .kitchen, .diet, .goal, .body, .target, .activity, .future, .budget, .review, .results, .projection, .testimonials]
+        case .busy: [.persona, .about, .rhythm, .goal, .body, .target, .activity, .future, .diet, .kitchen, .budget, .review, .results, .projection, .testimonials]
+        case .saver: [.persona, .about, .budget, .rhythm, .diet, .kitchen, .goal, .body, .target, .activity, .future, .review, .results, .projection, .testimonials]
+        case .athlete: [.persona, .about, .goal, .body, .target, .activity, .future, .diet, .kitchen, .budget, .review, .results, .projection, .testimonials]
+        case .foodie: [.persona, .about, .diet, .kitchen, .goal, .body, .target, .activity, .future, .budget, .review, .results, .projection, .testimonials]
         }
     }
 
@@ -92,14 +92,27 @@ enum Persona: String, Choice {
         case (.target, _): goal == .muscle ? "Slow gains are the ones that stay." : "No rush. Gentle works better."
         case (.activity, .athlete): "Training days change how much fuel you need."
         case (.activity, _): "Be honest, nobody's judging."
+        case (.future, _): "Take a peek ahead. This could be you!"
         case (.review, _): "Did I get you right?"
-        case (.results, _): "Here we go!"
+        case (.results, _), (.projection, _), (.testimonials, _): "Here we go!"
         }
     }
 }
 
 enum SetupStep: String, CaseIterable {
-    case persona, about, rhythm, kitchen, diet, goal, body, target, activity, budget, review, results
+    case persona, about, rhythm, kitchen, diet, goal, body, target, activity, future, budget, review, results, projection, testimonials
+
+    /// The steps that make sense for this person.
+    static func all(for p: Profile, community: Community) -> [SetupStep] {
+        (p.persona ?? .solo).steps.filter {
+            switch $0 {
+            case .target: p.goal != .recomp // no goal weight to ask about
+            case .future: NutritionEngine.projection(for: p) != nil
+            case .testimonials: !community.isEmpty
+            default: true
+            }
+        }
+    }
 }
 
 enum CookStyle: String, Choice {

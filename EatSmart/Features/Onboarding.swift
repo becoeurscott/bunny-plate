@@ -87,14 +87,14 @@ struct NumberRow: View {
 /// The first question is who you are. Everything after it, the order, words, colours and extras, follows from the answer.
 struct OnboardingView: View {
     @EnvironmentObject private var store: AppStore
+    @EnvironmentObject private var server: CommunityServer
     @Environment(\.dismiss) private var dismiss
     @State private var calculating = false
 
     private var persona: Persona? { store.profile.persona }
-    private var steps: [SetupStep] {
-        // Recomposition has no goal weight to ask about.
-        (persona ?? .solo).steps.filter { $0 != .target || store.profile.goal != .recomp }
-    }
+    private var steps: [SetupStep] { SetupStep.all(for: store.profile, community: server.community) }
+    /// The pages after the plan is made have their own headings.
+    private var asking: Bool { ![.results, .projection, .testimonials].contains(step) }
     private var index: Int { persona == nil ? 0 : min(store.onboardingStep, steps.count - 1) }
     private var step: SetupStep { steps[index] }
 
@@ -131,11 +131,11 @@ struct OnboardingView: View {
 
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
-                    if step != .results {
+                    if asking {
                         SproutBubble(text: (persona ?? .solo).line(step, goal: store.profile.goal), picture: persona?.picture ?? "Sprout")
                     }
                     content
-                    if step != .results, step != .persona, let persona { LiveStrip(persona: persona, step: step) }
+                    if asking, step != .persona, let persona { LiveStrip(persona: persona, step: step) }
                 }
                 .padding(20)
             }
@@ -154,7 +154,7 @@ struct OnboardingView: View {
         .overlay {
             if calculating {
                 CalculationView {
-                    if store.generatePlan() { store.onboardingStep = steps.count - 1 }
+                    if store.generatePlan() { store.onboardingStep = steps.firstIndex(of: .results) ?? steps.count - 1 }
                     calculating = false
                 }
                 .transition(.opacity)
@@ -166,8 +166,8 @@ struct OnboardingView: View {
     private var buttonTitle: String {
         switch step {
         case .review: "Work out my plan"
-        case .results: "Start day 1"
-        default: "Continue"
+        case .results: "See where it takes you"
+        default: index == steps.count - 1 ? "Start day 1" : "Continue"
         }
     }
 
@@ -175,7 +175,7 @@ struct OnboardingView: View {
         switch step {
         case .review:
             calculating = true
-        case .results:
+        case _ where index == steps.count - 1:
             store.onboarded = true
             store.tab = .plan
             dismiss()
@@ -285,6 +285,11 @@ struct OnboardingView: View {
             NumberRow(label: persona == .athlete ? "Training days per week" : "Days a week you exercise", unit: "days", value: Binding(get: { Double(store.profile.trainingDays) }, set: { store.profile.trainingDays = Int($0) }), range: 0...7)
             label("The rest of your day")
             SingleChoice(selection: $store.profile.activity)
+        case .future:
+            title("Picture this")
+            if let ahead = NutritionEngine.projection(for: store.profile) {
+                ProjectionCard(projection: ahead, unit: unit, from: store.date(ofDay: store.todayIndex), firstLook: true)
+            }
         case .budget:
             title("Your weekly food budget")
             NumberRow(label: "Per week", unit: "USD", value: $store.profile.weeklyBudget, range: 25...300, step: 5)
@@ -298,6 +303,10 @@ struct OnboardingView: View {
             }
         case .results:
             ResultsContent()
+        case .projection:
+            FinalProjectionContent()
+        case .testimonials:
+            TestimonialsContent(community: server.community)
         }
     }
 

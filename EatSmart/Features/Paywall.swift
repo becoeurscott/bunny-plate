@@ -189,7 +189,7 @@ struct PrivacyView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    Text("What you enter, such as your weight, meals and budget, stays on this iPhone and in your own iPhone backups. There is no account.")
+                    Text("What you enter, such as your weight, meals and budget, stays on this iPhone and in your own iPhone backups. If you look for stores, your zip code goes to Apple Maps. There is no account.")
                     Text("If you turn on iCloud backup in Profile, a copy also goes to your own iCloud. Apple stores it and we can't see it.")
                     Text("If you scan a shop receipt, your iPhone reads it. The photo isn't saved by the app or sent to us.")
                     Text("Apple handles your subscription. We never see your card or your Apple Account details.")

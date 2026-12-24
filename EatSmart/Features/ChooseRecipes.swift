@@ -88,25 +88,3 @@ struct CookingRow: View {
         }
     }
 }
-
-/// On a recipe page: put its ingredients on the list, or take them off.
-struct ListButton: View {
-    @EnvironmentObject private var store: AppStore
-    let recipe: Recipe
-    let servings: Double
-
-    var body: some View {
-        let on = store.isChosen(recipe)
-        Button { withAnimation(.snappy) { store.choose(recipe, servings: on ? 0 : servings) } } label: {
-            Label(on ? "On your list for \(store.amountText(recipe, servings: store.chosenServings(recipe))). Remove" : "Add ingredients to my list",
-                  systemImage: on ? "checkmark" : "cart.badge.plus")
-                .font(.system(.headline, design: .rounded))
-                .foregroundStyle(Color.ink)
-                .frame(maxWidth: .infinity, minHeight: 50)
-                .background(on ? Color.mint : .white, in: Capsule())
-                .overlay(Capsule().stroke(Color.ink.opacity(on ? 0 : 0.2)))
-                .contentShape(Capsule())
-        }
-        .buttonStyle(.plain)
-    }
-}

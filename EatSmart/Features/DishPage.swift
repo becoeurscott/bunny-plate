@@ -1,10 +1,19 @@
 import SwiftUI
 
-/// The new recipe page, tried on one dish first. Big type at the back, the dish in the middle, buttons on top.
-/// A dish needs a cut-out photo named "dish-<recipe id>" and a line here with its title in two short lines.
+/// How a recipe's name is broken into the few big lines at the top of its page.
 enum DishLook {
     private static let titles: [String: [String]] = ["chicken-rice": ["Chicken", "& Rice"]]
-    static func title(_ recipe: Recipe) -> [String]? { titles[recipe.id] }
+
+    /// Two lines, as even as possible, so the numbers below stay in view. Works for recipes that come from the server too.
+    static func title(_ recipe: Recipe) -> [String] { titles[recipe.id] ?? lines(recipe.title) }
+
+    static func lines(_ title: String) -> [String] {
+        let words = title.split(separator: " ").map(String.init)
+        guard words.count > 1 else { return words }
+        let ways = (1..<words.count).map { [words[..<$0].joined(separator: " "), words[$0...].joined(separator: " ")] }
+        // A line never ends on "&", so "Chicken & Rice" breaks before it.
+        return ways.filter { !$0[0].hasSuffix("&") }.min { max($0[0].count, $0[1].count) < max($1[0].count, $1[1].count) } ?? [title]
+    }
 }
 
 private extension Color {
@@ -13,11 +22,12 @@ private extension Color {
     static let dishGreen = Color(hex: 0x9BDCB2)
 }
 
+/// The recipe page. Big type at the back, the dish in the middle, buttons on top.
+/// A cut-out photo named "dish-<recipe id>" is used when there is one, then the normal photo on a round plate, then the emoji.
 struct DishPage: View {
     @EnvironmentObject private var store: AppStore
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let recipe: Recipe
-    let title: [String]
     @Binding var servings: Double
     @State private var have: Set<String> = []
     @State private var cooking = false
@@ -80,14 +90,8 @@ struct DishPage: View {
     private var hero: some View {
         VStack(spacing: 0) {
             // Back: the name, wiped in from below. It scrolls slower than the dish, so the dish slides over it.
-            VStack(alignment: .leading, spacing: -36) {
-                ForEach(title, id: \.self) { line in
-                    Text(line)
-                        .font(.system(size: 104, weight: .black, design: .rounded))
-                        .tracking(-4)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.5)
-                }
+            ViewThatFits(in: .horizontal) {
+                ForEach([104, 92, 80, 70, 60, 52, 44, 36], id: \.self) { name($0) }
             }
             .foregroundStyle(Color.brandDark)
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -102,21 +106,49 @@ struct DishPage: View {
             .accessibilityLabel(recipe.title)
             .accessibilityAddTraits(.isHeader)
 
-            // Middle: the dish. The photo is cut on its left side, so that side sits just off the screen.
-            Image("dish-" + recipe.id)
-                .resizable()
-                .scaledToFit()
-                .background(alignment: .bottom) {
-                    Ellipse().fill(Color.brandDark.opacity(0.45)).frame(height: 90).padding(.horizontal, 50).blur(radius: 26).offset(y: 14)
-                }
-                .padding(.leading, -14)
-                .padding(.trailing, 8)
-                .padding(.top, -34)
+            // Middle: the dish.
+            dish
                 .scaleEffect(shown ? 1 : 0.9)
                 .offset(y: shown ? 0 : 40)
                 .animation(reduceMotion ? nil : .spring(duration: 0.6, bounce: 0.25), value: arrived)
                 .accessibilityHidden(true)
         }
+    }
+
+    /// Every line at the same size. The page picks the biggest size that fits.
+    private func name(_ size: CGFloat) -> some View {
+        VStack(alignment: .leading, spacing: -size * 0.35) {
+            ForEach(DishLook.title(recipe), id: \.self) { line in
+                Text(line).font(.system(size: size, weight: .black, design: .rounded)).tracking(-size / 26).lineLimit(1)
+            }
+        }
+        .fixedSize(horizontal: true, vertical: false)
+    }
+
+    @ViewBuilder private var dish: some View {
+        if UIImage(named: "dish-" + recipe.id) != nil {
+            // This photo is cut on its left side, so that side sits just off the screen.
+            Image("dish-" + recipe.id).resizable().scaledToFit()
+                .background(alignment: .bottom) { shade }
+                .padding(.leading, -14).padding(.trailing, 8).padding(.top, -34)
+        } else {
+            Circle().fill(.white)
+                .overlay {
+                    if let photo = UIImage(named: "food-" + recipe.id) {
+                        Color.clear.overlay { Image(uiImage: photo).resizable().scaledToFill() }.clipShape(Circle()).padding(10)
+                    } else {
+                        Text(recipe.emoji).font(.system(size: 150))
+                    }
+                }
+                .frame(maxWidth: 280)
+                .aspectRatio(1, contentMode: .fit)
+                .background(alignment: .bottom) { shade }
+                .padding(.horizontal, 30).padding(.top, 2).padding(.bottom, 14)
+        }
+    }
+
+    private var shade: some View {
+        Ellipse().fill(Color.brandDark.opacity(0.45)).frame(height: 90).padding(.horizontal, 50).blur(radius: 26).offset(y: 14)
     }
 
     // MARK: Details
@@ -339,14 +371,14 @@ extension View {
     /// The recipe card that grows into its page. Older phones than iOS 18 keep the normal slide.
     @ViewBuilder
     func growsIntoPage(_ recipe: Recipe, in space: Namespace.ID) -> some View {
-        if #available(iOS 18, *), DishLook.title(recipe) != nil {
+        if #available(iOS 18, *) {
             matchedTransitionSource(id: recipe.id, in: space) { $0.clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous)) }
         } else { self }
     }
 
     @ViewBuilder
     func grownFromCard(_ recipe: Recipe, in space: Namespace.ID) -> some View {
-        if #available(iOS 18, *), DishLook.title(recipe) != nil {
+        if #available(iOS 18, *) {
             navigationTransition(.zoom(sourceID: recipe.id, in: space))
         } else { self }
     }

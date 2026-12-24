@@ -123,24 +123,40 @@ struct WelcomeView: View {
 
     private func restoreFromCloud() { if !cloud.restore(to: store) { cloudFailed = true } }
 
-    /// Scrolls up and down only when large text doesn't fit.
+    /// The words and tiles always show in full. Sprout takes the height that is left, so the page doesn't scroll.
+    /// Only very large text, which can't fit beside even a small Sprout, still scrolls.
     private func page(_ s: Slide, _ size: CGSize) -> some View {
-        ScrollView {
+        ViewThatFits(in: .vertical) {
             VStack(spacing: 14) {
-                picture(s, min(size.width * 0.8, size.height * 0.54))
-                Text(s.title).font(.system(.largeTitle, design: .rounded, weight: .black)).risesAfterSplash(0)
-                Text(s.text).font(.system(.body, design: .rounded, weight: .medium)).opacity(0.75).risesAfterSplash(1)
-                proof(s).padding(.top, 4).risesAfterSplash(2)
+                GeometryReader { left in
+                    picture(s, min(size.width * 0.8, size.height * 0.54, left.size.height))
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                }
+                .frame(minHeight: 96, idealHeight: 96, maxHeight: size.height * 0.54)
+                words(s)
             }
-            .multilineTextAlignment(.center)
-            .fixedSize(horizontal: false, vertical: true)
-            .padding(.horizontal, 20)
-            .frame(maxWidth: .infinity, minHeight: size.height, alignment: .top)
+            .frame(maxHeight: .infinity, alignment: .top)
+            ScrollView {
+                VStack(spacing: 14) {
+                    picture(s, 120)
+                    words(s)
+                }
+            }
+            .scrollIndicators(.hidden)
         }
-        .scrollBounceBehavior(.basedOnSize)
-        .scrollIndicators(.hidden)
-        .frame(width: size.width, height: size.height)
+        .multilineTextAlignment(.center)
+        .padding(.horizontal, 20)
+        .frame(width: size.width, height: size.height, alignment: .top)
         .id(s)
+    }
+
+    private func words(_ s: Slide) -> some View {
+        VStack(spacing: 14) {
+            Text(s.title).font(.system(.largeTitle, design: .rounded, weight: .black)).risesAfterSplash(0)
+            Text(s.text).font(.system(.body, design: .rounded, weight: .medium)).opacity(0.75).risesAfterSplash(1)
+            proof(s).padding(.top, 4).risesAfterSplash(2)
+        }
+        .fixedSize(horizontal: false, vertical: true)
     }
 
     @ViewBuilder private func picture(_ s: Slide, _ size: CGFloat) -> some View {

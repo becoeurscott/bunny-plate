@@ -22,6 +22,9 @@ enum Units: String, Choice {
     /// The nearest whole number in this unit, for suggested weights.
     func whole(_ kg: Double) -> Double { toKg(fromKg(kg).rounded()) }
 
+    /// "0.4 mi" or "0.6 km".
+    func distance(_ meters: Double) -> String { String(format: "%.1f ", meters / (self == .us ? 1609.344 : 1000)) + (self == .us ? "mi" : "km") }
+
     func height(_ cm: Double) -> String {
         guard self == .us else { return "\(cm.rounded().clean) cm" }
         let (feet, inches) = Self.feetAndInches(cm)

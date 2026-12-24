@@ -49,11 +49,13 @@ struct ProfileView: View {
         }
     }
 
-    /// A name or a switch of units changes nothing about the plan. Neither does a change made on another tab.
+    /// A name, a switch of units or a store changes nothing about the plan. Neither does a change made on another tab.
     private func compare() {
         guard var before = snapshot, store.tab == .profile else { return }
         before.name = profile.name
         before.units = profile.units
+        before.zip = profile.zip
+        before.shop = profile.shop
         planStale = profile != before
     }
 

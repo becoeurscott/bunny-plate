@@ -511,6 +511,13 @@ struct ProgressScreen: View {
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets())
             }
+            if let ahead = NutritionEngine.projection(for: store.profile) {
+                Section {
+                    ProjectionCard(projection: ahead, unit: unit, from: store.date(ofDay: store.todayIndex))
+                        .listRowBackground(Color.clear)
+                        .listRowInsets(EdgeInsets())
+                }
+            }
             Section("Log today's weight") {
                 Stepper(value: $weight, in: unit.weightRange, step: unit == .us ? 0.5 : 0.1) {
                     HStack(spacing: 6) {

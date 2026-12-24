@@ -7,6 +7,7 @@ struct ShoppingView: View {
     @State private var foods = false
     @State private var receipt = false
     @State private var cooking = false
+    @State private var findingStore = false
 
     var body: some View {
         NavigationStack {
@@ -29,6 +30,8 @@ struct ShoppingView: View {
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets())
                 }
+
+                Section { MyStoreRow { findingStore = true } }
 
                 if store.listIsEmpty {
                     Section {
@@ -88,6 +91,7 @@ struct ShoppingView: View {
             .sheet(isPresented: $showPantry) { PantrySheet() }
             .sheet(isPresented: $choosing) { ChooseRecipesSheet() }
             .sheet(isPresented: $foods) { FoodsView() }
+            .sheet(isPresented: $findingStore) { StorePickerSheet() }
             .sheet(isPresented: $receipt) { ReceiptView() }
             .sheet(isPresented: $cooking) {
                 NavigationStack {

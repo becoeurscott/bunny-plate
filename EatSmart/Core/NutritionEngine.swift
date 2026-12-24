@@ -1,5 +1,19 @@
 import Foundation
 
+/// The expected weight (kg) now and after each week of the plan.
+struct Projection: Equatable {
+    var weights: [Double]
+    var target: Double
+    var weeks: Int { weights.count - 1 }
+    var last: Double { weights[weights.count - 1] }
+    var reachesGoal: Bool { last == target }
+    /// The weeks to show: today, about one a month (six bars at most), and the end.
+    var stops: [Int] {
+        let steps = min(max(weeks / 4, 2), 5, weeks)
+        return (0...steps).map { $0 * weeks / steps }
+    }
+}
+
 /// Deterministic nutrition estimates. These are estimates, not medical advice.
 enum NutritionEngine {
     /// Extra (or fewer) calories a day at a given weight. Someone underweight can gain faster, someone with
@@ -30,18 +44,32 @@ enum NutritionEngine {
     private static func lowest(_ p: Profile, bmr: Double) -> Double { max(bmr, p.sex == .male ? 1500 : 1200) }
 
     /// Weeks to the goal weight, one week at a time, because the pace changes as the weight does.
-    static func weeks(for p: Profile) -> Int? {
-        var now = p
+    static func weeks(for p: Profile) -> Int? { path(for: p).map { $0.count - 1 } }
+
+    /// The weight now and after each week, up to the goal weight.
+    private static func path(for p: Profile) -> [Double]? {
+        var now = p, weights = [p.weightKg]
         let gaining = p.targetWeightKg > p.weightKg
-        for week in 1...520 {
+        for _ in 1...520 {
             let bmr = restingCalories(now), tdee = bmr * multiplier(now)
             let eaten = max(tdee + dailyChange(for: now, tdee: tdee), lowest(now, bmr: bmr))
             let change = (eaten - tdee) * 7 / 7700 // about 7,700 kcal per kg
             guard abs(change) > 0.05, (change > 0) == gaining else { return nil }
             now.weightKg += change
-            if gaining ? now.weightKg >= p.targetWeightKg - 0.05 : now.weightKg <= p.targetWeightKg + 0.05 { return week }
+            if gaining ? now.weightKg >= p.targetWeightKg - 0.05 : now.weightKg <= p.targetWeightKg + 0.05 {
+                // The last week usually isn't needed in full, so that bit is spread over all the weeks.
+                let share = (p.targetWeightKg - p.weightKg) / (now.weightKg - p.weightKg)
+                return weights.map { p.weightKg + ($0 - p.weightKg) * share } + [p.targetWeightKg]
+            }
+            weights.append(now.weightKg)
         }
         return nil
+    }
+
+    /// What the plan could lead to, up to a year ahead. Nil when the goal has no weight or no safe timeline.
+    static func projection(for p: Profile) -> Projection? {
+        guard targets(for: p).weeksToGoal != nil, let all = path(for: p) else { return nil }
+        return Projection(weights: Array(all.prefix(ProgramEngine.maxDays / 7 + 1)), target: p.targetWeightKg)
     }
 
     private static func multiplier(_ p: Profile) -> Double { min(p.activity.multiplier + 0.035 * Double(p.trainingDays), 1.9) }

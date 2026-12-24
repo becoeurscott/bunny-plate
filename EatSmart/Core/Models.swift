@@ -130,6 +130,9 @@ struct Profile: Codable, Equatable {
     var entered: Set<String>?
     /// Nil follows the phone's region.
     var units: Units?
+    /// For finding stores. Only Apple Maps gets it.
+    var zip: String?
+    var shop: GroceryStore?
 
     var unit: Units { units ?? .local }
 

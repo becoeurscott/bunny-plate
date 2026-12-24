@@ -36,10 +36,18 @@ const mail = (to, code) => api('POST', '/api/email/send-raw', {
   html: `<p>Your code to open your Bunny Plate gift:</p><p style="font-size:32px;font-weight:bold;letter-spacing:6px">${code}</p><p>It works for 10 minutes. If you didn't ask for it, ignore this email.</p>`,
 });
 
+// The admin dashboard can switch the gift off (feature flag "gift_offer") or pause it with maintenance mode.
+// If that check itself can't be made, the gift carries on as before rather than disappearing by accident.
+async function switchedOn() {
+  try { return (await call('feature_on', { p_key: 'gift_offer' })) !== false; } catch { return true; }
+}
+
 async function handle(req) {
   if (req.method !== 'POST') return json({ result: 'bad' }, 405);
   const body = (await req.json().catch(() => null)) || {};
   const text = (v) => (typeof v === 'string' ? v.trim() : '');
+  // 'off' to "status" hides the gift in the app; to anything else it stops a gift that was already open.
+  if (!(await switchedOn())) return json({ result: 'off' });
   if (body.action === 'status') {
     const smtp = await api('GET', '/api/auth/smtp-config');
     return json({ result: smtp.enabled === true ? 'ok' : 'off' });
